@@ -1,0 +1,149 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-theme package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-theme\n"
+"POT-Creation-Date: 2026-12-06 08:02-0400\n"
+"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-theme:34
+msgid "Wallpaper (automático)"
+msgstr "배경화면 (자동)"
+
+#: usr/local/bin/voidbr-theme:45
+msgid "Equilibrado"
+msgstr "균형 잡힌"
+
+#: usr/local/bin/voidbr-theme:45
+msgid "padrão do Android, tons suaves"
+msgstr "안드로이드 기본, 부드러운 색조"
+
+#: usr/local/bin/voidbr-theme:46
+msgid "Vibrante"
+msgstr "활기찬"
+
+#: usr/local/bin/voidbr-theme:46
+msgid "cores mais saturadas"
+msgstr "채도가 더 높은 색상"
+
+#: usr/local/bin/voidbr-theme:47
+msgid "Expressivo"
+msgstr "나타내는"
+
+#: usr/local/bin/voidbr-theme:47
+msgid "mistura tons inesperados"
+msgstr "예상치 못한 색조 혼합"
+
+#: usr/local/bin/voidbr-theme:48
+msgid "Fiel à imagem"
+msgstr "이미지에 충실"
+
+#: usr/local/bin/voidbr-theme:48
+msgid "segue as cores reais do wallpaper"
+msgstr "벽지의 실제 색상을 따릅니다"
+
+#: usr/local/bin/voidbr-theme:49
+msgid "Fidelidade máxima"
+msgstr "최대 충성도"
+
+#: usr/local/bin/voidbr-theme:49
+msgid "ainda mais próximo da imagem"
+msgstr "이미지에 더 가까이"
+
+#: usr/local/bin/voidbr-theme:50
+msgid "Salada de frutas"
+msgstr "과일 샐러드"
+
+#: usr/local/bin/voidbr-theme:50
+msgid "bem colorido"
+msgstr "아주 다채로운"
+
+#: usr/local/bin/voidbr-theme:51
+msgid "Arco-íris"
+msgstr "무지개"
+
+#: usr/local/bin/voidbr-theme:51
+msgid "destaque colorido, fundo neutro"
+msgstr "컬러 포인트, 중립 배경"
+
+#: usr/local/bin/voidbr-theme:52
+msgid "Neutro"
+msgstr "중립적"
+
+#: usr/local/bin/voidbr-theme:52
+msgid "quase sem cor"
+msgstr "거의 무색"
+
+#: usr/local/bin/voidbr-theme:53
+msgid "Monocromático"
+msgstr "단색의"
+
+#: usr/local/bin/voidbr-theme:53
+msgid "tons de cinza"
+msgstr "회색 음영"
+
+#: usr/local/bin/voidbr-theme:96
+#, python-format
+msgid "Faltam cores em %s: %s"
+msgstr "%s에 %s 색상이 부족합니다"
+
+#: usr/local/bin/voidbr-theme:123
+msgid "Personalizado"
+msgstr "관습"
+
+#: usr/local/bin/voidbr-theme:129
+#, python-format
+msgid "Tema '%s' não existe. Temas: %s"
+msgstr "'%s' 테마가 존재하지 않습니다. 테마: %s"
+
+#: usr/local/bin/voidbr-theme:153
+#, python-format
+msgid "Esquema '%s' não existe. Opções: %s"
+msgstr "스키마 '%s'가 존재하지 않습니다. 옵션: %s"
+
+#: usr/local/bin/voidbr-theme:164
+msgid "matugen falhou:"
+msgstr "matugen 실패:"
+
+#: usr/local/bin/voidbr-theme:178
+msgid "Pesquisar..."
+msgstr "검색..."
+
+#: usr/local/bin/voidbr-theme:188
+msgid "Esquema"
+msgstr "계획"
+
+#: usr/local/bin/voidbr-theme:188
+msgid "Cores tiradas do wallpaper (Esc cancela)"
+msgstr "배경화면에서 가져온 색상(Esc를 누르면 취소됨)"
+
+#: usr/local/bin/voidbr-theme:203
+msgid "Tema"
+msgstr "주제"
+
+#: usr/local/bin/voidbr-theme:203
+#, python-format
+msgid "Atual: %s"
+msgstr "실제: %s"
+
+#: usr/local/bin/voidbr-theme:401
+#, python-format
+msgid ""
+"Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "적용된 테마: %s. 새로운 GTK 단말기와 앱이 이미 새로운 색상으로 열립니다."
+
+#: usr/local/bin/voidbr-theme:404
+msgid "Tema aplicado"
+msgstr "적용된 테마"
+
+#: usr/local/bin/voidbr-theme:405
+msgid "Terminais e janelas novas já abrem com as cores novas."
+msgstr "새 터미널과 창은 이미 새로운 색상으로 열립니다."

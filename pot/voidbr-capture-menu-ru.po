@@ -1,0 +1,56 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-capture-menu package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-capture-menu\n"
+"POT-Creation-Date: 2026-12-06 07:57-0400\n"
+"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: usr/local/bin/voidbr-capture-menu:16
+msgid "Capturar área"
+msgstr "Область захвата"
+
+#: usr/local/bin/voidbr-capture-menu:17
+msgid "Capturar tela inteira"
+msgstr "Сделать снимок всего экрана"
+
+#: usr/local/bin/voidbr-capture-menu:18
+msgid "Capturar janela"
+msgstr "Окно захвата"
+
+#: usr/local/bin/voidbr-capture-menu:19
+msgid "Gravar área"
+msgstr "Записать область"
+
+#: usr/local/bin/voidbr-capture-menu:20
+msgid "Gravar tela inteira"
+msgstr "Запись всего экрана"
+
+#: usr/local/bin/voidbr-capture-menu:21
+msgid "Gravar janela"
+msgstr "Окно записи"
+
+#: usr/local/bin/voidbr-capture-menu:22
+msgid "Gravar área com som"
+msgstr "Записать область со звуком"
+
+#: usr/local/bin/voidbr-capture-menu:23
+msgid "Gravar tela inteira com som"
+msgstr "Записать весь экран со звуком"
+
+#: usr/local/bin/voidbr-capture-menu:25
+msgid "Pesquisar..."
+msgstr "Поиск..."
+
+#: usr/local/bin/voidbr-capture-menu:31
+msgid "Captura"
+msgstr "Захват"

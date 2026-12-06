@@ -1,0 +1,39 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-power-menu package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-power-menu\n"
+"POT-Creation-Date: 2026-12-06 08:01-0400\n"
+"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: usr/local/bin/voidbr-power-menu:11
+msgid "Bloquear"
+msgstr "封鎖"
+
+#: usr/local/bin/voidbr-power-menu:12
+msgid "Sair da sessão"
+msgstr "離開會話"
+
+#: usr/local/bin/voidbr-power-menu:13
+msgid "Suspender"
+msgstr "暫停"
+
+#: usr/local/bin/voidbr-power-menu:14
+msgid "Reiniciar"
+msgstr "重新啟動"
+
+#: usr/local/bin/voidbr-power-menu:15
+msgid "Desligar"
+msgstr "解除連結"
+
+#: usr/local/bin/voidbr-power-menu:18
+msgid "Energia"
+msgstr "能量"

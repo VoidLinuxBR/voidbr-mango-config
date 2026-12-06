@@ -1,0 +1,149 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-theme package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-theme\n"
+"POT-Creation-Date: 2026-12-06 08:02-0400\n"
+"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: de\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-theme:34
+msgid "Wallpaper (automático)"
+msgstr "Hintergrundbild (automatisch)"
+
+#: usr/local/bin/voidbr-theme:45
+msgid "Equilibrado"
+msgstr "Ausgeglichen"
+
+#: usr/local/bin/voidbr-theme:45
+msgid "padrão do Android, tons suaves"
+msgstr "Android-Standard, sanfte Töne"
+
+#: usr/local/bin/voidbr-theme:46
+msgid "Vibrante"
+msgstr "Lebendig"
+
+#: usr/local/bin/voidbr-theme:46
+msgid "cores mais saturadas"
+msgstr "gesättigtere Farben"
+
+#: usr/local/bin/voidbr-theme:47
+msgid "Expressivo"
+msgstr "Ausdrucksvoll"
+
+#: usr/local/bin/voidbr-theme:47
+msgid "mistura tons inesperados"
+msgstr "mische unerwartete Töne"
+
+#: usr/local/bin/voidbr-theme:48
+msgid "Fiel à imagem"
+msgstr "Treu dem Bild"
+
+#: usr/local/bin/voidbr-theme:48
+msgid "segue as cores reais do wallpaper"
+msgstr "folgt den echten Farben des Wallpapers"
+
+#: usr/local/bin/voidbr-theme:49
+msgid "Fidelidade máxima"
+msgstr "Maximale Loyalität"
+
+#: usr/local/bin/voidbr-theme:49
+msgid "ainda mais próximo da imagem"
+msgstr "noch näher am Bild"
+
+#: usr/local/bin/voidbr-theme:50
+msgid "Salada de frutas"
+msgstr "Obstsalat"
+
+#: usr/local/bin/voidbr-theme:50
+msgid "bem colorido"
+msgstr "bunt gefärbt"
+
+#: usr/local/bin/voidbr-theme:51
+msgid "Arco-íris"
+msgstr "Regenbogen"
+
+#: usr/local/bin/voidbr-theme:51
+msgid "destaque colorido, fundo neutro"
+msgstr "farbige Hervorhebung, neutraler Hintergrund"
+
+#: usr/local/bin/voidbr-theme:52
+msgid "Neutro"
+msgstr "Neutral"
+
+#: usr/local/bin/voidbr-theme:52
+msgid "quase sem cor"
+msgstr "fast farblos"
+
+#: usr/local/bin/voidbr-theme:53
+msgid "Monocromático"
+msgstr "Monochromatisch"
+
+#: usr/local/bin/voidbr-theme:53
+msgid "tons de cinza"
+msgstr "Grautöne"
+
+#: usr/local/bin/voidbr-theme:96
+#, python-format
+msgid "Faltam cores em %s: %s"
+msgstr "Ich vermisse die Kerne von %s: %s"
+
+#: usr/local/bin/voidbr-theme:123
+msgid "Personalizado"
+msgstr "Personalisierte"
+
+#: usr/local/bin/voidbr-theme:129
+#, python-format
+msgid "Tema '%s' não existe. Temas: %s"
+msgstr "Das Thema „%s“ existiert nicht. Themen: %s"
+
+#: usr/local/bin/voidbr-theme:153
+#, python-format
+msgid "Esquema '%s' não existe. Opções: %s"
+msgstr "Schema „%s“ existiert nicht. Optionen: %s"
+
+#: usr/local/bin/voidbr-theme:164
+msgid "matugen falhou:"
+msgstr "Matugen ist fehlgeschlagen:"
+
+#: usr/local/bin/voidbr-theme:178
+msgid "Pesquisar..."
+msgstr "Zu suchen..."
+
+#: usr/local/bin/voidbr-theme:188
+msgid "Esquema"
+msgstr "Schema"
+
+#: usr/local/bin/voidbr-theme:188
+msgid "Cores tiradas do wallpaper (Esc cancela)"
+msgstr "Farben vom Hintergrundbild genommen (Esc bricht ab)"
+
+#: usr/local/bin/voidbr-theme:203
+msgid "Tema"
+msgstr "Thema"
+
+#: usr/local/bin/voidbr-theme:203
+#, python-format
+msgid "Atual: %s"
+msgstr "Tatsächlich: %s"
+
+#: usr/local/bin/voidbr-theme:401
+#, python-format
+msgid ""
+"Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "Angewandtes Thema: %s. Neue GTK-Apps und -Terminals öffnen bereits mit den neuen Farben."
+
+#: usr/local/bin/voidbr-theme:404
+msgid "Tema aplicado"
+msgstr "Angewandtes Thema"
+
+#: usr/local/bin/voidbr-theme:405
+msgid "Terminais e janelas novas já abrem com as cores novas."
+msgstr "Neue Terminals und Fenster öffnen sich bereits mit den neuen Farben."

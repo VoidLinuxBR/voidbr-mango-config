@@ -1,0 +1,31 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-volume package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-volume\n"
+"POT-Creation-Date: 2026-12-06 08:03-0400\n"
+"PO-Revision-Date: 2026-12-06 08:03-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-volume:133
+msgid "Saída padrão"
+msgstr "표준 출력"
+
+#: usr/local/bin/voidbr-volume:151 usr/local/bin/voidbr-volume:178
+msgid "Volume"
+msgstr "용량"
+
+#: usr/local/bin/voidbr-volume:229
+msgid "Som mudo — clique para ativar"
+msgstr "음소거 — 클릭하여 활성화"
+
+#: usr/local/bin/voidbr-volume:233
+msgid "Silenciar"
+msgstr "음소거"

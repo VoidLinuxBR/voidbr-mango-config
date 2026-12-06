@@ -1,0 +1,223 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-mango-shortcuts package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-mango-shortcuts\n"
+"POT-Creation-Date: 2026-12-06 07:58-0400\n"
+"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ko\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-mango-shortcuts:19
+msgid "Sistema"
+msgstr "시스템"
+
+#: usr/local/bin/voidbr-mango-shortcuts:20
+msgid "Recarregar configuração"
+msgstr "설정 재설정"
+
+#: usr/local/bin/voidbr-mango-shortcuts:21
+msgid "Encerrar sessão"
+msgstr "로그아웃"
+
+#: usr/local/bin/voidbr-mango-shortcuts:22
+msgid "Bloquear tela (hyprlock)"
+msgstr "락패브릭(하이프록)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:23
+msgid "Janela de ajuda de atalhos"
+msgstr "단축키 도움말 창"
+
+#: usr/local/bin/voidbr-mango-shortcuts:24
+msgid "Trocar tema de cores"
+msgstr "색상 테마 변경"
+
+#: usr/local/bin/voidbr-mango-shortcuts:26
+msgid "Aplicativos"
+msgstr "응용"
+
+#: usr/local/bin/voidbr-mango-shortcuts:27
+msgid "Abrir terminal (foot)"
+msgstr "개방형 터미널(피트)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:28
+msgid "Lançador de aplicativos (Rofi)"
+msgstr "애플리케이션 실행기 (Rofi)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:29
+msgid "Galeria de Papéis de Parede"
+msgstr "배경 화면 갤러리"
+
+#: usr/local/bin/voidbr-mango-shortcuts:30
+msgid "Histórico da área de transferência"
+msgstr "클립보드 기록"
+
+#: usr/local/bin/voidbr-mango-shortcuts:32
+msgid "Captura e Gravação"
+msgstr "캡처 및 녹음"
+
+#: usr/local/bin/voidbr-mango-shortcuts:33
+msgid "Captura da tela inteira (salva e copia)"
+msgstr "전체 화면 캡처(저장 및 복사)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:34
+msgid "Captura de área (abre no satty para anotar)"
+msgstr "영역 캡처(점수를 얻기 위해 열려 있지 않음)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:35
+msgid "Menu de captura e gravação; gravando: parar e salvar"
+msgstr "캡처 및 녹화 메뉴; 녹화 중: 중지 및 저장"
+
+#: usr/local/bin/voidbr-mango-shortcuts:37
+msgid "Janelas e Foco"
+msgstr "윈도우와 포커스"
+
+#: usr/local/bin/voidbr-mango-shortcuts:38
+msgid "Fechar janela ativa"
+msgstr "활성 창 닫기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:39
+msgid "Alternar tela cheia"
+msgstr "전체 화면 전환"
+
+#: usr/local/bin/voidbr-mango-shortcuts:40
+msgid "Tela cheia falsa (dentro do espaço da janela)"
+msgstr "가짜 전체 화면(창 공간 내)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:41
+msgid "Alternar maximizar"
+msgstr "최대화 전환"
+
+#: usr/local/bin/voidbr-mango-shortcuts:42
+msgid "Alternar modo flutuante"
+msgstr "플로팅 모드 전환"
+
+#: usr/local/bin/voidbr-mango-shortcuts:43
+msgid "Próxima janela"
+msgstr "다음 창"
+
+#: usr/local/bin/voidbr-mango-shortcuts:44
+msgid "Saltar entre janelas"
+msgstr "창들 사이를 뛰어다니다"
+
+#: usr/local/bin/voidbr-mango-shortcuts:45
+msgid "Mover foco por direção"
+msgstr "방향으로 초점 이동"
+
+#: usr/local/bin/voidbr-mango-shortcuts:46
+msgid "Trocar janela de lugar"
+msgstr "창 교체"
+
+#: usr/local/bin/voidbr-mango-shortcuts:47
+msgid "Minimizar janela"
+msgstr "창 최소화"
+
+#: usr/local/bin/voidbr-mango-shortcuts:48
+msgid "Restaurar janela minimizada"
+msgstr "최소화된 창 복원"
+
+#: usr/local/bin/voidbr-mango-shortcuts:49
+msgid "Janela visível em todas as tags"
+msgstr "모든 태그에 창이 표시됨"
+
+#: usr/local/bin/voidbr-mango-shortcuts:50
+msgid "Janela sempre por cima (overlay)"
+msgstr "항상 위에 있는 창 (오버레이)"
+
+#: usr/local/bin/voidbr-mango-shortcuts:51
+msgid "Mostrar / esconder o scratchpad"
+msgstr "스크래치패드 표시/숨기기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:52
+msgid "Mover janela flutuante"
+msgstr "플로팅 창 이동"
+
+#: usr/local/bin/voidbr-mango-shortcuts:53
+msgid "Redimensionar janela"
+msgstr "창 크기 조정"
+
+#: usr/local/bin/voidbr-mango-shortcuts:55
+msgid "Workspaces / Tags"
+msgstr "작업공간/태그"
+
+#: usr/local/bin/voidbr-mango-shortcuts:56
+msgid "Ir para tag"
+msgstr "태그로 이동"
+
+#: usr/local/bin/voidbr-mango-shortcuts:57
+msgid "Mover janela para tag"
+msgstr "창을 태그로 이동"
+
+#: usr/local/bin/voidbr-mango-shortcuts:58
+msgid "Tag anterior / próxima"
+msgstr "이전 태그 / 다음 태그"
+
+#: usr/local/bin/voidbr-mango-shortcuts:59
+msgid "Tag anterior / próxima com janelas"
+msgstr "창이 있는 이전/다음 태그"
+
+#: usr/local/bin/voidbr-mango-shortcuts:60
+msgid "Levar janela para a tag vizinha"
+msgstr "창을 이웃 태그로 이동"
+
+#: usr/local/bin/voidbr-mango-shortcuts:61
+msgid "Focar outro monitor"
+msgstr "다른 모니터에 초점 맞추기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:62
+msgid "Levar janela para outro monitor"
+msgstr "창을 다른 모니터로 이동하기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:64
+msgid "Layouts e Tiling"
+msgstr "레이아웃 및 타일링"
+
+#: usr/local/bin/voidbr-mango-shortcuts:65
+msgid "Abrir menu gráfico de layouts"
+msgstr "레이아웃 그래픽 메뉴 열기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:66
+msgid "Ciclar para o próximo layout"
+msgstr "다음 레이아웃으로 전환"
+
+#: usr/local/bin/voidbr-mango-shortcuts:67
+msgid "Resetar proporção no Scroller"
+msgstr "스크롤러에서 비율 초기화"
+
+#: usr/local/bin/voidbr-mango-shortcuts:68
+msgid "Ciclar presets de proporção"
+msgstr "주기 종횡비 사전 설정"
+
+#: usr/local/bin/voidbr-mango-shortcuts:69
+msgid "Scroller: empilhar janela"
+msgstr "스크롤러: 스택 창"
+
+#: usr/local/bin/voidbr-mango-shortcuts:70
+msgid "Dwindle: alternar direção do split"
+msgstr "감소: 분할 방향 전환"
+
+#: usr/local/bin/voidbr-mango-shortcuts:71
+msgid "Aumentar / diminuir espaçamento"
+msgstr "간격 늘리기 / 줄이기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:72
+msgid "Ligar / desligar espaçamento"
+msgstr "간격 켜기/끄기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:154
+msgid "Atalhos do VoidBR Mango"
+msgstr "VoidBR 망고 바로가기"
+
+#: usr/local/bin/voidbr-mango-shortcuts:165
+msgid "󰘥 Atalhos do VoidBR Mango"
+msgstr "󰘥 VoidBR Mango 단축키"
+
+#: usr/local/bin/voidbr-mango-shortcuts:176
+msgid "Pesquisar atalho..."
+msgstr "검색 바로가기..."

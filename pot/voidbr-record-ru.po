@@ -1,0 +1,72 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-record package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-record\n"
+"POT-Creation-Date: 2026-12-06 08:01-0400\n"
+"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ru\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
+"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+
+#: usr/local/bin/voidbr-record:21
+msgid "Vídeos"
+msgstr "Видео"
+
+#: usr/local/bin/voidbr-record:22
+msgid "Gravações"
+msgstr "Записи"
+
+#: usr/local/bin/voidbr-record:63 usr/local/bin/voidbr-record:67
+msgid "Gravação"
+msgstr "Запись"
+
+#: usr/local/bin/voidbr-record:63
+msgid "Já existe uma gravação em andamento"
+msgstr "Уже идет запись"
+
+#: usr/local/bin/voidbr-record:67
+msgid "Instale o wf-recorder:"
+msgstr "Установите wf-recorder:"
+
+#: usr/local/bin/voidbr-record:89
+msgid "Gravação falhou"
+msgstr "Запись не удалась"
+
+#: usr/local/bin/voidbr-record:94
+msgid "área"
+msgstr "область"
+
+#: usr/local/bin/voidbr-record:95
+msgid "janela"
+msgstr "окно"
+
+#: usr/local/bin/voidbr-record:96
+msgid "tela inteira"
+msgstr "полноэкранный"
+
+#: usr/local/bin/voidbr-record:98
+msgid "com som"
+msgstr "с звуком"
+
+#: usr/local/bin/voidbr-record:111
+msgid "Gravação salva"
+msgstr "Сохраненная запись"
+
+#: usr/local/bin/voidbr-record:120
+msgid "Gravando (%s)"
+msgstr "Запись (%s)"
+
+#: usr/local/bin/voidbr-record:121
+msgid "Clique para parar e salvar"
+msgstr "Нажмите, чтобы остановить и сохранить"
+
+#: usr/local/bin/voidbr-record:132
+msgid "Uso:"
+msgstr "Применение:"

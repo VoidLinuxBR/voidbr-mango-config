@@ -1,0 +1,60 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-display package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-display\n"
+"POT-Creation-Date: 2026-12-06 07:57-0400\n"
+"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: es\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-display:199
+msgid "Resolução"
+msgstr "Resolución"
+
+#: usr/local/bin/voidbr-display:200
+msgid "Taxa de atualização"
+msgstr "Tasa de actualización"
+
+#: usr/local/bin/voidbr-display:241
+#, python-format
+msgid "Área útil com essa escala: %s × %s"
+msgstr "Área útil con esta escala: %s × %s"
+
+#: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
+msgid "Monitores"
+msgstr "Monitores"
+
+#: usr/local/bin/voidbr-display:262
+#, python-format
+msgid "Resolução, Hz e escala — salvo em %s"
+msgstr "Resolución, Hz y escala: guardados en %s"
+
+#: usr/local/bin/voidbr-display:277
+msgid "Manter"
+msgstr "Mantener"
+
+#: usr/local/bin/voidbr-display:280
+msgid "Reverter"
+msgstr "Revertir"
+
+#: usr/local/bin/voidbr-display:290
+msgid "Fechar"
+msgstr "para cerrar"
+
+#: usr/local/bin/voidbr-display:293
+msgid "Aplicar"
+msgstr "Aplicar"
+
+#: usr/local/bin/voidbr-display:335
+#, python-format
+msgid ""
+"Manter estas configurações?\n"
+"Voltando à anterior em %s s..."
+msgstr "¿Mantener estas configuraciones?\nVolviendo al anterior en %s s..."

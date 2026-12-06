@@ -1,0 +1,149 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-theme package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-theme\n"
+"POT-Creation-Date: 2026-12-06 08:02-0400\n"
+"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: usr/local/bin/voidbr-theme:34
+msgid "Wallpaper (automático)"
+msgstr "桌布（自動）"
+
+#: usr/local/bin/voidbr-theme:45
+msgid "Equilibrado"
+msgstr "均衡"
+
+#: usr/local/bin/voidbr-theme:45
+msgid "padrão do Android, tons suaves"
+msgstr "Android 標準，柔和色調"
+
+#: usr/local/bin/voidbr-theme:46
+msgid "Vibrante"
+msgstr "充滿活力的"
+
+#: usr/local/bin/voidbr-theme:46
+msgid "cores mais saturadas"
+msgstr "更飽和的顏色"
+
+#: usr/local/bin/voidbr-theme:47
+msgid "Expressivo"
+msgstr "富有表現力"
+
+#: usr/local/bin/voidbr-theme:47
+msgid "mistura tons inesperados"
+msgstr "混合意想不到的色調"
+
+#: usr/local/bin/voidbr-theme:48
+msgid "Fiel à imagem"
+msgstr "忠於圖像"
+
+#: usr/local/bin/voidbr-theme:48
+msgid "segue as cores reais do wallpaper"
+msgstr "遵循壁紙的真實顏色"
+
+#: usr/local/bin/voidbr-theme:49
+msgid "Fidelidade máxima"
+msgstr "最大忠誠度"
+
+#: usr/local/bin/voidbr-theme:49
+msgid "ainda mais próximo da imagem"
+msgstr "更加接近圖像"
+
+#: usr/local/bin/voidbr-theme:50
+msgid "Salada de frutas"
+msgstr "水果沙拉"
+
+#: usr/local/bin/voidbr-theme:50
+msgid "bem colorido"
+msgstr "非常豐富多彩"
+
+#: usr/local/bin/voidbr-theme:51
+msgid "Arco-íris"
+msgstr "彩虹"
+
+#: usr/local/bin/voidbr-theme:51
+msgid "destaque colorido, fundo neutro"
+msgstr "彩色重點，中性背景"
+
+#: usr/local/bin/voidbr-theme:52
+msgid "Neutro"
+msgstr "中性"
+
+#: usr/local/bin/voidbr-theme:52
+msgid "quase sem cor"
+msgstr "幾乎無色"
+
+#: usr/local/bin/voidbr-theme:53
+msgid "Monocromático"
+msgstr "單色"
+
+#: usr/local/bin/voidbr-theme:53
+msgid "tons de cinza"
+msgstr "灰色調"
+
+#: usr/local/bin/voidbr-theme:96
+#, python-format
+msgid "Faltam cores em %s: %s"
+msgstr "%s 缺少顏色：%s"
+
+#: usr/local/bin/voidbr-theme:123
+msgid "Personalizado"
+msgstr "風俗"
+
+#: usr/local/bin/voidbr-theme:129
+#, python-format
+msgid "Tema '%s' não existe. Temas: %s"
+msgstr "主題“%s”不存在。主題：%s"
+
+#: usr/local/bin/voidbr-theme:153
+#, python-format
+msgid "Esquema '%s' não existe. Opções: %s"
+msgstr "模式 '%s' 不存在。選項：%s"
+
+#: usr/local/bin/voidbr-theme:164
+msgid "matugen falhou:"
+msgstr "matugen 失敗："
+
+#: usr/local/bin/voidbr-theme:178
+msgid "Pesquisar..."
+msgstr "去尋找..."
+
+#: usr/local/bin/voidbr-theme:188
+msgid "Esquema"
+msgstr "方案"
+
+#: usr/local/bin/voidbr-theme:188
+msgid "Cores tiradas do wallpaper (Esc cancela)"
+msgstr "從桌布取色（Esc 取消）"
+
+#: usr/local/bin/voidbr-theme:203
+msgid "Tema"
+msgstr "主題"
+
+#: usr/local/bin/voidbr-theme:203
+#, python-format
+msgid "Atual: %s"
+msgstr "實際：%s"
+
+#: usr/local/bin/voidbr-theme:401
+#, python-format
+msgid ""
+"Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "應用主題：%s。新的 GTK 終端機和應用程式現在已經以新的顏色開啟。"
+
+#: usr/local/bin/voidbr-theme:404
+msgid "Tema aplicado"
+msgstr "應用主題"
+
+#: usr/local/bin/voidbr-theme:405
+msgid "Terminais e janelas novas já abrem com as cores novas."
+msgstr "新的終端和窗口已經以新的顏色開啟。"

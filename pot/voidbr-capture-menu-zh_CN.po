@@ -1,0 +1,55 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-capture-menu package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-capture-menu\n"
+"POT-Creation-Date: 2026-12-06 07:57-0400\n"
+"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_CN\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: usr/local/bin/voidbr-capture-menu:16
+msgid "Capturar área"
+msgstr "捕获区域"
+
+#: usr/local/bin/voidbr-capture-menu:17
+msgid "Capturar tela inteira"
+msgstr "捕捉全屏"
+
+#: usr/local/bin/voidbr-capture-menu:18
+msgid "Capturar janela"
+msgstr "捕获窗口"
+
+#: usr/local/bin/voidbr-capture-menu:19
+msgid "Gravar área"
+msgstr "记录区"
+
+#: usr/local/bin/voidbr-capture-menu:20
+msgid "Gravar tela inteira"
+msgstr "录制整个屏幕"
+
+#: usr/local/bin/voidbr-capture-menu:21
+msgid "Gravar janela"
+msgstr "录制窗口"
+
+#: usr/local/bin/voidbr-capture-menu:22
+msgid "Gravar área com som"
+msgstr "录制带声音的区域"
+
+#: usr/local/bin/voidbr-capture-menu:23
+msgid "Gravar tela inteira com som"
+msgstr "录制整个屏幕及声音"
+
+#: usr/local/bin/voidbr-capture-menu:25
+msgid "Pesquisar..."
+msgstr "去寻找..."
+
+#: usr/local/bin/voidbr-capture-menu:31
+msgid "Captura"
+msgstr "捕获"

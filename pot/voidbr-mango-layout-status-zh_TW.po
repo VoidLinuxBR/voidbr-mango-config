@@ -1,0 +1,93 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-mango-layout-status package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-mango-layout-status\n"
+"POT-Creation-Date: 2026-12-06 07:58-0400\n"
+"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: zh_TW\n"
+"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+
+#: usr/local/bin/voidbr-mango-layout-status:26
+msgid "Lado a Lado / Master-Stack"
+msgstr "並排 / 主堆疊"
+
+#: usr/local/bin/voidbr-mango-layout-status:27
+msgid "Faixa Deslizante / PaperWM"
+msgstr "滑動條/PaperWM"
+
+#: usr/local/bin/voidbr-mango-layout-status:28
+msgid "Espiral Binária"
+msgstr "二進位螺旋"
+
+#: usr/local/bin/voidbr-mango-layout-status:29
+msgid "Grade Balanceada"
+msgstr "平衡電網"
+
+#: usr/local/bin/voidbr-mango-layout-status:30
+msgid "Janela Única / Abas"
+msgstr "單一視窗/選項卡"
+
+#: usr/local/bin/voidbr-mango-layout-status:31
+msgid "Mestre Centralizado"
+msgstr "集中主控"
+
+#: usr/local/bin/voidbr-mango-layout-status:32
+msgid "Pilha de Janelas"
+msgstr "視窗堆疊"
+
+#: usr/local/bin/voidbr-mango-layout-status:33
+msgid "Divisão Vertical"
+msgstr "垂直劃分"
+
+#: usr/local/bin/voidbr-mango-layout-status:34
+msgid "Pilha Vertical"
+msgstr "垂直堆疊"
+
+#: usr/local/bin/voidbr-mango-layout-status:35
+msgid "Grade Vertical"
+msgstr "垂直格"
+
+#: usr/local/bin/voidbr-mango-layout-status:36
+msgid "Scroller Vertical"
+msgstr "垂直滾動條"
+
+#: usr/local/bin/voidbr-mango-layout-status:37
+msgid "Mestre à Direita"
+msgstr "大師在右邊"
+
+#: usr/local/bin/voidbr-mango-layout-status:38
+msgid "Distribuição Balanceada"
+msgstr "均衡分配"
+
+#: usr/local/bin/voidbr-mango-layout-status:39
+msgid "Balanceada Vertical"
+msgstr "垂直平衡"
+
+#: usr/local/bin/voidbr-mango-layout-status:52
+#, python-format
+msgid "Layout %s"
+msgstr "版面 %s"
+
+#: usr/local/bin/voidbr-mango-layout-status:55
+#, python-format
+msgid "Layout: %s"
+msgstr "版面：%s"
+
+#: usr/local/bin/voidbr-mango-layout-status:55
+msgid "Clique: Próximo layout"
+msgstr "點選：下一個佈局"
+
+#: usr/local/bin/voidbr-mango-layout-status:56
+msgid "Clique-direito: Menu de layouts"
+msgstr "右鍵點擊：版面配置選單"
+
+#: usr/local/bin/voidbr-mango-layout-status:56
+msgid "Scroll: Alternar"
+msgstr "滾動：切換"

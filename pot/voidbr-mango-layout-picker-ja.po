@@ -1,0 +1,59 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-mango-layout-picker package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-mango-layout-picker\n"
+"POT-Creation-Date: 2026-12-06 07:58-0400\n"
+"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: ja\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-mango-layout-picker:23
+msgid "Lado a Lado / Master-Stack"
+msgstr "サイドバイサイド / マスタースタック"
+
+#: usr/local/bin/voidbr-mango-layout-picker:24
+msgid "Faixa Deslizante / PaperWM"
+msgstr "スライドバー / PaperWM"
+
+#: usr/local/bin/voidbr-mango-layout-picker:25
+msgid "Espiral Binária Dinâmica"
+msgstr "ダイナミックバイナリスパイラル"
+
+#: usr/local/bin/voidbr-mango-layout-picker:26
+msgid "Grade Balanceada Uniforme"
+msgstr "均等にバランスされた格子"
+
+#: usr/local/bin/voidbr-mango-layout-picker:27
+msgid "Janela Única / Foco Total"
+msgstr "ワンストップ窓口 / フルフォーカス"
+
+#: usr/local/bin/voidbr-mango-layout-picker:28
+msgid "Mestre Centralizado"
+msgstr "集中マスター"
+
+#: usr/local/bin/voidbr-mango-layout-picker:29
+msgid "Pilha de Janelas em Cartas"
+msgstr "手紙の上の窓の積み重ね"
+
+#: usr/local/bin/voidbr-mango-layout-picker:30
+msgid "Divisão Vertical das Telas"
+msgstr "縦画面分割"
+
+#: usr/local/bin/voidbr-mango-layout-picker:113
+msgid "Seletor de Layouts"
+msgstr "レイアウトセレクター"
+
+#: usr/local/bin/voidbr-mango-layout-picker:129
+msgid "Seletor de Modo de Tiling"
+msgstr "タイリングモードセレクター"
+
+#: usr/local/bin/voidbr-mango-layout-picker:133
+msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
+msgstr "MangoWMでウィンドウの配置を選択（または1-8 / Escを押してください）"

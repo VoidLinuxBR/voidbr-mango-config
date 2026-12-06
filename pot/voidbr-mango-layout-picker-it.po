@@ -1,0 +1,59 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-mango-layout-picker package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-mango-layout-picker\n"
+"POT-Creation-Date: 2026-12-06 07:58-0400\n"
+"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: it\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-mango-layout-picker:23
+msgid "Lado a Lado / Master-Stack"
+msgstr "Affiancato/Stack principale"
+
+#: usr/local/bin/voidbr-mango-layout-picker:24
+msgid "Faixa Deslizante / PaperWM"
+msgstr "Fascia Scorrevole / PaperWM"
+
+#: usr/local/bin/voidbr-mango-layout-picker:25
+msgid "Espiral Binária Dinâmica"
+msgstr "Spirale binaria dinamica"
+
+#: usr/local/bin/voidbr-mango-layout-picker:26
+msgid "Grade Balanceada Uniforme"
+msgstr "Griglia bilanciata uniforme"
+
+#: usr/local/bin/voidbr-mango-layout-picker:27
+msgid "Janela Única / Foco Total"
+msgstr "Finestra singola/Fuoco completo"
+
+#: usr/local/bin/voidbr-mango-layout-picker:28
+msgid "Mestre Centralizado"
+msgstr "Maestro Centralizzato"
+
+#: usr/local/bin/voidbr-mango-layout-picker:29
+msgid "Pilha de Janelas em Cartas"
+msgstr "Pila di Finestre in Carte"
+
+#: usr/local/bin/voidbr-mango-layout-picker:30
+msgid "Divisão Vertical das Telas"
+msgstr "Divisione Verticale degli Schermi"
+
+#: usr/local/bin/voidbr-mango-layout-picker:113
+msgid "Seletor de Layouts"
+msgstr "Selettore di Layout"
+
+#: usr/local/bin/voidbr-mango-layout-picker:129
+msgid "Seletor de Modo de Tiling"
+msgstr "Selettore della modalità di affiancamento"
+
+#: usr/local/bin/voidbr-mango-layout-picker:133
+msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
+msgstr "Scegli l'organizzazione delle finestre in MangoWM (o premi 1-8 / Esc)"

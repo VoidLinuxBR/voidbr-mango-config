@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,16 +16,16 @@ msgstr ""
 
 #: usr/local/bin/voidbr-display:199
 msgid "Resolução"
-msgstr "결의"
+msgstr "해결"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
-msgstr "업데이트 속도"
+msgstr "재생률"
 
 #: usr/local/bin/voidbr-display:241
 #, python-format
 msgid "Área útil com essa escala: %s × %s"
-msgstr "이 척도로 유용한 영역: %s × %s"
+msgstr "이 스케일로 유효 면적: %s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
 msgid "Monitores"
@@ -46,7 +46,7 @@ msgstr "이전 설정으로 돌아가기"
 
 #: usr/local/bin/voidbr-display:290
 msgid "Fechar a janela"
-msgstr "창을 닫다"
+msgstr "창 닫기"
 
 #: usr/local/bin/voidbr-display:293
 msgid "Aplicar as configurações"

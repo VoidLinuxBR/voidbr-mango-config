@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,11 +24,11 @@ msgstr "滑動條/PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
-msgstr "二進位螺旋"
+msgstr "二元螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "平衡網格"
+msgid "Linhas e colunas equilibradas"
+msgstr "平衡的行和列"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -44,23 +44,23 @@ msgstr "視窗堆疊"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "垂直劃分"
+msgstr "垂直分割"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "垂直堆疊"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "垂直窗花"
+msgid "Linhas e colunas na vertical"
+msgstr "垂直的行與列"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "垂直捲動條"
+msgstr "垂直捲軸"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
-msgstr "大師在右邊"
+msgstr "右手的大師"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
@@ -82,11 +82,11 @@ msgstr "版面配置: %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 msgid "Clique: Próximo layout"
-msgstr "點擊：下一個佈局"
+msgstr "點選：下一個佈局"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"
-msgstr "右鍵單擊：佈局選單"
+msgstr "右鍵點擊：版面配置選單"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Scroll: Alternar"

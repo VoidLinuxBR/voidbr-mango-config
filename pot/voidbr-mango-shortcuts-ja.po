@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:06-0400\n"
+"PO-Revision-Date: 2026-12-06 09:06-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -40,11 +40,11 @@ msgstr "カラーテーマを変更する"
 
 #: usr/local/bin/voidbr-mango-shortcuts:26
 msgid "Aplicativos"
-msgstr "アプリケーション"
+msgstr "アプリ"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
-msgid "Abrir terminal (foot)"
-msgstr "ターミナルを開く（foot）"
+msgid "Abrir o terminal"
+msgstr "ターミナルを開く"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -60,7 +60,7 @@ msgstr "クリップボードの履歴"
 
 #: usr/local/bin/voidbr-mango-shortcuts:32
 msgid "Captura e Gravação"
-msgstr "キャプチャと録音"
+msgstr "キャプチャと録画"
 
 #: usr/local/bin/voidbr-mango-shortcuts:33
 msgid "Captura da tela inteira (salva e copia)"
@@ -72,11 +72,11 @@ msgstr "領域のキャプチャ（メモを取るためにサッティを開き
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
 msgid "Menu de captura e gravação; gravando: parar e salvar"
-msgstr "キャプチャと録画メニュー。録音: 停止して保存"
+msgstr "キャプチャと録画のメニュー; 録画中: 停止して保存"
 
 #: usr/local/bin/voidbr-mango-shortcuts:37
 msgid "Janelas e Foco"
-msgstr "窓と焦点"
+msgstr "ウィンドウとフォーカス"
 
 #: usr/local/bin/voidbr-mango-shortcuts:38
 msgid "Fechar janela ativa"
@@ -88,7 +88,7 @@ msgstr "全画面表示を切り替える"
 
 #: usr/local/bin/voidbr-mango-shortcuts:40
 msgid "Tela cheia falsa (dentro do espaço da janela)"
-msgstr "偽のフルスクリーン (ウィンドウ スペース内)"
+msgstr "偽の全画面表示（ウィンドウ内で）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:41
 msgid "Alternar maximizar"
@@ -108,7 +108,7 @@ msgstr "ウィンドウ間をジャンプする"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
-msgstr "方向によってフォーカスを移動する"
+msgstr "方向でフォーカスを移動"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
 msgid "Trocar a posição da janela"
@@ -120,15 +120,15 @@ msgstr "ウィンドウを最小化"
 
 #: usr/local/bin/voidbr-mango-shortcuts:48
 msgid "Restaurar janela minimizada"
-msgstr "最小化されたウィンドウを元に戻す"
+msgstr "最小化されたウィンドウを復元する"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
 msgid "Janela visível em todas as tags"
-msgstr "すべてのタグでウィンドウが表示される"
+msgstr "すべてのタグで表示されるウィンドウ"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
-msgstr "ウィンドウが常に前面に表示される (オーバーレイ)"
+msgstr "常に最前面に表示（オーバーレイ）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
 msgid "Mostrar / esconder o scratchpad"
@@ -136,7 +136,7 @@ msgstr "スクラッチパッドを表示/非表示"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
-msgstr "フローティングウィンドウを移動する"
+msgstr "フローティングウィンドウを移動"
 
 #: usr/local/bin/voidbr-mango-shortcuts:53
 msgid "Redimensionar janela"
@@ -151,16 +151,16 @@ msgid "Ir para tag"
 msgstr "タグに移動"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover janela para tag"
-msgstr "ウィンドウをタグに移動"
+msgid "Mover a janela para outra tag"
+msgstr "ウィンドウを別のタグに移動する"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
-msgstr "前/次のタグ"
+msgstr "前のタグ / 次のタグ"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
 msgid "Tag anterior / próxima com janelas"
-msgstr "ウィンドウを使用した前/次のタグ"
+msgstr "前のタブ / 次のタブ（ウィンドウ付き）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
 msgid "Levar janela para a tag vizinha"
@@ -176,7 +176,7 @@ msgstr "ウィンドウを別のモニターに移動する"
 
 #: usr/local/bin/voidbr-mango-shortcuts:64
 msgid "Layouts e Tiling"
-msgstr "レイアウトとタイリング"
+msgstr "レイアウトとタイル配置"
 
 #: usr/local/bin/voidbr-mango-shortcuts:65
 msgid "Abrir menu gráfico de layouts"
@@ -184,7 +184,7 @@ msgstr "レイアウトグラフィックメニューを開く"
 
 #: usr/local/bin/voidbr-mango-shortcuts:66
 msgid "Ciclar para o próximo layout"
-msgstr "次のレイアウトに循環します"
+msgstr "次のレイアウトに切り替える"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
@@ -192,15 +192,15 @@ msgstr "スクローラーで比率をリセットする"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
-msgstr "アスペクト比のプリセットをサイクルする"
+msgstr "比率プリセットを循環する"
 
 #: usr/local/bin/voidbr-mango-shortcuts:69
 msgid "Scroller: empilhar janela"
-msgstr "スクローラー: スタックウィンドウ"
+msgstr "スクローラー: ウィンドウを積み重ねる"
 
 #: usr/local/bin/voidbr-mango-shortcuts:70
 msgid "Dwindle: alternar direção do split"
-msgstr "Dwindle: 分割方向を切り替えます"
+msgstr "Dwindle: スプリットの方向を切り替える"
 
 #: usr/local/bin/voidbr-mango-shortcuts:71
 msgid "Aumentar / diminuir espaçamento"
@@ -208,15 +208,12 @@ msgstr "間隔を広げる / 狭める"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
 msgid "Ligar / desligar espaçamento"
-msgstr "間隔をオン/オフにする"
+msgstr "間隔のオン／オフ"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
-msgid "Atalhos do VoidBR Mango"
-msgstr "VoidBR Mango のショートカット"
-
 #: usr/local/bin/voidbr-mango-shortcuts:165
-msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "VoidBR マンゴー ショートカット"
+msgid "Atalhos de teclado do VoidBR"
+msgstr "VoidBRのキーボードショートカット"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."

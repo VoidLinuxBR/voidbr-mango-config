@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,15 +20,15 @@ msgstr "Affiancato/Stack principale"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
-msgstr "Fascia Scorrevole / PaperWM"
+msgstr "Striscia Scorrevole/CartaWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
 msgstr "Spirale binaria"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "Griglia Bilanciata"
+msgid "Linhas e colunas equilibradas"
+msgstr "Linee e colonne equilibrate"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -36,7 +36,7 @@ msgstr "Finestra Unica / Schede"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
 msgid "Mestre Centralizado"
-msgstr "Maestro Centralizzato"
+msgstr "Maestro centralizzato"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
@@ -44,19 +44,19 @@ msgstr "Pila di finestre"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "Divisione verticale"
+msgstr "Divisione Verticale"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "Pila verticale"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "Griglia per finestra verticale"
+msgid "Linhas e colunas na vertical"
+msgstr "Righe e colonne verticali"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Scorritore verticale"
+msgstr "Scorrimento verticale"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -64,7 +64,7 @@ msgstr "Maestro a Destra"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "Distribuzione equilibrata"
+msgstr "Distribuzione Bilanciata"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
@@ -73,7 +73,7 @@ msgstr "Bilanciata Verticale"
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
 msgid "Layout %s"
-msgstr "Layout %s"
+msgstr "Disposizione %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
@@ -82,7 +82,7 @@ msgstr "Disposizione: %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 msgid "Clique: Próximo layout"
-msgstr "Clicca: Layout successivo"
+msgstr "Fare clic su: layout successivo"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"

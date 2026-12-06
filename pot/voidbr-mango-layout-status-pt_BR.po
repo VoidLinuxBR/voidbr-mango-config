@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -27,8 +27,8 @@ msgid "Espiral Binária"
 msgstr "Espiral Binária"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "Grade Balanceada"
+msgid "Linhas e colunas equilibradas"
+msgstr "Linhas e colunas equilibradas"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -51,8 +51,8 @@ msgid "Pilha Vertical"
 msgstr "Pilha Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "Grade de janelas vertical"
+msgid "Linhas e colunas na vertical"
+msgstr "Linhas e colunas na vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"

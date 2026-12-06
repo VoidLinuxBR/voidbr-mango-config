@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,35 +16,35 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
 msgid "Lado a Lado / Master-Stack"
-msgstr "나란히 / 마스터-스택"
+msgstr "나란히 / 마스터 스택"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
-msgstr "슬라이딩 바 / PaperWM"
+msgstr "슬라이딩 스트립 / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
 msgstr "동적 이진 나선"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Grade Balanceada Uniforme"
-msgstr "균일 균형 격자"
+msgid "Linhas e colunas de tamanho igual"
+msgstr "같은 크기의 행과 열"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "단일 창/전체 초점"
+msgstr "단일 창 / 전체 집중"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
-msgstr "중앙 집중형 마스터"
+msgstr "중앙 집중식 마스터"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Pilha de Janelas em Cartas"
-msgstr "카드 창 더미"
+msgid "Janelas empilhadas como um baralho"
+msgstr "카드 한 벌처럼 쌓인 창문"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "세로 화면 분할"
+msgstr "화면 세로 분할"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
@@ -56,4 +56,4 @@ msgstr "타일링 모드 선택기"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "MangoWM에서 창 배열 선택(또는 1-8 / Esc 누르기)"
+msgstr "MangoWM에서 창 배열을 선택하세요 (또는 1-8 / Esc를 누르세요)"

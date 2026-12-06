@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-calendar\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,4 +16,4 @@ msgstr ""
 
 #: usr/local/bin/voidbr-calendar:70
 msgid "Calendário"
-msgstr "行事曆"
+msgstr "日曆"

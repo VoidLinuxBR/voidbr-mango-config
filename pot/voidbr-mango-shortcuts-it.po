@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:06-0400\n"
+"PO-Revision-Date: 2026-12-06 09:06-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,11 +24,11 @@ msgstr "Ricarica la configurazione"
 
 #: usr/local/bin/voidbr-mango-shortcuts:21
 msgid "Encerrar sessão"
-msgstr "Esci"
+msgstr "Chiudere sessione"
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
 msgid "Bloquear a sessão (hyprlock)"
-msgstr "Bloccare la sessione (hyprlock)"
+msgstr "Blocca la sessione (hyprlock)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
@@ -43,8 +43,8 @@ msgid "Aplicativos"
 msgstr "Applicazioni"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
-msgid "Abrir terminal (foot)"
-msgstr "Aprire terminale (foot)"
+msgid "Abrir o terminal"
+msgstr "Aprire il terminale"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -68,19 +68,19 @@ msgstr "Cattura dell'intero schermo (salva e copia)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
 msgid "Captura de uma área (abre o satty para fazer anotações)"
-msgstr "Cattura di un'area (apre il satty per fare annotazioni)"
+msgstr "Catturare un'area (apre Satty per prendere appunti)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
 msgid "Menu de captura e gravação; gravando: parar e salvar"
-msgstr "Menu di acquisizione e registrazione; registrazione in corso: arresta e salva"
+msgstr "Menu di acquisizione e registrazione; registrazione: ferma e salva"
 
 #: usr/local/bin/voidbr-mango-shortcuts:37
 msgid "Janelas e Foco"
-msgstr "Finestre e messa a fuoco"
+msgstr "Finestre e Focalizzazione"
 
 #: usr/local/bin/voidbr-mango-shortcuts:38
 msgid "Fechar janela ativa"
-msgstr "Chiudere finestra attiva"
+msgstr "Chiudi la finestra attiva"
 
 #: usr/local/bin/voidbr-mango-shortcuts:39
 msgid "Alternar tela cheia"
@@ -96,7 +96,7 @@ msgstr "Alternare massimizzare"
 
 #: usr/local/bin/voidbr-mango-shortcuts:42
 msgid "Alternar modo flutuante"
-msgstr "Attiva/disattiva la modalità mobile"
+msgstr "Alternare la modalità flottante"
 
 #: usr/local/bin/voidbr-mango-shortcuts:43
 msgid "Próxima janela"
@@ -108,7 +108,7 @@ msgstr "Saltare tra le finestre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
-msgstr "Sposta lo stato attivo in base alla direzione"
+msgstr "Spostare il fuoco per direzione"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
 msgid "Trocar a posição da janela"
@@ -116,7 +116,7 @@ msgstr "Cambiare la posizione della finestra"
 
 #: usr/local/bin/voidbr-mango-shortcuts:47
 msgid "Minimizar janela"
-msgstr "Riduci a icona la finestra"
+msgstr "Minimizza finestra"
 
 #: usr/local/bin/voidbr-mango-shortcuts:48
 msgid "Restaurar janela minimizada"
@@ -124,7 +124,7 @@ msgstr "Ripristina finestra minimizzata"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
 msgid "Janela visível em todas as tags"
-msgstr "Finestra visibile su tutti i tag"
+msgstr "Finestra visibile in tutti i tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
@@ -136,23 +136,23 @@ msgstr "Mostrare / nascondere il blocco note"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
-msgstr "Sposta la finestra mobile"
+msgstr "Sposta finestra flottante"
 
 #: usr/local/bin/voidbr-mango-shortcuts:53
 msgid "Redimensionar janela"
-msgstr "Ridimensiona la finestra"
+msgstr "Ridimensionare finestra"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
 msgid "Workspaces / Tags"
-msgstr "Aree di lavoro/Tag"
+msgstr "Spazi di lavoro / Tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
 msgid "Ir para tag"
 msgstr "Vai al tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover janela para tag"
-msgstr "Sposta finestra sul tag"
+msgid "Mover a janela para outra tag"
+msgstr "Spostare la finestra in un altro tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
@@ -160,11 +160,11 @@ msgstr "Tag precedente / successivo"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
 msgid "Tag anterior / próxima com janelas"
-msgstr "Tag precedente/successivo con windows"
+msgstr "Scheda precedente / successiva con finestre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
 msgid "Levar janela para a tag vizinha"
-msgstr "Porta la finestra al tag vicino"
+msgstr "Portare la finestra al tag vicino"
 
 #: usr/local/bin/voidbr-mango-shortcuts:61
 msgid "Focar outro monitor"
@@ -176,11 +176,11 @@ msgstr "Portare la finestra su un altro monitor"
 
 #: usr/local/bin/voidbr-mango-shortcuts:64
 msgid "Layouts e Tiling"
-msgstr "Layout e piastrellatura"
+msgstr "Layout e Tiling"
 
 #: usr/local/bin/voidbr-mango-shortcuts:65
 msgid "Abrir menu gráfico de layouts"
-msgstr "Apri il menu del layout grafico"
+msgstr "Apri il menu grafico dei layout"
 
 #: usr/local/bin/voidbr-mango-shortcuts:66
 msgid "Ciclar para o próximo layout"
@@ -188,7 +188,7 @@ msgstr "Scorrere al layout successivo"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
-msgstr "Ripristina le proporzioni nello Scroller"
+msgstr "Reimpostare la proporzione nello Scroller"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
@@ -208,16 +208,13 @@ msgstr "Aumentare / diminuire spaziatura"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
 msgid "Ligar / desligar espaçamento"
-msgstr "Attiva/disattiva la spaziatura"
+msgstr "Accendere / spegnere la spaziatura"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
-msgid "Atalhos do VoidBR Mango"
-msgstr "Scorciatoie di VoidBR Mango"
-
 #: usr/local/bin/voidbr-mango-shortcuts:165
-msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "̈ Scorciatoie per Mango di VoidBR"
+msgid "Atalhos de teclado do VoidBR"
+msgstr "Scorciatoie da tastiera di VoidBR"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."
-msgstr "Scorciatoia per la ricerca..."
+msgstr "Cerca scorciatoia..."

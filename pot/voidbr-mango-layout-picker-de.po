@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
 msgid "Lado a Lado / Master-Stack"
-msgstr "Seite an Seite / Master-Stack"
+msgstr "Side-by-Side / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
@@ -27,8 +27,8 @@ msgid "Espiral Binária Dinâmica"
 msgstr "Dynamische binäre Spirale"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Grade Balanceada Uniforme"
-msgstr "Ausgewogener Gleichmäßiger Rost"
+msgid "Linhas e colunas de tamanho igual"
+msgstr "Linien und Spalten gleicher Größe"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
@@ -39,12 +39,12 @@ msgid "Mestre Centralizado"
 msgstr "Zentralisierter Meister"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Pilha de Janelas em Cartas"
-msgstr "Fensterstapel in Karten"
+msgid "Janelas empilhadas como um baralho"
+msgstr "Fenster gestapelt wie ein Kartenspiel"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "Vertikale Teilung der Bildschirme"
+msgstr "Vertikale Bildschirmteilung"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"

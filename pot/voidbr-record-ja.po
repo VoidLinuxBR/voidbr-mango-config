@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:08-0400\n"
+"PO-Revision-Date: 2026-12-06 09:08-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-record:21
 msgid "Vídeos"
-msgstr "動画"
+msgstr "ビデオ"
 
 #: usr/local/bin/voidbr-record:22
 msgid "Gravações"
@@ -31,8 +31,8 @@ msgid "Já existe uma gravação em andamento"
 msgstr "すでに録音が進行中です"
 
 #: usr/local/bin/voidbr-record:67
-msgid "Instale o wf-recorder:"
-msgstr "wf-recorder をインストールします。"
+msgid "Instale o pacote necessário com:"
+msgstr "次のコマンドで必要なパッケージをインストールしてください:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
@@ -48,7 +48,7 @@ msgstr "窓"
 
 #: usr/local/bin/voidbr-record:96
 msgid "tela inteira"
-msgstr "全画面表示"
+msgstr "全画面"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
@@ -56,7 +56,7 @@ msgstr "音付き"
 
 #: usr/local/bin/voidbr-record:111
 msgid "Gravação salva"
-msgstr "保存された録音"
+msgstr "録音が保存されました"
 
 #: usr/local/bin/voidbr-record:120
 msgid "Gravação em andamento (%s)"
@@ -67,5 +67,5 @@ msgid "Clique para parar e salvar"
 msgstr "クリックして停止して保存"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Uso:"
-msgstr "使用："
+msgid "Modo de uso:"
+msgstr "使用方法:"

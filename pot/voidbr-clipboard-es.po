@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-clipboard\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,4 +20,4 @@ msgstr "Portapapeles"
 
 #: usr/local/bin/voidbr-clipboard:14
 msgid "Histórico apagado"
-msgstr "Historial eliminado"
+msgstr "Historial borrado"

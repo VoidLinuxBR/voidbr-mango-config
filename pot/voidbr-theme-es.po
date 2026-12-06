@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "Fondo de pantalla (automático)"
+msgstr "Fondos de pantalla (automático)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -24,7 +24,7 @@ msgstr "Equilibrado"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "Android predeterminado, tonos suaves"
+msgstr "estándar de Android, tonos suaves"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
@@ -52,7 +52,7 @@ msgstr "sigue los colores reales del fondo de pantalla"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
-msgstr "Máxima fidelidad de color"
+msgstr "Fidelidad máxima a los colores"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -80,7 +80,7 @@ msgstr "Neutro"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
-msgstr "casi incoloro"
+msgstr "casi sin color"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
@@ -118,12 +118,12 @@ msgid "Pesquisar..."
 msgstr "Buscar..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "Esquema"
+msgid "Esquema de cores"
+msgstr "Esquema de colores"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "Colores tomados del fondo de pantalla (Esc cancela)"
+msgstr "Colores extraídos del fondo de pantalla (Esc cancela)"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -131,14 +131,14 @@ msgstr "Tema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "Tema actual: %s"
+msgid "Tema de cores atual: %s"
+msgstr "Tema de colores actual: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
 msgid ""
 "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "Tema aplicado: %s. Los nuevos terminales y aplicaciones GTK ahora se abren con los nuevos colores."
+msgstr "Tema aplicado: %s. Los terminales y apps GTK nuevos ya se abren con los colores nuevos."
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"

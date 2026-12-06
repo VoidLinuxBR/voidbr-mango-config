@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +21,7 @@ msgstr "Разрешение"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
-msgstr "Ставка обновления"
+msgstr "Частота обновления"
 
 #: usr/local/bin/voidbr-display:241
 #, python-format
@@ -35,7 +35,7 @@ msgstr "Мониторы"
 #: usr/local/bin/voidbr-display:262
 #, python-format
 msgid "Resolução, Hz e escala — salvo em %s"
-msgstr "Разрешение, Гц и масштаб — сохраняются в %s."
+msgstr "Разрешение, Гц и шкала — сохранено в %s"
 
 #: usr/local/bin/voidbr-display:277
 msgid "Manter as configurações"

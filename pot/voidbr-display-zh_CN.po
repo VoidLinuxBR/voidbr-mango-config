@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "解决"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
-msgstr "更新率"
+msgstr "刷新率"
 
 #: usr/local/bin/voidbr-display:241
 #, python-format
@@ -46,7 +46,7 @@ msgstr "返回之前的设置"
 
 #: usr/local/bin/voidbr-display:290
 msgid "Fechar a janela"
-msgstr "关闭窗口"
+msgstr "关上窗户"
 
 #: usr/local/bin/voidbr-display:293
 msgid "Aplicar as configurações"

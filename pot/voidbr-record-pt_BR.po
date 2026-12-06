@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:08-0400\n"
+"PO-Revision-Date: 2026-12-06 09:08-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -31,8 +31,8 @@ msgid "Já existe uma gravação em andamento"
 msgstr "Já existe uma gravação em andamento"
 
 #: usr/local/bin/voidbr-record:67
-msgid "Instale o wf-recorder:"
-msgstr "Instale o wf-recorder:"
+msgid "Instale o pacote necessário com:"
+msgstr "Instale o pacote necessário com:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
@@ -67,5 +67,5 @@ msgid "Clique para parar e salvar"
 msgstr "Clique para parar e salvar"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Uso:"
-msgstr "Uso:"
+msgid "Modo de uso:"
+msgstr "Modo de uso:"

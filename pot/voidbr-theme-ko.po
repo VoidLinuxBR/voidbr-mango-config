@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "배경화면(자동)"
+msgstr "배경화면 (자동)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -24,15 +24,15 @@ msgstr "균형 잡힌"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "Android 기본, 부드러운 톤"
+msgstr "안드로이드 기본, 부드러운 색조"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
-msgstr "떠는"
+msgstr "활기찬"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "cores mais saturadas"
-msgstr "채도가 더 높은 색상"
+msgstr "더 채도가 높은 색상"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "Expressivo"
@@ -48,7 +48,7 @@ msgstr "이미지에 충실한"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "배경화면의 실제 색상을 따라해보세요"
+msgstr "벽지의 실제 색상을 따릅니다"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
@@ -56,7 +56,7 @@ msgstr "색상에 대한 최대 충실도"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
-msgstr "이미지에 더 가깝습니다"
+msgstr "이미지에 더 가까이"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
@@ -64,7 +64,7 @@ msgstr "과일 샐러드"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
-msgstr "매우 다채로운"
+msgstr "아주 다채로운"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "Arco-íris"
@@ -76,7 +76,7 @@ msgstr "컬러 포인트, 중립 배경"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
-msgstr "중립적"
+msgstr "중립"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
@@ -84,7 +84,7 @@ msgstr "거의 색이 없는"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "단색화"
+msgstr "단색의"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
@@ -97,7 +97,7 @@ msgstr "%s에서 누락된 색상: %s"
 
 #: usr/local/bin/voidbr-theme:123
 msgid "Tema personalizado"
-msgstr "맞춤 테마"
+msgstr "사용자 지정 테마"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
@@ -115,11 +115,11 @@ msgstr "matugen 실패:"
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
-msgstr "찾으려면..."
+msgstr "검색..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "계획"
+msgid "Esquema de cores"
+msgstr "색상 구성"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
@@ -131,14 +131,14 @@ msgstr "주제"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "현재 주제: %s"
+msgid "Tema de cores atual: %s"
+msgstr "현재 색상 테마: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
 msgid ""
 "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "적용 테마: %s. 이제 새로운 GTK 터미널과 앱이 새로운 색상으로 열립니다."
+msgstr "적용된 테마: %s. 새로운 GTK 단말기와 앱이 이미 새로운 색상으로 열립니다."
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"

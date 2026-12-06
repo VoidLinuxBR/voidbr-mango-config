@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,27 +20,27 @@ msgstr "並排 / 主堆疊"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
-msgstr "滑動區 / PaperWM"
+msgstr "滑動條/PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
 msgstr "動態二元螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Grade Balanceada Uniforme"
-msgstr "均勻平衡網格"
+msgid "Linhas e colunas de tamanho igual"
+msgstr "等大小的行和列"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "單視窗/全焦點"
+msgstr "單一窗口 / 全面聚焦"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
 msgstr "集中主控"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Pilha de Janelas em Cartas"
-msgstr "字母上的一疊窗戶"
+msgid "Janelas empilhadas como um baralho"
+msgstr "窗戶像一副紙牌一樣堆疊起來"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"

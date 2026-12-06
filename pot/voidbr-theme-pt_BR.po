@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "Wallpaper (automático)"
+msgstr "Papel de parede (automático)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -118,8 +118,8 @@ msgid "Pesquisar..."
 msgstr "Pesquisar..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "Esquema"
+msgid "Esquema de cores"
+msgstr "Esquema de cores"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
@@ -131,8 +131,8 @@ msgstr "Tema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "Tema atual: %s"
+msgid "Tema de cores atual: %s"
+msgstr "Tema de cores atual: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format

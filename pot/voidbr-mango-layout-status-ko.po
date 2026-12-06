@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,27 +20,27 @@ msgstr "병렬/마스터 스택"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
-msgstr "슬라이딩 스트립 / PaperWM"
+msgstr "슬라이딩 바 / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
 msgstr "이진 나선"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "균형 잡힌 그리드"
+msgid "Linhas e colunas equilibradas"
+msgstr "균형 잡힌 행과 열"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
-msgstr "단일 창 / 탭"
+msgstr "단일 창/탭"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
 msgid "Mestre Centralizado"
-msgstr "중앙 집중식 마스터"
+msgstr "중앙 집중형 마스터"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "창 스택"
+msgstr "Windows 스택"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
@@ -51,8 +51,8 @@ msgid "Pilha Vertical"
 msgstr "수직 스택"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "수직 창문 격자"
+msgid "Linhas e colunas na vertical"
+msgstr "세로의 선과 열"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
@@ -64,7 +64,7 @@ msgstr "오른쪽의 주인"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "균형 잡힌 분포"
+msgstr "균형 분포"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"

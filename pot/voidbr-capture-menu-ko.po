@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,32 +15,32 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
-msgid "Capturar área"
-msgstr "영역 캡처"
+msgid "Capturar uma área"
+msgstr "영역을 캡처하다"
 
 #: usr/local/bin/voidbr-capture-menu:17
 msgid "Capturar tela inteira"
 msgstr "전체 화면 캡처"
 
 #: usr/local/bin/voidbr-capture-menu:18
-msgid "Capturar janela"
-msgstr "캡처 창"
+msgid "Capturar uma janela"
+msgstr "창 캡처"
 
 #: usr/local/bin/voidbr-capture-menu:19
-msgid "Gravar área"
-msgstr "영역 저장"
+msgid "Gravar uma área"
+msgstr "지역을 기록하세요"
 
 #: usr/local/bin/voidbr-capture-menu:20
 msgid "Gravar tela inteira"
-msgstr "전체 화면 녹화"
+msgstr "화면 전체 녹화"
 
 #: usr/local/bin/voidbr-capture-menu:21
-msgid "Gravar janela"
-msgstr "기록 창"
+msgid "Gravar uma janela"
+msgstr "창을 녹화하다"
 
 #: usr/local/bin/voidbr-capture-menu:22
-msgid "Gravar área com som"
-msgstr "소리가 있는 녹음 영역"
+msgid "Gravar uma área com som"
+msgstr "소리로 영역을 녹음하세요"
 
 #: usr/local/bin/voidbr-capture-menu:23
 msgid "Gravar tela inteira com som"

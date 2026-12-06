@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:08-0400\n"
+"PO-Revision-Date: 2026-12-06 09:08-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -31,12 +31,12 @@ msgid "Já existe uma gravação em andamento"
 msgstr "已有录音正在进行中"
 
 #: usr/local/bin/voidbr-record:67
-msgid "Instale o wf-recorder:"
-msgstr "安装 wf-recorder："
+msgid "Instale o pacote necessário com:"
+msgstr "使用以下命令安装所需的软件包："
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
-msgstr "录音失败"
+msgstr "录制失败"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
@@ -60,12 +60,12 @@ msgstr "录音已保存"
 
 #: usr/local/bin/voidbr-record:120
 msgid "Gravação em andamento (%s)"
-msgstr "正在录制 (%s)"
+msgstr "录音进行中 (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
 msgstr "点击以停止并保存"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Uso:"
-msgstr "用法："
+msgid "Modo de uso:"
+msgstr "使用方法："

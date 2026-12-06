@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "Risoluzione"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
-msgstr "Frequenza di aggiornamento"
+msgstr "Tasso di aggiornamento"
 
 #: usr/local/bin/voidbr-display:241
 #, python-format
@@ -29,12 +29,12 @@ msgstr "Area utile con questa scala: %s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
 msgid "Monitores"
-msgstr "Monitor"
+msgstr "Monitora"
 
 #: usr/local/bin/voidbr-display:262
 #, python-format
 msgid "Resolução, Hz e escala — salvo em %s"
-msgstr "Risoluzione, Hz e scala — salvato in %s"
+msgstr "Risoluzione, Hz e scala: salvati in %s"
 
 #: usr/local/bin/voidbr-display:277
 msgid "Manter as configurações"
@@ -50,11 +50,11 @@ msgstr "Chiudi la finestra"
 
 #: usr/local/bin/voidbr-display:293
 msgid "Aplicar as configurações"
-msgstr "Applicare le impostazioni"
+msgstr "Applica le impostazioni"
 
 #: usr/local/bin/voidbr-display:335
 #, python-format
 msgid ""
 "Manter estas configurações?\n"
 "Voltando à anterior em %s s..."
-msgstr "Mantenere queste impostazioni?\nTornando a quella precedente in %s s..."
+msgstr "Mantenere queste impostazioni?\nRitornando al precedente in %s s..."

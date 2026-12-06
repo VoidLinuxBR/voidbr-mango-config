@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +29,7 @@ msgstr "стандарт Android, мягкие тона"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
-msgstr "Яркий"
+msgstr "Вибрирующий"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "cores mais saturadas"
@@ -45,7 +45,7 @@ msgstr "смешение неожиданных тонов"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
-msgstr "Верный имиджу"
+msgstr "Верный изображению"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
@@ -57,7 +57,7 @@ msgstr "Максимальная верность цветам"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
-msgstr "еще ближе к изображению"
+msgstr "ещё ближе к изображению"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
@@ -73,7 +73,7 @@ msgstr "Радуга"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "destaque colorido, fundo neutro"
-msgstr "красочная подсветка, нейтральный фон"
+msgstr "цветной акцент, нейтральный фон"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
@@ -94,7 +94,7 @@ msgstr "только оттенки серого"
 #: usr/local/bin/voidbr-theme:96
 #, python-format
 msgid "Cores ausentes em %s: %s"
-msgstr "Отсутствуют цвета в %s: %s."
+msgstr "Отсутствующие цвета в %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
 msgid "Tema personalizado"
@@ -108,7 +108,7 @@ msgstr "Тема '%s' не существует. Темы: %s"
 #: usr/local/bin/voidbr-theme:153
 #, python-format
 msgid "Esquema '%s' não existe. Opções: %s"
-msgstr "Схема «%s» не существует. Опции: %s"
+msgstr "Схема '%s' не существует. Опции: %s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
@@ -119,12 +119,12 @@ msgid "Pesquisar..."
 msgstr "Поиск..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "Схема"
+msgid "Esquema de cores"
+msgstr "Цветовая схема"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "Цвета взяты из обоев (Esc для отмены)"
+msgstr "Цвета взяты из обоев (Esc отмена)"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -132,8 +132,8 @@ msgstr "Тема"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "Текущая тема: %s"
+msgid "Tema de cores atual: %s"
+msgstr "Текущая цветовая тема: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
@@ -143,7 +143,7 @@ msgstr "Применённая тема: %s. Новые терминалы и GT
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"
-msgstr "Прикладная тема"
+msgstr "Применённая тема"
 
 #: usr/local/bin/voidbr-theme:405
 msgid "Terminais e janelas novas já abrem com as cores novas."

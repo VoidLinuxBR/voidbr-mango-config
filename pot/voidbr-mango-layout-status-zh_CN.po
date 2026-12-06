@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,23 +16,23 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "并排 / 主堆栈"
+msgstr "并排/主堆栈"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
-msgstr "滑动条 / PaperWM"
+msgstr "滑动条/PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
 msgstr "二进制螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "平衡电网"
+msgid "Linhas e colunas equilibradas"
+msgstr "平衡的行和列"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
-msgstr "单一窗口/选项卡"
+msgstr "单一窗口 / 标签"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
 msgid "Mestre Centralizado"
@@ -48,15 +48,15 @@ msgstr "垂直分割"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
-msgstr "垂直堆栈"
+msgstr "垂直堆叠"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "垂直窗格"
+msgid "Linhas e colunas na vertical"
+msgstr "垂直的行和列"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "垂直卷轴"
+msgstr "垂直滚动条"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -73,7 +73,7 @@ msgstr "垂直平衡"
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
 msgid "Layout %s"
-msgstr "布局 %s"
+msgstr "布局%s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
@@ -82,11 +82,11 @@ msgstr "布局：%s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 msgid "Clique: Próximo layout"
-msgstr "点击：下一个布局"
+msgstr "单击：下一个布局"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"
-msgstr "右键单击：布局菜单"
+msgstr "右键点击：布局菜单"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Scroll: Alternar"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,40 +15,40 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
-msgid "Capturar área"
-msgstr "Capturer la zone"
+msgid "Capturar uma área"
+msgstr "Capturer une zone"
 
 #: usr/local/bin/voidbr-capture-menu:17
 msgid "Capturar tela inteira"
-msgstr "Capturer en plein écran"
+msgstr "Capturer l'écran entier"
 
 #: usr/local/bin/voidbr-capture-menu:18
-msgid "Capturar janela"
-msgstr "Fenêtre de capture"
+msgid "Capturar uma janela"
+msgstr "Capturer une fenêtre"
 
 #: usr/local/bin/voidbr-capture-menu:19
-msgid "Gravar área"
-msgstr "Enregistrer la zone"
+msgid "Gravar uma área"
+msgstr "Enregistrer une zone"
 
 #: usr/local/bin/voidbr-capture-menu:20
 msgid "Gravar tela inteira"
 msgstr "Enregistrer tout l'écran"
 
 #: usr/local/bin/voidbr-capture-menu:21
-msgid "Gravar janela"
-msgstr "Fenêtre d'enregistrement"
+msgid "Gravar uma janela"
+msgstr "Enregistrer une fenêtre"
 
 #: usr/local/bin/voidbr-capture-menu:22
-msgid "Gravar área com som"
-msgstr "Zone d'enregistrement avec son"
+msgid "Gravar uma área com som"
+msgstr "Enregistrer une zone avec du son"
 
 #: usr/local/bin/voidbr-capture-menu:23
 msgid "Gravar tela inteira com som"
-msgstr "Enregistrer l'écran entier avec le son"
+msgstr "Enregistrer en plein écran avec du son"
 
 #: usr/local/bin/voidbr-capture-menu:25
 msgid "Pesquisar..."
-msgstr "Rechercher..."
+msgstr "A chercher..."
 
 #: usr/local/bin/voidbr-capture-menu:31
 msgid "Captura"

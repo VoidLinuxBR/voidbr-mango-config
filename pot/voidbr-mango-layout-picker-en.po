@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -27,20 +27,20 @@ msgid "Espiral Binária Dinâmica"
 msgstr "Dynamic Binary Spiral"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Grade Balanceada Uniforme"
-msgstr "Uniform Balanced Grid"
+msgid "Linhas e colunas de tamanho igual"
+msgstr "Rows and columns of equal size"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "Single Window/Full Focus"
+msgstr "Single Window / Full Focus"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
 msgstr "Centralized Master"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Pilha de Janelas em Cartas"
-msgstr "Stack of Windows on Letters"
+msgid "Janelas empilhadas como um baralho"
+msgstr "Windows stacked like a deck of cards"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"

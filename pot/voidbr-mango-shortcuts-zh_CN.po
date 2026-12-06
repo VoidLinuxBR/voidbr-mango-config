@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:06-0400\n"
+"PO-Revision-Date: 2026-12-06 09:06-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "系统"
 
 #: usr/local/bin/voidbr-mango-shortcuts:20
 msgid "Recarregar configuração"
-msgstr "重新加载配置"
+msgstr "重新加载设置"
 
 #: usr/local/bin/voidbr-mango-shortcuts:21
 msgid "Encerrar sessão"
@@ -43,12 +43,12 @@ msgid "Aplicativos"
 msgstr "应用程序"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
-msgid "Abrir terminal (foot)"
-msgstr "打开终端（foot）"
+msgid "Abrir o terminal"
+msgstr "打开终端"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
-msgstr "应用程序启动器 (Rofi)"
+msgstr "应用启动器（Rofi）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:29
 msgid "Galeria de Papéis de Parede"
@@ -56,7 +56,7 @@ msgstr "壁纸库"
 
 #: usr/local/bin/voidbr-mango-shortcuts:30
 msgid "Histórico da área de transferência"
-msgstr "剪贴板历史记录"
+msgstr "剪贴板历史"
 
 #: usr/local/bin/voidbr-mango-shortcuts:32
 msgid "Captura e Gravação"
@@ -72,7 +72,7 @@ msgstr "捕获一个区域（打开 satty 进行注释）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
 msgid "Menu de captura e gravação; gravando: parar e salvar"
-msgstr "捕捉和录制菜单；录音：停止并保存"
+msgstr "捕获和录制菜单；正在录制：停止并保存"
 
 #: usr/local/bin/voidbr-mango-shortcuts:37
 msgid "Janelas e Foco"
@@ -104,7 +104,7 @@ msgstr "下一个窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:44
 msgid "Saltar entre janelas"
-msgstr "在窗口之间跳转"
+msgstr "在窗户间跳跃"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
@@ -120,11 +120,11 @@ msgstr "最小化窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:48
 msgid "Restaurar janela minimizada"
-msgstr "恢复最小化窗口"
+msgstr "恢复最小化的窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
 msgid "Janela visível em todas as tags"
-msgstr "窗口在所有标签上可见"
+msgstr "在所有标签中可见的窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
@@ -144,19 +144,19 @@ msgstr "调整窗口大小"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
 msgid "Workspaces / Tags"
-msgstr "工作区/标签"
+msgstr "工作区 / 标签"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
 msgid "Ir para tag"
 msgstr "转到标签"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover janela para tag"
-msgstr "将窗口移动到标签"
+msgid "Mover a janela para outra tag"
+msgstr "将窗口移动到另一个标签"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
-msgstr "上一个/下一个标签"
+msgstr "上一标签 / 下一标签"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
 msgid "Tag anterior / próxima com janelas"
@@ -164,7 +164,7 @@ msgstr "上一标签 / 下一标签带窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
 msgid "Levar janela para a tag vizinha"
-msgstr "将窗口带到相邻标签"
+msgstr "将窗口带到相邻的标签"
 
 #: usr/local/bin/voidbr-mango-shortcuts:61
 msgid "Focar outro monitor"
@@ -184,7 +184,7 @@ msgstr "打开布局图形菜单"
 
 #: usr/local/bin/voidbr-mango-shortcuts:66
 msgid "Ciclar para o próximo layout"
-msgstr "循环到下一个布局"
+msgstr "切换到下一个布局"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
@@ -192,11 +192,11 @@ msgstr "在滚动器中重置比例"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
-msgstr "循环纵横比预设"
+msgstr "循环比例预设"
 
 #: usr/local/bin/voidbr-mango-shortcuts:69
 msgid "Scroller: empilhar janela"
-msgstr "滚动条：堆栈窗口"
+msgstr "滚动条：堆叠窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:70
 msgid "Dwindle: alternar direção do split"
@@ -208,15 +208,12 @@ msgstr "增加 / 减少间距"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
 msgid "Ligar / desligar espaçamento"
-msgstr "打开/关闭间距"
+msgstr "开/关间距"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
-msgid "Atalhos do VoidBR Mango"
-msgstr "VoidBR 芒果快捷方式"
-
 #: usr/local/bin/voidbr-mango-shortcuts:165
-msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "󰘥 VoidBR 芒果快捷方式"
+msgid "Atalhos de teclado do VoidBR"
+msgstr "VoidBR 的键盘快捷键"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-wallpaper-picker\n"
-"POT-Creation-Date: 2026-12-06 08:59-0400\n"
-"PO-Revision-Date: 2026-12-06 08:59-0400\n"
+"POT-Creation-Date: 2026-12-06 09:10-0400\n"
+"PO-Revision-Date: 2026-12-06 09:10-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -21,7 +21,7 @@ msgstr "Bilder"
 #: usr/local/bin/voidbr-wallpaper-picker:175
 #: usr/local/bin/voidbr-wallpaper-picker:190
 msgid "Galeria de Papéis de Parede"
-msgstr "Wallpaper-Galerie"
+msgstr "Tapetengalerie"
 
 #: usr/local/bin/voidbr-wallpaper-picker:194
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"

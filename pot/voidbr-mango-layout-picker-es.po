@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,31 +20,31 @@ msgstr "Lado a lado / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
-msgstr "Tira Deslizante/PapelWM"
+msgstr "Banda Deslizante / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
 msgstr "Espiral Binaria Dinámica"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Grade Balanceada Uniforme"
-msgstr "Cuadrícula equilibrada uniforme"
+msgid "Linhas e colunas de tamanho igual"
+msgstr "Filas y columnas del mismo tamaño"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "Ventana Única / Enfoque Total"
+msgstr "Ventana única/enfoque completo"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
 msgstr "Maestro Centralizado"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Pilha de Janelas em Cartas"
-msgstr "Pila de Ventanas en Cartas"
+msgid "Janelas empilhadas como um baralho"
+msgstr "Ventanas apiladas como una baraja"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "División Vertical de Pantallas"
+msgstr "División de pantalla vertical"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
@@ -52,8 +52,8 @@ msgstr "Selector de diseños"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
-msgstr "Selector de modo de mosaico"
+msgstr "Selector de Modo de Tiling"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "Elija la organización de las ventanas en MangoWM (o presione 1-8 / Esc)"
+msgstr "Elija la disposición de las ventanas en MangoWM (o presione 1-8 / Esc)"

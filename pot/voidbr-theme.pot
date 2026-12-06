@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -118,7 +118,7 @@ msgid "Pesquisar..."
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
+msgid "Esquema de cores"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:188
@@ -131,7 +131,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
+msgid "Tema de cores atual: %s"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:401

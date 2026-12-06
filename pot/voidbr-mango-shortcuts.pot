@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:06-0400\n"
+"PO-Revision-Date: 2026-12-06 09:06-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -43,7 +43,7 @@ msgid "Aplicativos"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
-msgid "Abrir terminal (foot)"
+msgid "Abrir o terminal"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
@@ -151,7 +151,7 @@ msgid "Ir para tag"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover janela para tag"
+msgid "Mover a janela para outra tag"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
@@ -211,11 +211,8 @@ msgid "Ligar / desligar espaçamento"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
-msgid "Atalhos do VoidBR Mango"
-msgstr ""
-
 #: usr/local/bin/voidbr-mango-shortcuts:165
-msgid "󰘥 Atalhos do VoidBR Mango"
+msgid "Atalhos de teclado do VoidBR"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:176

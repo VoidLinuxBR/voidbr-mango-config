@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
-msgid "Capturar área"
+msgid "Capturar uma área"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:17
@@ -23,11 +23,11 @@ msgid "Capturar tela inteira"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:18
-msgid "Capturar janela"
+msgid "Capturar uma janela"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:19
-msgid "Gravar área"
+msgid "Gravar uma área"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:20
@@ -35,11 +35,11 @@ msgid "Gravar tela inteira"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:21
-msgid "Gravar janela"
+msgid "Gravar uma janela"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:22
-msgid "Gravar área com som"
+msgid "Gravar uma área com som"
 msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:23

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-lock\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 
 #: usr/local/bin/voidbr-lock:16
 msgid "Bloqueio de tela"
-msgstr "锁屏"
+msgstr "屏幕锁定"
 
 #: usr/local/bin/voidbr-lock:16
-msgid "Instale o hyprlock:"
-msgstr "安装 hyprlock："
+msgid "Instale o pacote necessário com:"
+msgstr "使用以下命令安装所需的包："

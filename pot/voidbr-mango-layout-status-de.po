@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "Side-by-Side / Master-Stack"
+msgstr "Seite an Seite / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
@@ -27,8 +27,8 @@ msgid "Espiral Binária"
 msgstr "Binäre Spirale"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "Ausgeglichene Bewertung"
+msgid "Linhas e colunas equilibradas"
+msgstr "Ausgewogene Zeilen und Spalten"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -36,27 +36,27 @@ msgstr "Einzelnes Fenster/Registerkarten"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
 msgid "Mestre Centralizado"
-msgstr "Zentraler Meister"
+msgstr "Zentralisierter Meister"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "Stapel von Windows"
+msgstr "Fensterstapel"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "Vertikale Teilung"
+msgstr "Vertikale Aufteilung"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "Vertikaler Stapel"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "Vertikales Fenstergitter"
+msgid "Linhas e colunas na vertical"
+msgstr "Vertikale Zeilen und Spalten"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Vertikaler Scroller"
+msgstr "Vertikaler Bildlauf"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -68,7 +68,7 @@ msgstr "Ausgewogene Verteilung"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "Vertikal ausgewogen"
+msgstr "Vertikal ausbalanciert"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format

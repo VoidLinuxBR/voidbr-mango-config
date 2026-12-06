@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,36 +15,36 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
-msgid "Capturar área"
-msgstr "領域をキャプチャ"
+msgid "Capturar uma área"
+msgstr "エリアを捕らえる"
 
 #: usr/local/bin/voidbr-capture-menu:17
 msgid "Capturar tela inteira"
-msgstr "全画面をキャプチャする"
+msgstr "全画面キャプチャ"
 
 #: usr/local/bin/voidbr-capture-menu:18
-msgid "Capturar janela"
-msgstr "キャプチャウィンドウ"
+msgid "Capturar uma janela"
+msgstr "ウィンドウをキャプチャする"
 
 #: usr/local/bin/voidbr-capture-menu:19
-msgid "Gravar área"
+msgid "Gravar uma área"
 msgstr "エリアを記録する"
 
 #: usr/local/bin/voidbr-capture-menu:20
 msgid "Gravar tela inteira"
-msgstr "画面全体を録画する"
+msgstr "全画面を録画する"
 
 #: usr/local/bin/voidbr-capture-menu:21
-msgid "Gravar janela"
-msgstr "記録ウィンドウ"
+msgid "Gravar uma janela"
+msgstr "ウィンドウを記録する"
 
 #: usr/local/bin/voidbr-capture-menu:22
-msgid "Gravar área com som"
-msgstr "音声付き録音エリア"
+msgid "Gravar uma área com som"
+msgstr "音付きでエリアを録画する"
 
 #: usr/local/bin/voidbr-capture-menu:23
 msgid "Gravar tela inteira com som"
-msgstr "音声付きで画面全体を録画する"
+msgstr "全画面を音声付きで録画する"
 
 #: usr/local/bin/voidbr-capture-menu:25
 msgid "Pesquisar..."

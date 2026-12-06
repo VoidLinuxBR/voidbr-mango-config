@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 08:54-0400\n"
-"PO-Revision-Date: 2026-12-06 08:54-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,11 +24,11 @@ msgstr "Bande coulissante / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
-msgstr "Spirale Binaire Dynamique"
+msgstr "Spirale binaire dynamique"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Grade Balanceada Uniforme"
-msgstr "Grille équilibrée uniforme"
+msgid "Linhas e colunas de tamanho igual"
+msgstr "Lignes et colonnes de taille égale"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
@@ -39,20 +39,20 @@ msgid "Mestre Centralizado"
 msgstr "Maître centralisé"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Pilha de Janelas em Cartas"
-msgstr "Pile de fenêtres sur les lettres"
+msgid "Janelas empilhadas como um baralho"
+msgstr "Windows empilés comme un jeu de cartes"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "Division verticale de l'écran"
+msgstr "Division verticale des écrans"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
-msgstr "Sélecteur de mise en page"
+msgstr "Sélecteur de mises en page"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
-msgstr "Sélecteur de mode de carrelage"
+msgstr "Sélecteur de mode de mosaïque"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"

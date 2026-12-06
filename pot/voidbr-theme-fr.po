@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr "Équilibré"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "Android par défaut, tons doux"
+msgstr "motif Android, tons doux"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
@@ -40,7 +40,7 @@ msgstr "Expressif"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "mélange des tons inattendus"
+msgstr "mélange de tons inattendus"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
@@ -80,7 +80,7 @@ msgstr "Neutre"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
-msgstr "presque incolore"
+msgstr "presque sans couleur"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
@@ -88,7 +88,7 @@ msgstr "Monochromatique"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
-msgstr "seulement des nuances de gris"
+msgstr "seulement des tons de gris"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
@@ -102,12 +102,12 @@ msgstr "Thème personnalisé"
 #: usr/local/bin/voidbr-theme:129
 #, python-format
 msgid "Tema '%s' não existe. Temas: %s"
-msgstr "Le thème '%s' n'existe pas. Thèmes : %s"
+msgstr "Le thème '%s' n'existe pas. Thèmes : %s"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
 msgid "Esquema '%s' não existe. Opções: %s"
-msgstr "Le schéma '%s' n'existe pas. Options : %s"
+msgstr "Le schéma '%s' n'existe pas. Options : %s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
@@ -118,8 +118,8 @@ msgid "Pesquisar..."
 msgstr "Rechercher..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "Schéma"
+msgid "Esquema de cores"
+msgstr "Schéma de couleurs"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
@@ -131,14 +131,14 @@ msgstr "Thème"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "Thème actuel : %s"
+msgid "Tema de cores atual: %s"
+msgstr "Thème de couleurs actuel : %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
 msgid ""
 "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "Thème appliqué : %s. Les nouveaux terminaux et applications GTK s'ouvrent désormais avec les nouvelles couleurs."
+msgstr "Thème appliqué : %s. Les terminaux et les applications GTK s'ouvrent déjà avec les nouvelles couleurs."
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"
@@ -146,4 +146,4 @@ msgstr "Thème appliqué"
 
 #: usr/local/bin/voidbr-theme:405
 msgid "Terminais e janelas novas já abrem com as cores novas."
-msgstr "De nouveaux terminaux et fenêtres s'ouvrent désormais avec de nouvelles couleurs."
+msgstr "Les terminaux et les nouvelles fenêtres s'ouvrent déjà avec les nouvelles couleurs."

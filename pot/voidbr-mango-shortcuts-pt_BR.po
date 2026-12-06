@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:06-0400\n"
+"PO-Revision-Date: 2026-12-06 09:06-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -43,8 +43,8 @@ msgid "Aplicativos"
 msgstr "Aplicativos"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
-msgid "Abrir terminal (foot)"
-msgstr "Abrir terminal (foot)"
+msgid "Abrir o terminal"
+msgstr "Abrir o terminal"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -132,7 +132,7 @@ msgstr "Janela sempre por cima (overlay)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
 msgid "Mostrar / esconder o scratchpad"
-msgstr "Mostrar / esconder o scratchpad"
+msgstr "Mostrar / esconder o bloco de notas"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
@@ -144,15 +144,15 @@ msgstr "Redimensionar janela"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
 msgid "Workspaces / Tags"
-msgstr "Workspaces / Tags"
+msgstr "Espaços de trabalho / Tags"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
 msgid "Ir para tag"
 msgstr "Ir para tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover janela para tag"
-msgstr "Mover janela para tag"
+msgid "Mover a janela para outra tag"
+msgstr "Mover a janela para outra tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
@@ -211,12 +211,9 @@ msgid "Ligar / desligar espaçamento"
 msgstr "Ligar / desligar espaçamento"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
-msgid "Atalhos do VoidBR Mango"
-msgstr "Atalhos do VoidBR Mango"
-
 #: usr/local/bin/voidbr-mango-shortcuts:165
-msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "󰘥 Atalhos do VoidBR Mango"
+msgid "Atalhos de teclado do VoidBR"
+msgstr "Atalhos de teclado do VoidBR"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 08:57-0400\n"
-"PO-Revision-Date: 2026-12-06 08:57-0400\n"
+"POT-Creation-Date: 2026-12-06 09:08-0400\n"
+"PO-Revision-Date: 2026-12-06 09:08-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -23,12 +23,12 @@ msgid "Encerrar a sessão"
 msgstr "登出"
 
 #: usr/local/bin/voidbr-power-menu:13
-msgid "Suspender"
-msgstr "暫停"
+msgid "Suspender o computador"
+msgstr "將電腦進入暫停狀態"
 
 #: usr/local/bin/voidbr-power-menu:14
 msgid "Reiniciar o computador"
-msgstr "重新啟動計算機"
+msgstr "重新啟動電腦"
 
 #: usr/local/bin/voidbr-power-menu:15
 msgid "Desligar o computador"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-about\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,8 +16,8 @@ msgstr ""
 
 #: usr/local/bin/voidbr-about:12
 msgid "Sobre o VoidBR"
-msgstr "Über das VoidBR"
+msgstr "Über VoidBR"
 
 #: usr/local/bin/voidbr-about:19
 msgid "Fechar a janela"
-msgstr "Schließen Sie das Fenster"
+msgstr "Das Fenster schließen"

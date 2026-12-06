@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -40,7 +40,7 @@ msgstr "Espressivo"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "mescola toni inaspettati"
+msgstr "mescola toni inattesi"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
@@ -52,7 +52,7 @@ msgstr "segue i colori reali dello sfondo"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
-msgstr "Massima fedeltà dei colori"
+msgstr "Massima fedeltà ai colori"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -60,7 +60,7 @@ msgstr "ancora più vicino all'immagine"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
-msgstr "Macedonia"
+msgstr "Insalata di frutta"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
@@ -84,7 +84,7 @@ msgstr "quasi senza colore"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "Monocromo"
+msgstr "Monocromatico"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
@@ -102,7 +102,7 @@ msgstr "Tema personalizzato"
 #: usr/local/bin/voidbr-theme:129
 #, python-format
 msgid "Tema '%s' não existe. Temas: %s"
-msgstr "Il tema \"%s\" non esiste. Temi: %s"
+msgstr "Il tema '%s' non esiste. Temi: %s"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
@@ -115,11 +115,11 @@ msgstr "matugen ha fallito:"
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
-msgstr "Per cercare..."
+msgstr "Cercare..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "Schema"
+msgid "Esquema de cores"
+msgstr "Schema dei colori"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
@@ -131,14 +131,14 @@ msgstr "Tema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "Tema attuale: %s"
+msgid "Tema de cores atual: %s"
+msgstr "Tema di colori attuale: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
 msgid ""
 "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "Tema applicato: %s. Nuovi terminali e app GTK ora si aprono con i nuovi colori."
+msgstr "Tema applicato: %s. Terminali e app GTK nuovi si aprono già con i nuovi colori."
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"

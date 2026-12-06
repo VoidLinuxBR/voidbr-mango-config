@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:08-0400\n"
+"PO-Revision-Date: 2026-12-06 09:08-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -28,11 +28,11 @@ msgstr "Grabación"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "Ya hay una grabación en progreso."
+msgstr "Ya existe una grabación en curso"
 
 #: usr/local/bin/voidbr-record:67
-msgid "Instale o wf-recorder:"
-msgstr "Instale la grabadora wf:"
+msgid "Instale o pacote necessário com:"
+msgstr "Instale el paquete necesario con:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
@@ -48,7 +48,7 @@ msgstr "ventana"
 
 #: usr/local/bin/voidbr-record:96
 msgid "tela inteira"
-msgstr "pantalla completa"
+msgstr "tela entera"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
@@ -67,5 +67,5 @@ msgid "Clique para parar e salvar"
 msgstr "Haga clic para detener y guardar"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Uso:"
-msgstr "Usar:"
+msgid "Modo de uso:"
+msgstr "Modo de uso:"

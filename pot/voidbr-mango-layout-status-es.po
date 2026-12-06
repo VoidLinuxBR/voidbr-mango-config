@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:05-0400\n"
+"PO-Revision-Date: 2026-12-06 09:05-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -27,8 +27,8 @@ msgid "Espiral Binária"
 msgstr "Espiral Binaria"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Grade Balanceada"
-msgstr "Cuadrícula equilibrada"
+msgid "Linhas e colunas equilibradas"
+msgstr "Filas y columnas equilibradas"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -48,15 +48,15 @@ msgstr "División Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
-msgstr "Pila vertical"
+msgstr "Pila Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade de janelas vertical"
-msgstr "Reja de ventanas vertical"
+msgid "Linhas e colunas na vertical"
+msgstr "Filas y columnas en vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Desplazador Vertical"
+msgstr "Desplazador vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -64,11 +64,11 @@ msgstr "Maestro de la derecha"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "Distribución equilibrada"
+msgstr "Distribución Equilibrada"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "Balanceada Vertical"
+msgstr "Equilibrado vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
@@ -82,12 +82,12 @@ msgstr "Diseño: %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 msgid "Clique: Próximo layout"
-msgstr "Haga clic en: Siguiente diseño"
+msgstr "Haga clic: Siguiente diseño"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"
-msgstr "Clic derecho: Menú de diseños"
+msgstr "Haga clic derecho: menú Diseño"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Scroll: Alternar"
-msgstr "Desplazarse: alternar"
+msgstr "Desplazamiento: Alternar"

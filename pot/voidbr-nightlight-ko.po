@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-nightlight\n"
-"POT-Creation-Date: 2026-12-06 08:57-0400\n"
-"PO-Revision-Date: 2026-12-06 08:57-0400\n"
+"POT-Creation-Date: 2026-12-06 09:08-0400\n"
+"PO-Revision-Date: 2026-12-06 09:08-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,15 +16,15 @@ msgstr ""
 
 #: usr/local/bin/voidbr-nightlight:21
 msgid "Luz noturna"
-msgstr "야간 조명"
+msgstr "야간등"
 
 #: usr/local/bin/voidbr-nightlight:21
-msgid "Instale o wlsunset:"
-msgstr "wlsunset를 설치하세요:"
+msgid "Instale o pacote necessário com:"
+msgstr "다음으로 필요한 패키지를 설치하세요:"
 
 #: usr/local/bin/voidbr-nightlight:30
 msgid "Luz noturna: ATIVADA"
-msgstr "야간 조명: 켜짐"
+msgstr "야간 등: 켜짐"
 
 #: usr/local/bin/voidbr-nightlight:30
 msgid "Clique: desativar"

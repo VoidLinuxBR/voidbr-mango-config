@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,11 +16,11 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "壁紙（自動）"
+msgstr "壁紙（自動）」"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
-msgstr "バランスのとれた"
+msgstr "バランスの取れた"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
@@ -28,7 +28,7 @@ msgstr "Androidの標準、柔らかいトーン"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
-msgstr "活気に満ちた"
+msgstr "活気のある"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "cores mais saturadas"
@@ -36,11 +36,11 @@ msgstr "より鮮やかな色"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "Expressivo"
-msgstr "表現力豊かな"
+msgstr "表現力豊か"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "予想外の色合いの混合"
+msgstr "予期しない色合いの混合"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
@@ -48,15 +48,15 @@ msgstr "イメージに忠実"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "壁紙の実際の色に従ってください"
+msgstr "壁紙の実際の色に従います"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
-msgstr "最大限の色忠実度"
+msgstr "色の最大限の忠実さ"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
-msgstr "さらにイメージに近づきました"
+msgstr "画像にさらに近い"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
@@ -64,7 +64,7 @@ msgstr "フルーツサラダ"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
-msgstr "とてもカラフルな"
+msgstr "とてもカラフル"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "Arco-íris"
@@ -80,7 +80,7 @@ msgstr "ニュートラル"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
-msgstr "ほぼ無色"
+msgstr "ほとんど色がない"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
@@ -88,7 +88,7 @@ msgstr "モノクローム"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
-msgstr "グレーの色合いだけ"
+msgstr "灰色のトーンのみ"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
@@ -107,7 +107,7 @@ msgstr "テーマ '%s' は存在しません。テーマ: %s"
 #: usr/local/bin/voidbr-theme:153
 #, python-format
 msgid "Esquema '%s' não existe. Opções: %s"
-msgstr "スキーマ「%s」は存在しません。オプション: %s"
+msgstr "スキーマ '%s' は存在しません。オプション: %s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
@@ -118,12 +118,12 @@ msgid "Pesquisar..."
 msgstr "検索..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "スキーム"
+msgid "Esquema de cores"
+msgstr "カラースキーム"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "壁紙から取得した色 (Esc キーでキャンセル)"
+msgstr "壁紙から取った色（Escでキャンセル）"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -131,8 +131,8 @@ msgstr "テーマ"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "現在のトピック: %s"
+msgid "Tema de cores atual: %s"
+msgstr "現在のカラーテーマ: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
@@ -146,4 +146,4 @@ msgstr "適用されたテーマ"
 
 #: usr/local/bin/voidbr-theme:405
 msgid "Terminais e janelas novas já abrem com as cores novas."
-msgstr "新しい端末とウィンドウが新しい色で開きます。"
+msgstr "新しいターミナルやウィンドウはすでに新しい色で開きます。"

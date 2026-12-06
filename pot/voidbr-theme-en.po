@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr "Balanced"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "Android default, soft tones"
+msgstr "Android standard, soft tones"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
@@ -40,19 +40,19 @@ msgstr "Expressive"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "mixes unexpected tones"
+msgstr "mix unexpected tones"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
-msgstr "True to the image"
+msgstr "Faithful to the image"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "Follow the real colors of the wallpaper"
+msgstr "follows the real colors of the wallpaper"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
-msgstr "Maximum color fidelity"
+msgstr "Maximum fidelity to the colors"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -84,7 +84,7 @@ msgstr "almost colorless"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "Monochrome"
+msgstr "Monochromatic"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
@@ -93,7 +93,7 @@ msgstr "only shades of gray"
 #: usr/local/bin/voidbr-theme:96
 #, python-format
 msgid "Cores ausentes em %s: %s"
-msgstr "Missing colors in %s: %s"
+msgstr "Colors missing in %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
 msgid "Tema personalizado"
@@ -102,12 +102,12 @@ msgstr "Custom theme"
 #: usr/local/bin/voidbr-theme:129
 #, python-format
 msgid "Tema '%s' não existe. Temas: %s"
-msgstr "Theme '%s' does not exist. Themes: %s"
+msgstr "'Theme '%s' does not exist. Themes: %s'"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
 msgid "Esquema '%s' não existe. Opções: %s"
-msgstr "Schema '%s' does not exist. Options: %s"
+msgstr "'%s' schema does not exist. Options: %s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
@@ -118,8 +118,8 @@ msgid "Pesquisar..."
 msgstr "Search..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "Scheme"
+msgid "Esquema de cores"
+msgstr "Color scheme"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
@@ -131,8 +131,8 @@ msgstr "Theme"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "Current topic: %s"
+msgid "Tema de cores atual: %s"
+msgstr "Current color theme: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format

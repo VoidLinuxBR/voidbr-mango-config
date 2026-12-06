@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 08:55-0400\n"
-"PO-Revision-Date: 2026-12-06 08:55-0400\n"
+"POT-Creation-Date: 2026-12-06 09:06-0400\n"
+"PO-Revision-Date: 2026-12-06 09:06-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "체계"
 
 #: usr/local/bin/voidbr-mango-shortcuts:20
 msgid "Recarregar configuração"
-msgstr "설정 재설정"
+msgstr "구성 다시 로드"
 
 #: usr/local/bin/voidbr-mango-shortcuts:21
 msgid "Encerrar sessão"
@@ -32,7 +32,7 @@ msgstr "세션 잠금(hyprlock)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
-msgstr "바로가기 도움말 창"
+msgstr "단축키 도움말 창"
 
 #: usr/local/bin/voidbr-mango-shortcuts:24
 msgid "Trocar tema de cores"
@@ -40,11 +40,11 @@ msgstr "색상 테마 변경"
 
 #: usr/local/bin/voidbr-mango-shortcuts:26
 msgid "Aplicativos"
-msgstr "응용"
+msgstr "애플리케이션"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
-msgid "Abrir terminal (foot)"
-msgstr "터미널 열기 (foot)"
+msgid "Abrir o terminal"
+msgstr "터미널 열기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -88,7 +88,7 @@ msgstr "전체 화면 전환"
 
 #: usr/local/bin/voidbr-mango-shortcuts:40
 msgid "Tela cheia falsa (dentro do espaço da janela)"
-msgstr "가짜 전체 화면(창 공간 내)"
+msgstr "가짜 전체 화면 (창 안의 공간 내)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:41
 msgid "Alternar maximizar"
@@ -104,11 +104,11 @@ msgstr "다음 창"
 
 #: usr/local/bin/voidbr-mango-shortcuts:44
 msgid "Saltar entre janelas"
-msgstr "창 사이를 이동"
+msgstr "창들 사이를 뛰어다니다"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
-msgstr "방향별로 초점 이동"
+msgstr "방향으로 초점 이동"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
 msgid "Trocar a posição da janela"
@@ -124,15 +124,15 @@ msgstr "최소화된 창 복원"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
 msgid "Janela visível em todas as tags"
-msgstr "모든 태그에 창이 표시됨"
+msgstr "모든 태그에서 보이는 창"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
-msgstr "창은 항상 위에 있음(오버레이)"
+msgstr "항상 위에 있는 창 (오버레이)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
 msgid "Mostrar / esconder o scratchpad"
-msgstr "스크래치패드 표시/숨기기"
+msgstr "스크래치패드 표시 / 숨기기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
@@ -151,8 +151,8 @@ msgid "Ir para tag"
 msgstr "태그로 이동"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover janela para tag"
-msgstr "창을 태그로 이동"
+msgid "Mover a janela para outra tag"
+msgstr "창을 다른 태그로 이동하기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
@@ -160,11 +160,11 @@ msgstr "이전 태그 / 다음 태그"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
 msgid "Tag anterior / próxima com janelas"
-msgstr "창이 있는 이전/다음 태그"
+msgstr "이전/다음 탭 창으로"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
 msgid "Levar janela para a tag vizinha"
-msgstr "창을 인접한 태그로 이동"
+msgstr "창을 이웃 태그로 이동"
 
 #: usr/local/bin/voidbr-mango-shortcuts:61
 msgid "Focar outro monitor"
@@ -188,7 +188,7 @@ msgstr "다음 레이아웃으로 전환"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
-msgstr "스크롤러에서 종횡비 재설정"
+msgstr "스크롤러에서 비율 초기화"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
@@ -196,7 +196,7 @@ msgstr "비율 프리셋 순환"
 
 #: usr/local/bin/voidbr-mango-shortcuts:69
 msgid "Scroller: empilhar janela"
-msgstr "스크롤러: 스택 창"
+msgstr "스크롤러: 창 쌓기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:70
 msgid "Dwindle: alternar direção do split"
@@ -208,16 +208,13 @@ msgstr "간격 늘리기 / 줄이기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
 msgid "Ligar / desligar espaçamento"
-msgstr "간격 켜기/끄기"
+msgstr "간격 켜기 / 끄기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
-msgid "Atalhos do VoidBR Mango"
-msgstr "VoidBR 망고의 단축키"
-
 #: usr/local/bin/voidbr-mango-shortcuts:165
-msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "·VoidBR 망고 단축키"
+msgid "Atalhos de teclado do VoidBR"
+msgstr "VoidBR의 키보드 단축키"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."
-msgstr "바로가기 검색..."
+msgstr "바로 가기 검색..."

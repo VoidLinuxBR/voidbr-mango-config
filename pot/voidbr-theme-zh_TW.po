@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:58-0400\n"
-"PO-Revision-Date: 2026-12-06 08:58-0400\n"
+"POT-Creation-Date: 2026-12-06 09:09-0400\n"
+"PO-Revision-Date: 2026-12-06 09:09-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "壁紙（自動）"
+msgstr "桌布（自動）"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -24,11 +24,11 @@ msgstr "平衡的"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "Android默認，柔和的鈴聲"
+msgstr "Android 標準，柔和色調"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
-msgstr "充滿活力"
+msgstr "充滿活力的"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "cores mais saturadas"
@@ -36,7 +36,7 @@ msgstr "更飽和的顏色"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "Expressivo"
-msgstr "富有表現力"
+msgstr "富有表情的"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
@@ -48,7 +48,7 @@ msgstr "忠於形象"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "遵循壁紙的真實顏色"
+msgstr "跟隨壁紙的真實顏色"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
@@ -56,7 +56,7 @@ msgstr "對顏色的最大忠實度"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
-msgstr "更接近影像"
+msgstr "更加接近圖像"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
@@ -64,7 +64,7 @@ msgstr "水果沙拉"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
-msgstr "非常豐富多彩"
+msgstr "色彩鮮豔"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "Arco-íris"
@@ -72,11 +72,11 @@ msgstr "彩虹"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "destaque colorido, fundo neutro"
-msgstr "彩色亮點，中性背景"
+msgstr "彩色重點，中性背景"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
-msgstr "中性的"
+msgstr "中性"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
@@ -84,11 +84,11 @@ msgstr "幾乎無色"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "單色"
+msgstr "單色的"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
-msgstr "只有灰色陰影"
+msgstr "僅灰色調"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
@@ -102,7 +102,7 @@ msgstr "自訂主題"
 #: usr/local/bin/voidbr-theme:129
 #, python-format
 msgid "Tema '%s' não existe. Temas: %s"
-msgstr "主題“%s”不存在。主題：%s"
+msgstr "主題 '%s' 不存在。主題：%s"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
@@ -111,19 +111,19 @@ msgstr "模式 '%s' 不存在。選項：%s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
-msgstr "馬圖根失敗："
+msgstr "matugen 失敗："
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
 msgstr "搜索..."
 
 #: usr/local/bin/voidbr-theme:188
-msgid "Esquema"
-msgstr "計劃"
+msgid "Esquema de cores"
+msgstr "色彩方案"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "取自壁紙的顏色（Esc 取消）"
+msgstr "從桌布取得的顏色（Esc 取消）"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -131,8 +131,8 @@ msgstr "主題"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema atual: %s"
-msgstr "目前主題：%s"
+msgid "Tema de cores atual: %s"
+msgstr "當前色彩主題：%s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format

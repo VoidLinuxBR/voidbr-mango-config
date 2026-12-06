@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 08:53-0400\n"
-"PO-Revision-Date: 2026-12-06 08:53-0400\n"
+"POT-Creation-Date: 2026-12-06 09:04-0400\n"
+"PO-Revision-Date: 2026-12-06 09:04-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,36 +15,36 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
-msgid "Capturar área"
-msgstr "Erfassungsbereich"
+msgid "Capturar uma área"
+msgstr "Einen Bereich erfassen"
 
 #: usr/local/bin/voidbr-capture-menu:17
 msgid "Capturar tela inteira"
 msgstr "Erfassen Sie den Vollbildmodus"
 
 #: usr/local/bin/voidbr-capture-menu:18
-msgid "Capturar janela"
-msgstr "Capture-Fenster"
+msgid "Capturar uma janela"
+msgstr "Erfassen Sie ein Fenster"
 
 #: usr/local/bin/voidbr-capture-menu:19
-msgid "Gravar área"
-msgstr "Bereich aufzeichnen"
+msgid "Gravar uma área"
+msgstr "Einen Bereich aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:20
 msgid "Gravar tela inteira"
-msgstr "Den gesamten Bildschirm aufnehmen"
+msgstr "Nehmen Sie den gesamten Bildschirm auf"
 
 #: usr/local/bin/voidbr-capture-menu:21
-msgid "Gravar janela"
-msgstr "Aufnahmefenster"
+msgid "Gravar uma janela"
+msgstr "Nehmen Sie ein Fenster auf"
 
 #: usr/local/bin/voidbr-capture-menu:22
-msgid "Gravar área com som"
-msgstr "Bereich mit Ton aufnehmen"
+msgid "Gravar uma área com som"
+msgstr "Einen Bereich mit Ton aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:23
 msgid "Gravar tela inteira com som"
-msgstr "Nehmen Sie den Vollbildmodus mit Ton auf"
+msgstr "Den gesamten Bildschirm mit Ton aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:25
 msgid "Pesquisar..."

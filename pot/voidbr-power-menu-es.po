@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:46-0400\n"
+"PO-Revision-Date: 2026-12-06 08:46-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,25 +15,25 @@ msgstr ""
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-power-menu:11
-msgid "Bloquear"
-msgstr "Bloquear"
+msgid "Bloquear a tela"
+msgstr "Bloquear la pantalla"
 
 #: usr/local/bin/voidbr-power-menu:12
-msgid "Sair da sessão"
-msgstr "abandonar la sesión"
+msgid "Encerrar a sessão"
+msgstr "Cerrar sesión"
 
 #: usr/local/bin/voidbr-power-menu:13
 msgid "Suspender"
 msgstr "Suspender"
 
 #: usr/local/bin/voidbr-power-menu:14
-msgid "Reiniciar"
-msgstr "Reiniciar"
+msgid "Reiniciar o computador"
+msgstr "Reinicia la computadora"
 
 #: usr/local/bin/voidbr-power-menu:15
-msgid "Desligar"
-msgstr "Desligar"
+msgid "Desligar o computador"
+msgstr "Apagar la computadora"
 
 #: usr/local/bin/voidbr-power-menu:18
-msgid "Energia"
-msgstr "Energía"
+msgid "Opções de energia"
+msgstr "Opciones de energía"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:46-0400\n"
+"PO-Revision-Date: 2026-12-06 08:46-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,25 +15,25 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: usr/local/bin/voidbr-power-menu:11
-msgid "Bloquear"
-msgstr "封鎖"
+msgid "Bloquear a tela"
+msgstr "鎖在布料上"
 
 #: usr/local/bin/voidbr-power-menu:12
-msgid "Sair da sessão"
-msgstr "離開會話"
+msgid "Encerrar a sessão"
+msgstr "登出"
 
 #: usr/local/bin/voidbr-power-menu:13
 msgid "Suspender"
 msgstr "暫停"
 
 #: usr/local/bin/voidbr-power-menu:14
-msgid "Reiniciar"
-msgstr "重新啟動"
+msgid "Reiniciar o computador"
+msgstr "重新啟動計算機"
 
 #: usr/local/bin/voidbr-power-menu:15
-msgid "Desligar"
-msgstr "解除連結"
+msgid "Desligar o computador"
+msgstr "關閉電腦"
 
 #: usr/local/bin/voidbr-power-menu:18
-msgid "Energia"
-msgstr "能量"
+msgid "Opções de energia"
+msgstr "電源選項"

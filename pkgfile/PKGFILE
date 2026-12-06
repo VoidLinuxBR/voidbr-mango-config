@@ -90,6 +90,11 @@ post_install() {
 		done
 		# wireplumber e pipewire-pulse sobem pelo voidbr-session-start (evita rodar em dobro)
 		[ -f "$dir/base.conf" ] && sed -i -E '/^exec[-_]once *= *(wireplumber|pipewire-pulse)$/d' "$dir/base.conf"
+		# Teclado: passa a vir do /etc/rc.conf (keyboard.conf gerado pelo
+		# voidbr-session-start); sai o layout fixo do base.conf
+		[ -f "$dir/base.conf" ] && sed -i -E '/^xkb_rules_(layout|variant)=/d' "$dir/base.conf"
+		[ -f "$dir/config.conf" ] && ! grep -q 'keyboard\.conf' "$dir/config.conf" &&
+			printf '\n# Teclado do sistema (/etc/rc.conf), gerado a cada login por voidbr-session-start\nsource_optional=~/.config/mango/keyboard.conf\n' >>"$dir/config.conf"
 		# Cursor do Mango igual ao dos apps (Bibata)
 		[ -f "$dir/base.conf" ] && ! grep -q '^cursor_theme=' "$dir/base.conf" &&
 			sed -i '$a cursor_theme=Bibata-Modern-Ice' "$dir/base.conf"

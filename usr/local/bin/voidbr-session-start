@@ -5,6 +5,55 @@
 # ====================================================================
 WALL="$HOME/.local/share/backgrounds/current.png"
 
+# Teclado: o /etc/rc.conf manda (XKB_LAYOUT, XKB_MODEL, XKB_VARIANT e
+# XKB_OPTIONS, gravados pelo voidbr-keyboard no boot do live e no void-install).
+# Vira ~/.config/mango/keyboard.conf, que o config.conf carrega. Se o arquivo
+# mudou, recarrega a config do Mango. Sem XKB_LAYOUT (teclado fora da tabela de
+# conversao), nao ha keyboard.conf e o Mango usa o padrao dele (us).
+sh_keyboard() {
+    local rc="${VOIDBR_RC_CONF:-/etc/rc.conf}"
+    local kb="$HOME/.config/mango/keyboard.conf" new="" line var val
+    local xkb_layout="" xkb_model="" xkb_variant="" xkb_options=""
+
+    if [ -r "$rc" ]; then
+        while IFS= read -r line; do
+            var="${line%%=*}"
+            val="${line#*=}"
+            val="${val#\"}"
+            val="${val%\"}"
+            case "$var" in
+            XKB_LAYOUT) xkb_layout="$val" ;;
+            XKB_MODEL) xkb_model="$val" ;;
+            XKB_VARIANT) xkb_variant="$val" ;;
+            XKB_OPTIONS) xkb_options="$val" ;;
+            esac
+        done < <(grep -E '^XKB_(LAYOUT|MODEL|VARIANT|OPTIONS)=' "$rc")
+    fi
+
+    if [ -n "$xkb_layout" ]; then
+        new="# Gerado pelo voidbr-session-start a partir do /etc/rc.conf. Nao edite:
+# para trocar o teclado use: sudo voidbr-keyboard <KEYMAP>
+xkb_rules_layout=$xkb_layout"
+        [ -n "$xkb_model" ] && new="$new
+xkb_rules_model=$xkb_model"
+        [ -n "$xkb_variant" ] && new="$new
+xkb_rules_variant=$xkb_variant"
+        [ -n "$xkb_options" ] && new="$new
+xkb_rules_options=$xkb_options"
+    fi
+
+    if [ -z "$new" ]; then
+        [ -e "$kb" ] || return 0
+        rm -f -- "$kb"
+    else
+        [ "$(cat "$kb" 2>/dev/null)" = "$new" ] && return 0
+        mkdir -p "${kb%/*}"
+        printf '%s\n' "$new" >"$kb"
+    fi
+    mmsg dispatch reload_config >/dev/null 2>&1
+}
+sh_keyboard
+
 # Primeiro login: gera os arquivos de cor do tema (Waybar, rofi, foot, mako...)
 [ -f "$HOME/.config/voidbr/colors.css" ] || voidbr-theme >/dev/null 2>&1
 

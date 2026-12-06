@@ -48,10 +48,10 @@ brilho)
     *) exit 1 ;;
     esac
     pct=$(brightnessctl -m | cut -d, -f4 | tr -d %)
-    aviso display-brightness "$(gettext 'Brilho do monitor') $pct%" "$pct"
+    aviso display-brightness "$(gettext 'Nível de brilho') $pct%" "$pct"
     ;;
 *)
-    echo "$(gettext 'Uso:') voidbr-osd volume +|-|mudo | brilho +|-" >&2
+    echo "$(gettext 'Modo de uso:') voidbr-osd volume +|-|mudo | brilho +|-" >&2
     exit 1
     ;;
 esac

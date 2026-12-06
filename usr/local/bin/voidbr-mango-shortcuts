@@ -24,7 +24,7 @@ SHORTCUTS = [
         ("Super + Shift + T", _("Trocar tema de cores")),
     ]),
     (_("Aplicativos"), [
-        ("Super / Alt + Return", _("Abrir terminal (foot)")),
+        ("Super / Alt + Return", _("Abrir o terminal")),
         ("Super / Alt + Space", _("Lançador de aplicativos (Rofi)")),
         ("Super / Alt + W", _("Galeria de Papéis de Parede")),
         ("Super + V", _("Histórico da área de transferência")),
@@ -54,7 +54,7 @@ SHORTCUTS = [
     ]),
     (_("Workspaces / Tags"), [
         ("Ctrl + 1..9", _("Ir para tag")),
-        ("Alt + 1..9", _("Mover janela para tag")),
+        ("Alt + 1..9", _("Mover a janela para outra tag")),
         ("Super + ← / →", _("Tag anterior / próxima")),
         ("Ctrl + ← / →", _("Tag anterior / próxima com janelas")),
         ("Ctrl + Super + ← / →", _("Levar janela para a tag vizinha")),
@@ -151,7 +151,7 @@ list row:hover {
 
 class Win(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title=_("Atalhos do VoidBR Mango"))
+        super().__init__(application=app, title=_("Atalhos de teclado do VoidBR"))
         self.set_default_size(720, 560)
         self.set_resizable(False)
 
@@ -162,7 +162,7 @@ class Win(Gtk.ApplicationWindow):
             Gtk.STYLE_PROVIDER_PRIORITY_APPLICATION)
 
         hb = Gtk.HeaderBar()
-        title = Gtk.Label(label=_("󰘥 Atalhos do VoidBR Mango"))
+        title = Gtk.Label(label="󰘥 " + _("Atalhos de teclado do VoidBR"))
         title.add_css_class("title")
         hb.set_title_widget(title)
         self.set_titlebar(hb)

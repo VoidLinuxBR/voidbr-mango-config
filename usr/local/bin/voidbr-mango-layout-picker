@@ -23,10 +23,10 @@ LAYOUTS = [
     ("tile", "󰕰 Tile", _("Lado a Lado / Master-Stack"), "1"),
     ("scroller", "󰹑 Scroller", _("Faixa Deslizante / PaperWM"), "2"),
     ("dwindle", "󱒆 Dwindle", _("Espiral Binária Dinâmica"), "3"),
-    ("grid", "󰝘 Grid", _("Grade Balanceada Uniforme"), "4"),
+    ("grid", "󰝘 Grid", _("Linhas e colunas de tamanho igual"), "4"),
     ("monocle", "󰊓 Monocle", _("Janela Única / Foco Total"), "5"),
     ("center_tile", "󰕭 Center Tile", _("Mestre Centralizado"), "6"),
-    ("deck", "󰕮 Deck", _("Pilha de Janelas em Cartas"), "7"),
+    ("deck", "󰕮 Deck", _("Janelas empilhadas como um baralho"), "7"),
     ("vertical_tile", "󰕱 V-Tile", _("Divisão Vertical das Telas"), "8"),
 ]
 

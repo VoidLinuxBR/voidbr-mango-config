@@ -13,5 +13,5 @@ if command -v hyprlock >/dev/null; then
 elif command -v swaylock >/dev/null; then
     exec swaylock -f -c 1a1b26
 else
-    notify-send "$(gettext 'Bloqueio de tela')" "$(gettext 'Instale o hyprlock:') sudo xbps-install hyprlock"
+    notify-send "$(gettext 'Bloqueio de tela')" "$(gettext 'Instale o pacote necessário com:') sudo xbps-install hyprlock"
 fi

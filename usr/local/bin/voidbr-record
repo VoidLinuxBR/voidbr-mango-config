@@ -64,7 +64,7 @@ start() {
         exit 1
     fi
     if ! command -v wf-recorder >/dev/null; then
-        notify-send "$(gettext 'Gravação')" "$(gettext 'Instale o wf-recorder:') sudo xbps-install wf-recorder"
+        notify-send "$(gettext 'Gravação')" "$(gettext 'Instale o pacote necessário com:') sudo xbps-install wf-recorder"
         exit 1
     fi
     mkdir -p "$DIR"
@@ -129,5 +129,5 @@ case "$1" in
     status)     status ;;
     --geometry) geometry "$2" ;;
     area|tela|janela) start "$1" "$2" ;;
-    *) echo "$(gettext 'Uso:') voidbr-record area|tela|janela [--som] | parar | status" >&2; exit 1 ;;
+    *) echo "$(gettext 'Modo de uso:') voidbr-record area|tela|janela [--som] | parar | status" >&2; exit 1 ;;
 esac

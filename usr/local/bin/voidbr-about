@@ -4,14 +4,19 @@
 # Mostra o fastfetch (sem logo) numa janela do yad. Clicar de novo no
 # botao fecha; clicar fora tambem (voidbr-click-outside).
 # ====================================================================
-TITLE="Sobre o VoidBR"
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-about.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-about
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+TITLE=$(gettext 'Sobre o VoidBR')
 
 pkill -f "^yad --text-info --title=$TITLE" && exit 0
 
 # Tira os codigos de cor que sobram (o modulo de cores os manda mesmo com --pipe)
 fastfetch --logo none --pipe | sed 's/\x1b\[[0-9;]*m//g' |
     yad --text-info --title="$TITLE" --width=680 --height=480 --wrap \
-        --fontname='monospace 10' --button=Fechar:0 &
+        --fontname='monospace 10' --button="$(gettext 'Fechar')":0 &
 pid=$!
 voidbr-click-outside "$pid" >/dev/null 2>&1 &
 wait "$pid"

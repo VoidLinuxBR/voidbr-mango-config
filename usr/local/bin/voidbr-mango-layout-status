@@ -11,25 +11,32 @@ import subprocess
 import sys
 import time
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-mango-layout-status.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-mango-layout-status", "/usr/share/locale")
+gettext.textdomain("voidbr-mango-layout-status")
+_ = gettext.gettext
+
 sys.stdout.reconfigure(line_buffering=True)
 # Sai em silencio quando o Waybar fecha (sem "Broken pipe")
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 
 LAYOUT_NAMES = {
-    "T": ("󰕰 Tile", "Lado a Lado / Master-Stack"),
-    "S": ("󰹑 Scroller", "Faixa Deslizante / PaperWM"),
-    "DW": ("󱒆 Dwindle", "Espiral Binária"),
-    "G": ("󰝘 Grid", "Grade Balanceada"),
-    "M": ("󰊓 Monocle", "Janela Única / Abas"),
-    "CT": ("󰕭 Center Tile", "Mestre Centralizado"),
-    "K": ("󰕮 Deck", "Pilha de Janelas"),
-    "VT": ("󰕱 V-Tile", "Divisão Vertical"),
-    "VK": ("󰕮 V-Deck", "Pilha Vertical"),
-    "VG": ("󰝘 V-Grid", "Grade Vertical"),
-    "VS": ("󰹑 V-Scroller", "Scroller Vertical"),
-    "RT": ("󰕰 R-Tile", "Mestre à Direita"),
-    "F": ("󰝘 Fair", "Distribuição Balanceada"),
-    "VF": ("󰝘 V-Fair", "Balanceada Vertical"),
+    "T": ("󰕰 Tile", _("Lado a Lado / Master-Stack")),
+    "S": ("󰹑 Scroller", _("Faixa Deslizante / PaperWM")),
+    "DW": ("󱒆 Dwindle", _("Espiral Binária")),
+    "G": ("󰝘 Grid", _("Grade Balanceada")),
+    "M": ("󰊓 Monocle", _("Janela Única / Abas")),
+    "CT": ("󰕭 Center Tile", _("Mestre Centralizado")),
+    "K": ("󰕮 Deck", _("Pilha de Janelas")),
+    "VT": ("󰕱 V-Tile", _("Divisão Vertical")),
+    "VK": ("󰕮 V-Deck", _("Pilha Vertical")),
+    "VG": ("󰝘 V-Grid", _("Grade Vertical")),
+    "VS": ("󰹑 V-Scroller", _("Scroller Vertical")),
+    "RT": ("󰕰 R-Tile", _("Mestre à Direita")),
+    "F": ("󰝘 Fair", _("Distribuição Balanceada")),
+    "VF": ("󰝘 V-Fair", _("Balanceada Vertical")),
 }
 
 OUTPUT = os.environ.get("WAYBAR_OUTPUT_NAME", "")
@@ -42,10 +49,11 @@ def print_layout(sym):
     if sym == last:
         return
     last = sym
-    name, desc = LAYOUT_NAMES.get(sym, (f"󰕰 {sym}", f"Layout {sym}"))
+    name, desc = LAYOUT_NAMES.get(sym, (f"󰕰 {sym}", _("Layout %s") % sym))
     out = {
         "text": name,
-        "tooltip": f"Layout: {desc}\nClique: Próximo layout\nClique-direito: Menu de layouts\nScroll: Alternar",
+        "tooltip": "\n".join([_("Layout: %s") % desc, _("Clique: Próximo layout"),
+                               _("Clique-direito: Menu de layouts"), _("Scroll: Alternar")]),
         "class": sym.lower(),
     }
     try:

@@ -2,11 +2,16 @@
 # ====================================================================
 # VoidBR Mango - Bloqueio de tela (hyprlock, ou swaylock como reserva)
 # ====================================================================
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-lock.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-lock
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
 pidof hyprlock swaylock >/dev/null && exit 0
 if command -v hyprlock >/dev/null; then
     exec hyprlock
 elif command -v swaylock >/dev/null; then
     exec swaylock -f -c 1a1b26
 else
-    notify-send "Bloqueio de tela" "Instale o hyprlock: sudo xbps-install hyprlock"
+    notify-send "$(gettext 'Bloqueio de tela')" "$(gettext 'Instale o hyprlock:') sudo xbps-install hyprlock"
 fi

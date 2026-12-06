@@ -11,6 +11,13 @@ import subprocess
 import sys
 import time
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-mango-window-title.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-mango-window-title", "/usr/share/locale")
+gettext.textdomain("voidbr-mango-window-title")
+_ = gettext.gettext
+
 sys.stdout.reconfigure(line_buffering=True)
 # Sai em silencio quando o Waybar fecha (sem "Broken pipe")
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
@@ -26,7 +33,7 @@ def print_title(data):
     appid = data.get("appid", "")
     out = {
         "text": title or appid,
-        "tooltip": f"Janela: {title}\nApp: {appid}" if title else "",
+        "tooltip": (_("Janela: %s") % title + "\n" + _("App: %s") % appid) if title else "",
         "class": "empty" if not (title or appid) else "",
     }
     try:

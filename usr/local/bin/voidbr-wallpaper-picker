@@ -19,7 +19,19 @@ gi.require_version("Gdk", "4.0")
 gi.require_version("GdkPixbuf", "2.0")
 from gi.repository import Gtk, Gdk, GdkPixbuf, GLib, GObject
 
-WALLPAPER_DIR = os.path.expanduser("~/Imagens/wallpaper")
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-wallpaper-picker.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-wallpaper-picker", "/usr/share/locale")
+gettext.textdomain("voidbr-wallpaper-picker")
+_ = gettext.gettext
+
+# Pasta de Imagens do usuario no idioma dele (xdg-user-dirs); sem ela
+# configurada, ~/<Imagens traduzido>
+_pics = GLib.get_user_special_dir(GLib.UserDirectory.DIRECTORY_PICTURES)
+if not _pics or os.path.realpath(_pics) == os.path.realpath(os.path.expanduser("~")):
+    _pics = os.path.join(os.path.expanduser("~"), _("Imagens"))
+WALLPAPER_DIR = os.path.join(_pics, "wallpaper")
 # Tambem lista os wallpapers do VoidBR (usuario novo ainda nao tem os seus)
 EXTRA_DIRS = ["/usr/share/backgrounds/mango", "/usr/share/backgrounds/voidbr",
               os.path.expanduser("~/.local/share/backgrounds")]
@@ -160,7 +172,7 @@ def apply_wallpaper(path):
 
 class WallpaperPicker(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title="Galeria de Papéis de Parede")
+        super().__init__(application=app, title=_("Galeria de Papéis de Parede"))
         self.set_default_size(780, 520)
         self.set_resizable(False)
 
@@ -175,11 +187,11 @@ class WallpaperPicker(Gtk.ApplicationWindow):
         main_box.set_margin_end(16)
         self.set_child(main_box)
 
-        lbl_title = Gtk.Label(label="󰸉  Galeria de Papéis de Parede")
+        lbl_title = Gtk.Label(label="󰸉  " + _("Galeria de Papéis de Parede"))
         lbl_title.add_css_class("header-title")
         main_box.append(lbl_title)
 
-        lbl_sub = Gtk.Label(label="Clique na imagem para aplicar instantaneamente (ou Esc para fechar)")
+        lbl_sub = Gtk.Label(label=_("Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"))
         lbl_sub.add_css_class("header-sub")
         main_box.append(lbl_sub)
 
@@ -243,7 +255,7 @@ class WallpaperPicker(Gtk.ApplicationWindow):
             flowbox.append(btn)
 
         if not images:
-            vazio = Gtk.Label(label=f"Nenhuma imagem em {WALLPAPER_DIR.replace(os.path.expanduser('~'), '~')}")
+            vazio = Gtk.Label(label=_("Nenhuma imagem em %s") % WALLPAPER_DIR.replace(os.path.expanduser('~'), '~'))
             vazio.add_css_class("header-sub")
             flowbox.append(vazio)
 

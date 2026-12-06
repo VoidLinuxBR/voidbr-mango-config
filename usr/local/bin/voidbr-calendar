@@ -11,6 +11,13 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, Gdk
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-calendar.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-calendar", "/usr/share/locale")
+gettext.textdomain("voidbr-calendar")
+_ = gettext.gettext
+
 # Paleta central (~/.config/voidbr/colors.ini, gerada por voidbr-theme)
 PALETTE_CSS = os.path.expanduser("~/.config/voidbr/colors.css")
 
@@ -60,7 +67,7 @@ calendar button:hover {
 
 class CalendarWindow(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title="Calendário")
+        super().__init__(application=app, title=_("Calendário"))
         self.set_default_size(320, 280)
         self.set_resizable(False)
 

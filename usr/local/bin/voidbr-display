@@ -17,6 +17,13 @@ gi.require_version("Gtk", "4.0")
 gi.require_version("Gdk", "4.0")
 from gi.repository import Gdk, GLib, Gtk
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-display.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-display", "/usr/share/locale")
+gettext.textdomain("voidbr-display")
+_ = gettext.gettext
+
 MONITORS_CONF = os.path.expanduser("~/.config/mango/monitors.conf")
 HEADER = "# GERADO POR voidbr-display - resolucao, Hz e escala dos monitores\n"
 SCALES = [1.0, 1.25, 1.5, 1.75, 2.0]
@@ -189,8 +196,8 @@ class MonitorCard(Gtk.Box):
             [f"{s:g}x  ({int(s * 100)}%)" for s in self.scale_values])
         self.scale_dd.set_selected(self.scale_values.index(round(output.get("scale", 1.0), 2)))
 
-        for row, (label, widget) in enumerate([("Resolução", self.res_dd),
-                                               ("Taxa de atualização", self.hz_dd),
+        for row, (label, widget) in enumerate([(_("Resolução"), self.res_dd),
+                                               (_("Taxa de atualização"), self.hz_dd),
                                                ("Escala", self.scale_dd)]):
             lbl = Gtk.Label(label=label, xalign=0)
             lbl.add_css_class("field")
@@ -231,12 +238,12 @@ class MonitorCard(Gtk.Box):
         if not self.refreshes:
             return
         w, h, _r, s = self.selection()
-        self.effective.set_text(f"Área útil com essa escala: {round(w / s)} × {round(h / s)}")
+        self.effective.set_text(_("Área útil com essa escala: %s × %s") % (round(w / s), round(h / s)))
 
 
 class DisplayWindow(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title="Monitores")
+        super().__init__(application=app, title=_("Monitores"))
         self.set_default_size(520, -1)
         self.set_resizable(False)
 
@@ -250,9 +257,9 @@ class DisplayWindow(Gtk.ApplicationWindow):
             getattr(box, f"set_margin_{side}")(20)
         self.set_child(box)
 
-        title = Gtk.Label(label="󰍹  Monitores")
+        title = Gtk.Label(label="󰍹  " + _("Monitores"))
         title.add_css_class("header-title")
-        sub = Gtk.Label(label="Resolução, Hz e escala — salvo em ~/.config/mango/monitors.conf")
+        sub = Gtk.Label(label=_("Resolução, Hz e escala — salvo em %s") % "~/.config/mango/monitors.conf")
         sub.add_css_class("header-sub")
         box.append(title)
         box.append(sub)
@@ -267,10 +274,10 @@ class DisplayWindow(Gtk.ApplicationWindow):
         self.confirm = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=10)
         self.confirm.add_css_class("confirm")
         self.confirm_label = Gtk.Label(xalign=0, hexpand=True, wrap=True)
-        keep = Gtk.Button(label="Manter")
+        keep = Gtk.Button(label=_("Manter"))
         keep.add_css_class("apply")
         keep.connect("clicked", self.on_keep)
-        revert = Gtk.Button(label="Reverter")
+        revert = Gtk.Button(label=_("Reverter"))
         revert.add_css_class("plain")
         revert.connect("clicked", lambda *_: self.revert())
         self.confirm.append(self.confirm_label)
@@ -280,10 +287,10 @@ class DisplayWindow(Gtk.ApplicationWindow):
         box.append(self.confirm)
 
         buttons = Gtk.Box(orientation=Gtk.Orientation.HORIZONTAL, spacing=10, halign=Gtk.Align.END)
-        close = Gtk.Button(label="Fechar")
+        close = Gtk.Button(label=_("Fechar"))
         close.add_css_class("plain")
         close.connect("clicked", lambda *_: self.close())
-        self.apply_btn = Gtk.Button(label="Aplicar")
+        self.apply_btn = Gtk.Button(label=_("Aplicar"))
         self.apply_btn.add_css_class("apply")
         self.apply_btn.connect("clicked", self.on_apply)
         buttons.append(close)
@@ -325,7 +332,7 @@ class DisplayWindow(Gtk.ApplicationWindow):
 
     def update_confirm(self):
         self.confirm_label.set_text(
-            f"Manter estas configurações?\nVoltando à anterior em {self.countdown} s...")
+            _("Manter estas configurações?\nVoltando à anterior em %s s...") % self.countdown)
 
     def tick(self):
         self.countdown -= 1

@@ -2,18 +2,25 @@
 # ====================================================================
 # VoidBR Mango - Menu de energia (rofi)
 # ====================================================================
-OPCOES="󰌾  Bloquear
-󰍃  Sair da sessão
-󰤄  Suspender
-󰜉  Reiniciar
-󰐥  Desligar"
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-power-menu.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-power-menu
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 
-ESCOLHA=$(printf '%s\n' "$OPCOES" | voidbr-rofi -dmenu -i -p "Energia")
+# As opcoes sao comparadas pelo texto ja traduzido (o mesmo que aparece no menu)
+op_lock="󰌾  $(gettext 'Bloquear')"
+op_logout="󰍃  $(gettext 'Sair da sessão')"
+op_suspend="󰤄  $(gettext 'Suspender')"
+op_reboot="󰜉  $(gettext 'Reiniciar')"
+op_poweroff="󰐥  $(gettext 'Desligar')"
+
+ESCOLHA=$(printf '%s\n' "$op_lock" "$op_logout" "$op_suspend" "$op_reboot" "$op_poweroff" |
+    voidbr-rofi -dmenu -i -p "$(gettext 'Energia')")
 
 case "$ESCOLHA" in
-    *Bloquear*)  /usr/local/bin/voidbr-lock ;;
-    *Sair*)      mmsg dispatch quit ;;
-    *Suspender*) loginctl suspend ;;
-    *Reiniciar*) loginctl reboot ;;
-    *Desligar*)  loginctl poweroff ;;
+    "$op_lock")     /usr/local/bin/voidbr-lock ;;
+    "$op_logout")   mmsg dispatch quit ;;
+    "$op_suspend")  loginctl suspend ;;
+    "$op_reboot")   loginctl reboot ;;
+    "$op_poweroff") loginctl poweroff ;;
 esac

@@ -6,13 +6,22 @@
 #   tela:   monitor onde esta o mouse, salva e copia
 #   janela: janela em foco, salva e copia
 # ====================================================================
-DIR="$HOME/Imagens/Capturas"
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-screenshot.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-screenshot
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+# Pasta de Imagens do usuario no idioma dele (xdg-user-dir); sem ela
+# configurada, ~/<Imagens traduzido>
+pics=$(xdg-user-dir PICTURES 2>/dev/null)
+[ -n "$pics" ] && [ "$pics" != "$HOME" ] || pics="$HOME/$(gettext 'Imagens')"
+DIR="$pics/$(gettext 'Capturas')"
 mkdir -p "$DIR"
 f="$DIR/$(date +%Y-%m-%d_%H%M%S)-${1:-tela}.png"
 
 saved() {
     wl-copy < "$f"
-    notify-send -i "$f" "Captura de tela" "Salva em $f e copiada"
+    notify-send -i "$f" "$(gettext 'Captura de tela')" "$(tpl=$(gettext 'Salva em %s e copiada'); printf '%s' "${tpl//%s/$f}")"
 }
 
 case "$1" in

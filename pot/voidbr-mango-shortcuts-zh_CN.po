@@ -4,15 +4,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 09:06-0400\n"
-"PO-Revision-Date: 2026-12-06 09:06-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-mango-shortcuts:19
 msgid "Sistema"
@@ -20,15 +20,15 @@ msgstr "系统"
 
 #: usr/local/bin/voidbr-mango-shortcuts:20
 msgid "Recarregar configuração"
-msgstr "重新加载设置"
+msgstr "重新加载配置"
 
 #: usr/local/bin/voidbr-mango-shortcuts:21
 msgid "Encerrar sessão"
-msgstr "退出"
+msgstr "注销"
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
-msgid "Bloquear a sessão (hyprlock)"
-msgstr "锁定会话 (hyprlock)"
+msgid "Bloquear a tela (hyprlock)"
+msgstr "锁定屏幕（hyprlock）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
@@ -36,7 +36,7 @@ msgstr "快捷键帮助窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:24
 msgid "Trocar tema de cores"
-msgstr "更换配色主题"
+msgstr "更换颜色主题"
 
 #: usr/local/bin/voidbr-mango-shortcuts:26
 msgid "Aplicativos"
@@ -48,10 +48,10 @@ msgstr "打开终端"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
-msgstr "应用启动器（Rofi）"
+msgstr "应用程序启动器（Rofi）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:29
-msgid "Galeria de Papéis de Parede"
+msgid "Galeria de imagens de fundo"
 msgstr "壁纸库"
 
 #: usr/local/bin/voidbr-mango-shortcuts:30
@@ -59,24 +59,24 @@ msgid "Histórico da área de transferência"
 msgstr "剪贴板历史"
 
 #: usr/local/bin/voidbr-mango-shortcuts:32
-msgid "Captura e Gravação"
-msgstr "捕获与录制"
+msgid "Capturas de tela e gravação de vídeo"
+msgstr "截图和录屏"
 
 #: usr/local/bin/voidbr-mango-shortcuts:33
-msgid "Captura da tela inteira (salva e copia)"
-msgstr "全屏捕获（保存并复制）"
+msgid "Capturar a tela inteira (salva e copia)"
+msgstr "截取全屏（保存并复制）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
-msgid "Captura de uma área (abre o satty para fazer anotações)"
-msgstr "捕获一个区域（打开 satty 进行注释）"
+msgid "Capturar uma área e fazer anotações (satty)"
+msgstr "截取区域并添加标注（satty）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
-msgid "Menu de captura e gravação; gravando: parar e salvar"
-msgstr "捕获和录制菜单；正在录制：停止并保存"
+msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
+msgstr "截图和录屏菜单；录制中：停止并保存"
 
 #: usr/local/bin/voidbr-mango-shortcuts:37
-msgid "Janelas e Foco"
-msgstr "窗户与焦点"
+msgid "Gerenciar janelas"
+msgstr "窗口管理"
 
 #: usr/local/bin/voidbr-mango-shortcuts:38
 msgid "Fechar janela ativa"
@@ -88,11 +88,11 @@ msgstr "切换全屏"
 
 #: usr/local/bin/voidbr-mango-shortcuts:40
 msgid "Tela cheia falsa (dentro do espaço da janela)"
-msgstr "假全屏（在窗口空间内）"
+msgstr "伪全屏（在窗口范围内）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:41
-msgid "Alternar maximizar"
-msgstr "切换最大化"
+msgid "Maximizar / restaurar a janela"
+msgstr "最大化 / 还原窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:42
 msgid "Alternar modo flutuante"
@@ -104,7 +104,7 @@ msgstr "下一个窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:44
 msgid "Saltar entre janelas"
-msgstr "在窗户间跳跃"
+msgstr "在窗口间跳转"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
@@ -120,19 +120,19 @@ msgstr "最小化窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:48
 msgid "Restaurar janela minimizada"
-msgstr "恢复最小化的窗口"
+msgstr "还原最小化的窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
-msgid "Janela visível em todas as tags"
-msgstr "在所有标签中可见的窗口"
+msgid "Janela visível em todas as áreas de trabalho"
+msgstr "窗口在所有工作区可见"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
-msgstr "窗口总在最前（覆盖）"
+msgstr "窗口始终置顶（overlay）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
-msgid "Mostrar / esconder o scratchpad"
-msgstr "显示 / 隐藏草稿板"
+msgid "Mostrar / esconder a janela oculta (scratchpad)"
+msgstr "显示 / 隐藏暂存窗口（scratchpad）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
@@ -143,60 +143,60 @@ msgid "Redimensionar janela"
 msgstr "调整窗口大小"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
-msgid "Workspaces / Tags"
-msgstr "工作区 / 标签"
+msgid "Áreas de trabalho (tags)"
+msgstr "工作区（标签）"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
-msgid "Ir para tag"
-msgstr "转到标签"
+msgid "Ir para a área de trabalho"
+msgstr "前往工作区"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover a janela para outra tag"
-msgstr "将窗口移动到另一个标签"
+msgid "Mover a janela para outra área de trabalho"
+msgstr "将窗口移到另一个工作区"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
-msgid "Tag anterior / próxima"
-msgstr "上一标签 / 下一标签"
+msgid "Área de trabalho anterior / próxima"
+msgstr "上一个 / 下一个工作区"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
-msgid "Tag anterior / próxima com janelas"
-msgstr "上一标签 / 下一标签带窗口"
+msgid "Área de trabalho anterior / próxima com janelas"
+msgstr "有窗口的上一个 / 下一个工作区"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
-msgid "Levar janela para a tag vizinha"
-msgstr "将窗口带到相邻的标签"
+msgid "Levar a janela para a área de trabalho vizinha"
+msgstr "将窗口移到相邻工作区"
 
 #: usr/local/bin/voidbr-mango-shortcuts:61
-msgid "Focar outro monitor"
-msgstr "聚焦另一个显示器"
+msgid "Mover o foco para outro monitor"
+msgstr "将焦点移到另一个显示器"
 
 #: usr/local/bin/voidbr-mango-shortcuts:62
 msgid "Levar janela para outro monitor"
-msgstr "将窗口移动到另一个显示器"
+msgstr "将窗口移到另一个显示器"
 
 #: usr/local/bin/voidbr-mango-shortcuts:64
-msgid "Layouts e Tiling"
-msgstr "布局和平铺"
+msgid "Modos de janelas"
+msgstr "窗口布局"
 
 #: usr/local/bin/voidbr-mango-shortcuts:65
-msgid "Abrir menu gráfico de layouts"
-msgstr "打开布局图形菜单"
+msgid "Abrir o menu dos modos de janelas"
+msgstr "打开窗口布局菜单"
 
 #: usr/local/bin/voidbr-mango-shortcuts:66
-msgid "Ciclar para o próximo layout"
-msgstr "切换到下一个布局"
+msgid "Passar para o próximo modo de janelas"
+msgstr "切换到下一个窗口布局"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
-msgstr "在滚动器中重置比例"
+msgstr "重置 Scroller 中的比例"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
-msgstr "循环比例预设"
+msgstr "循环切换预设比例"
 
 #: usr/local/bin/voidbr-mango-shortcuts:69
 msgid "Scroller: empilhar janela"
-msgstr "滚动条：堆叠窗口"
+msgstr "Scroller：堆叠窗口"
 
 #: usr/local/bin/voidbr-mango-shortcuts:70
 msgid "Dwindle: alternar direção do split"
@@ -204,17 +204,16 @@ msgstr "Dwindle：切换分割方向"
 
 #: usr/local/bin/voidbr-mango-shortcuts:71
 msgid "Aumentar / diminuir espaçamento"
-msgstr "增加 / 减少间距"
+msgstr "增大 / 减小间距"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
-msgid "Ligar / desligar espaçamento"
-msgstr "开/关间距"
+msgid "Ativar / desativar o espaçamento"
+msgstr "启用 / 禁用间距"
 
-#: usr/local/bin/voidbr-mango-shortcuts:154
-#: usr/local/bin/voidbr-mango-shortcuts:165
+#: usr/local/bin/voidbr-mango-shortcuts:154 usr/local/bin/voidbr-mango-shortcuts:165
 msgid "Atalhos de teclado do VoidBR"
-msgstr "VoidBR 的键盘快捷键"
+msgstr "VoidBR 键盘快捷键"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
-msgid "Pesquisar atalho..."
-msgstr "搜索快捷方式..."
+msgid "Pesquisar atalho de teclado..."
+msgstr "搜索键盘快捷键..."

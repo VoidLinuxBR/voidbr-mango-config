@@ -4,52 +4,52 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
 msgid "Capturar uma área"
-msgstr "占领一个区域"
+msgstr "截取区域"
 
 #: usr/local/bin/voidbr-capture-menu:17
-msgid "Capturar tela inteira"
-msgstr "捕捉全屏"
+msgid "Capturar a tela inteira"
+msgstr "截取全屏"
 
 #: usr/local/bin/voidbr-capture-menu:18
 msgid "Capturar uma janela"
-msgstr "捕获一个窗口"
+msgstr "截取窗口"
 
 #: usr/local/bin/voidbr-capture-menu:19
 msgid "Gravar uma área"
-msgstr "记录一个区域"
+msgstr "录制区域"
 
 #: usr/local/bin/voidbr-capture-menu:20
-msgid "Gravar tela inteira"
-msgstr "录制整个屏幕"
+msgid "Gravar a tela inteira"
+msgstr "录制全屏"
 
 #: usr/local/bin/voidbr-capture-menu:21
 msgid "Gravar uma janela"
-msgstr "记录一个窗口"
+msgstr "录制窗口"
 
 #: usr/local/bin/voidbr-capture-menu:22
 msgid "Gravar uma área com som"
-msgstr "录制一个带声音的区域"
+msgstr "录制区域（带声音）"
 
 #: usr/local/bin/voidbr-capture-menu:23
-msgid "Gravar tela inteira com som"
-msgstr "录制整个屏幕及声音"
+msgid "Gravar a tela inteira com som"
+msgstr "录制全屏（带声音）"
 
 #: usr/local/bin/voidbr-capture-menu:25
-msgid "Pesquisar..."
-msgstr "搜索..."
+msgid "Digite para pesquisar..."
+msgstr "输入以搜索..."
 
 #: usr/local/bin/voidbr-capture-menu:31
-msgid "Captura"
-msgstr "捕获"
+msgid "Captura de tela e vídeo"
+msgstr "截图和录屏"

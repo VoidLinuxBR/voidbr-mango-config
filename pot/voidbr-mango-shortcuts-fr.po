@@ -4,14 +4,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 09:06-0400\n"
-"PO-Revision-Date: 2026-12-06 09:06-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: fr\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: usr/local/bin/voidbr-mango-shortcuts:19
@@ -27,8 +27,8 @@ msgid "Encerrar sessão"
 msgstr "Se déconnecter"
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
-msgid "Bloquear a sessão (hyprlock)"
-msgstr "Bloquer la session (hyprlock)"
+msgid "Bloquear a tela (hyprlock)"
+msgstr "Verrouiller l'écran (hyprlock)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
@@ -36,7 +36,7 @@ msgstr "Fenêtre d'aide des raccourcis"
 
 #: usr/local/bin/voidbr-mango-shortcuts:24
 msgid "Trocar tema de cores"
-msgstr "Changer le thème des couleurs"
+msgstr "Changer le thème de couleurs"
 
 #: usr/local/bin/voidbr-mango-shortcuts:26
 msgid "Aplicativos"
@@ -51,7 +51,7 @@ msgid "Lançador de aplicativos (Rofi)"
 msgstr "Lanceur d'applications (Rofi)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:29
-msgid "Galeria de Papéis de Parede"
+msgid "Galeria de imagens de fundo"
 msgstr "Galerie de fonds d'écran"
 
 #: usr/local/bin/voidbr-mango-shortcuts:30
@@ -59,24 +59,24 @@ msgid "Histórico da área de transferência"
 msgstr "Historique du presse-papiers"
 
 #: usr/local/bin/voidbr-mango-shortcuts:32
-msgid "Captura e Gravação"
-msgstr "Capture et enregistrement"
+msgid "Capturas de tela e gravação de vídeo"
+msgstr "Captures d'écran et enregistrement vidéo"
 
 #: usr/local/bin/voidbr-mango-shortcuts:33
-msgid "Captura da tela inteira (salva e copia)"
-msgstr "Capture de tout l'écran (sauvegarder et copier)"
+msgid "Capturar a tela inteira (salva e copia)"
+msgstr "Capturer tout l'écran (enregistre et copie)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
-msgid "Captura de uma área (abre o satty para fazer anotações)"
-msgstr "Capture d'une zone (ouvre le satty pour faire des annotations)"
+msgid "Capturar uma área e fazer anotações (satty)"
+msgstr "Capturer une zone et l'annoter (satty)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
-msgid "Menu de captura e gravação; gravando: parar e salvar"
-msgstr "Menu de capture et d'enregistrement ; enregistrement : arrêter et sauvegarder"
+msgid "Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar"
+msgstr "Menu de captures et d'enregistrement ; pendant l'enregistrement : arrêter et enregistrer"
 
 #: usr/local/bin/voidbr-mango-shortcuts:37
-msgid "Janelas e Foco"
-msgstr "Fenêtres et Foyer"
+msgid "Gerenciar janelas"
+msgstr "Gestion des fenêtres"
 
 #: usr/local/bin/voidbr-mango-shortcuts:38
 msgid "Fechar janela ativa"
@@ -88,11 +88,11 @@ msgstr "Basculer en plein écran"
 
 #: usr/local/bin/voidbr-mango-shortcuts:40
 msgid "Tela cheia falsa (dentro do espaço da janela)"
-msgstr "Plein écran factice (à l'intérieur de l'espace de la fenêtre)"
+msgstr "Faux plein écran (dans l'espace de la fenêtre)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:41
-msgid "Alternar maximizar"
-msgstr "Basculer maximiser"
+msgid "Maximizar / restaurar a janela"
+msgstr "Agrandir / restaurer la fenêtre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:42
 msgid "Alternar modo flutuante"
@@ -100,19 +100,19 @@ msgstr "Basculer le mode flottant"
 
 #: usr/local/bin/voidbr-mango-shortcuts:43
 msgid "Próxima janela"
-msgstr "Prochaine fenêtre"
+msgstr "Fenêtre suivante"
 
 #: usr/local/bin/voidbr-mango-shortcuts:44
 msgid "Saltar entre janelas"
-msgstr "Sauter entre les fenêtres"
+msgstr "Passer d'une fenêtre à l'autre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
-msgstr "Déplacer le focus par direction"
+msgstr "Déplacer le focus dans une direction"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
 msgid "Trocar a posição da janela"
-msgstr "Changer la position de la fenêtre"
+msgstr "Échanger la position de la fenêtre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:47
 msgid "Minimizar janela"
@@ -120,101 +120,100 @@ msgstr "Réduire la fenêtre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:48
 msgid "Restaurar janela minimizada"
-msgstr "Restaurer la fenêtre minimisée"
+msgstr "Restaurer une fenêtre réduite"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
-msgid "Janela visível em todas as tags"
-msgstr "Fenêtre visible dans toutes les étiquettes"
+msgid "Janela visível em todas as áreas de trabalho"
+msgstr "Fenêtre visible sur tous les espaces de travail"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
-msgstr "Fenêtre toujours au-dessus (superposition)"
+msgstr "Fenêtre toujours au premier plan (overlay)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
-msgid "Mostrar / esconder o scratchpad"
-msgstr "Afficher / masquer le carnet de brouillon"
+msgid "Mostrar / esconder a janela oculta (scratchpad)"
+msgstr "Afficher / masquer la fenêtre cachée (scratchpad)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
-msgstr "Déplacer la fenêtre flottante"
+msgstr "Déplacer une fenêtre flottante"
 
 #: usr/local/bin/voidbr-mango-shortcuts:53
 msgid "Redimensionar janela"
 msgstr "Redimensionner la fenêtre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
-msgid "Workspaces / Tags"
-msgstr "Espaces de travail / Étiquettes"
+msgid "Áreas de trabalho (tags)"
+msgstr "Espaces de travail (tags)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
-msgid "Ir para tag"
-msgstr "Aller à l'étiquette"
+msgid "Ir para a área de trabalho"
+msgstr "Aller à l'espace de travail"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
-msgid "Mover a janela para outra tag"
-msgstr "Déplacer la fenêtre vers un autre onglet"
+msgid "Mover a janela para outra área de trabalho"
+msgstr "Déplacer la fenêtre vers un autre espace de travail"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
-msgid "Tag anterior / próxima"
-msgstr "Étiquette précédente / suivante"
+msgid "Área de trabalho anterior / próxima"
+msgstr "Espace de travail précédent / suivant"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
-msgid "Tag anterior / próxima com janelas"
-msgstr "Onglet précédent / suivant avec fenêtres"
+msgid "Área de trabalho anterior / próxima com janelas"
+msgstr "Espace de travail précédent / suivant avec des fenêtres"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
-msgid "Levar janela para a tag vizinha"
-msgstr "Déplacer la fenêtre vers l'onglet voisin"
+msgid "Levar a janela para a área de trabalho vizinha"
+msgstr "Déplacer la fenêtre vers l'espace de travail voisin"
 
 #: usr/local/bin/voidbr-mango-shortcuts:61
-msgid "Focar outro monitor"
-msgstr "Focaliser un autre moniteur"
+msgid "Mover o foco para outro monitor"
+msgstr "Déplacer le focus vers un autre écran"
 
 #: usr/local/bin/voidbr-mango-shortcuts:62
 msgid "Levar janela para outro monitor"
-msgstr "Déplacer la fenêtre vers un autre moniteur"
+msgstr "Déplacer la fenêtre vers un autre écran"
 
 #: usr/local/bin/voidbr-mango-shortcuts:64
-msgid "Layouts e Tiling"
-msgstr "Mises en page et carrelage"
+msgid "Modos de janelas"
+msgstr "Dispositions des fenêtres"
 
 #: usr/local/bin/voidbr-mango-shortcuts:65
-msgid "Abrir menu gráfico de layouts"
-msgstr "Ouvrir le menu graphique des mises en page"
+msgid "Abrir o menu dos modos de janelas"
+msgstr "Ouvrir le menu des dispositions des fenêtres"
 
 #: usr/local/bin/voidbr-mango-shortcuts:66
-msgid "Ciclar para o próximo layout"
-msgstr "Faire défiler vers la prochaine disposition"
+msgid "Passar para o próximo modo de janelas"
+msgstr "Passer à la disposition suivante"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
-msgstr "Réinitialiser la proportion dans le Scroller"
+msgstr "Réinitialiser la proportion dans Scroller"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
-msgstr "Faire défiler les préréglages de proportion"
+msgstr "Parcourir les proportions prédéfinies"
 
 #: usr/local/bin/voidbr-mango-shortcuts:69
 msgid "Scroller: empilhar janela"
-msgstr "Défileur : empiler la fenêtre"
+msgstr "Scroller : empiler la fenêtre"
 
 #: usr/local/bin/voidbr-mango-shortcuts:70
 msgid "Dwindle: alternar direção do split"
-msgstr "Dwindle : alterner la direction de la scission"
+msgstr "Dwindle : basculer le sens de division"
 
 #: usr/local/bin/voidbr-mango-shortcuts:71
 msgid "Aumentar / diminuir espaçamento"
-msgstr "Augmenter / diminuer l'espacement"
+msgstr "Augmenter / réduire l'espacement"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
-msgid "Ligar / desligar espaçamento"
+msgid "Ativar / desativar o espaçamento"
 msgstr "Activer / désactiver l'espacement"
 
-#: usr/local/bin/voidbr-mango-shortcuts:154
-#: usr/local/bin/voidbr-mango-shortcuts:165
+#: usr/local/bin/voidbr-mango-shortcuts:154 usr/local/bin/voidbr-mango-shortcuts:165
 msgid "Atalhos de teclado do VoidBR"
 msgstr "Raccourcis clavier de VoidBR"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
-msgid "Pesquisar atalho..."
-msgstr "Rechercher un raccourci..."
+msgid "Pesquisar atalho de teclado..."
+msgstr "Rechercher un raccourci clavier..."

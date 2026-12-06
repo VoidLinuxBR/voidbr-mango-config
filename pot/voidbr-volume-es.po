@@ -4,27 +4,27 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-volume\n"
-"POT-Creation-Date: 2026-12-06 09:10-0400\n"
-"PO-Revision-Date: 2026-12-06 09:10-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-volume:133
-msgid "Saída padrão"
-msgstr "Salida estándar"
+msgid "Dispositivo de som padrão"
+msgstr "Dispositivo de sonido predeterminado"
 
 #: usr/local/bin/voidbr-volume:151 usr/local/bin/voidbr-volume:178
-msgid "Volume"
+msgid "Volume do som"
 msgstr "Volumen"
 
 #: usr/local/bin/voidbr-volume:229
-msgid "Som mudo — clique para ativar"
-msgstr "Sonido silenciado: haga clic para activar"
+msgid "Som desligado — clique para ligar"
+msgstr "Sonido silenciado — haga clic para activarlo"
 
 #: usr/local/bin/voidbr-volume:233
 msgid "Silenciar"

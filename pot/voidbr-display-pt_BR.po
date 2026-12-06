@@ -4,19 +4,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: pt_BR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: usr/local/bin/voidbr-display:199
-msgid "Resolução"
-msgstr "Resolução"
+msgid "Resolução da tela"
+msgstr "Resolução da tela"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
@@ -28,8 +28,8 @@ msgid "Área útil com essa escala: %s × %s"
 msgstr "Área útil com essa escala: %s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
-msgid "Monitores"
-msgstr "Monitores"
+msgid "Monitores conectados"
+msgstr "Monitores conectados"
 
 #: usr/local/bin/voidbr-display:262
 #, python-format
@@ -57,4 +57,6 @@ msgstr "Aplicar as configurações"
 msgid ""
 "Manter estas configurações?\n"
 "Voltando à anterior em %s s..."
-msgstr "Manter estas configurações?\nVoltando à anterior em %s s..."
+msgstr ""
+"Manter estas configurações?\n"
+"Voltando à anterior em %s s..."

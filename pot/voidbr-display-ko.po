@@ -4,49 +4,49 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ko\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-display:199
-msgid "Resolução"
-msgstr "해결"
+msgid "Resolução da tela"
+msgstr "화면 해상도"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
-msgstr "재생률"
+msgstr "주사율"
 
 #: usr/local/bin/voidbr-display:241
 #, python-format
 msgid "Área útil com essa escala: %s × %s"
-msgstr "이 스케일로 유효 면적: %s × %s"
+msgstr "이 배율에서 사용 가능한 영역: %s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
-msgid "Monitores"
-msgstr "모니터"
+msgid "Monitores conectados"
+msgstr "연결된 모니터"
 
 #: usr/local/bin/voidbr-display:262
 #, python-format
 msgid "Resolução, Hz e escala — salvo em %s"
-msgstr "해상도, Hz 및 스케일 — %s에 저장됨"
+msgstr "해상도, Hz, 배율 — %s에 저장"
 
 #: usr/local/bin/voidbr-display:277
 msgid "Manter as configurações"
-msgstr "설정을 유지"
+msgstr "설정 유지"
 
 #: usr/local/bin/voidbr-display:280
 msgid "Voltar às configurações anteriores"
-msgstr "이전 설정으로 돌아가기"
+msgstr "이전 설정으로 되돌리기"
 
 #: usr/local/bin/voidbr-display:290
 msgid "Fechar a janela"
-msgstr "창 닫기"
+msgstr "닫기"
 
 #: usr/local/bin/voidbr-display:293
 msgid "Aplicar as configurações"
@@ -57,4 +57,6 @@ msgstr "설정 적용"
 msgid ""
 "Manter estas configurações?\n"
 "Voltando à anterior em %s s..."
-msgstr "이 설정을 유지하시겠습니까?\n%s 초의 이전 항목으로 돌아가는 중..."
+msgstr ""
+"이 설정을 유지할까요?\n"
+"%s초 후 이전 설정으로 돌아갑니다..."

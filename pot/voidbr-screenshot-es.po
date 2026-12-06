@@ -4,14 +4,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-screenshot\n"
-"POT-Creation-Date: 2026-12-06 09:09-0400\n"
-"PO-Revision-Date: 2026-12-06 09:09-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-screenshot:17
@@ -28,4 +28,4 @@ msgstr "Captura de pantalla"
 
 #: usr/local/bin/voidbr-screenshot:24
 msgid "Salva em %s e copiada"
-msgstr "Guardado en %s y copiado"
+msgstr "Guardada en %s y copiada"

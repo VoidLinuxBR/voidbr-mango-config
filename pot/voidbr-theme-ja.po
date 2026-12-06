@@ -4,59 +4,59 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 09:09-0400\n"
-"PO-Revision-Date: 2026-12-06 09:09-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "壁紙（自動）」"
+msgstr "壁紙（自動）"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
-msgstr "バランスの取れた"
+msgstr "バランス"
 
 #: usr/local/bin/voidbr-theme:45
-msgid "padrão do Android, tons suaves"
-msgstr "Androidの標準、柔らかいトーン"
+msgid "o mesmo do Android, tons suaves"
+msgstr "Android と同じ、やわらかい色調"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
-msgstr "活気のある"
+msgstr "ビビッド"
 
 #: usr/local/bin/voidbr-theme:46
-msgid "cores mais saturadas"
+msgid "cores mais intensas"
 msgstr "より鮮やかな色"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "Expressivo"
-msgstr "表現力豊か"
+msgstr "表現豊か"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "予期しない色合いの混合"
+msgstr "意外な色を組み合わせる"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
-msgstr "イメージに忠実"
+msgstr "画像に忠実"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "壁紙の実際の色に従います"
+msgstr "壁紙の実際の色に合わせる"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
-msgstr "色の最大限の忠実さ"
+msgstr "色の忠実度最大"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
-msgstr "画像にさらに近い"
+msgstr "さらに画像に近い"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
@@ -68,11 +68,11 @@ msgstr "とてもカラフル"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "Arco-íris"
-msgstr "虹"
+msgstr "レインボー"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "destaque colorido, fundo neutro"
-msgstr "カラフルなハイライト、ニュートラルな背景"
+msgstr "カラフルなアクセント、中間色の背景"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
@@ -80,20 +80,20 @@ msgstr "ニュートラル"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
-msgstr "ほとんど色がない"
+msgstr "ほぼ無彩色"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "モノクローム"
+msgstr "モノクロ"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
-msgstr "灰色のトーンのみ"
+msgstr "グレースケールのみ"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
 msgid "Cores ausentes em %s: %s"
-msgstr "%s に欠けている色: %s"
+msgstr "%s に足りない色: %s"
 
 #: usr/local/bin/voidbr-theme:123
 msgid "Tema personalizado"
@@ -101,17 +101,17 @@ msgstr "カスタムテーマ"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
-msgid "Tema '%s' não existe. Temas: %s"
-msgstr "テーマ '%s' は存在しません。テーマ: %s"
+msgid "O tema %s não existe. Temas disponíveis: %s"
+msgstr "テーマ %s は存在しません。利用可能なテーマ: %s"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
-msgid "Esquema '%s' não existe. Opções: %s"
-msgstr "スキーマ '%s' は存在しません。オプション: %s"
+msgid "O esquema de cores %s não existe. Opções disponíveis: %s"
+msgstr "配色 %s は存在しません。利用可能な選択肢: %s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
-msgstr "まつげが失敗しました:"
+msgstr "matugen が失敗しました:"
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
@@ -119,11 +119,11 @@ msgstr "検索..."
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Esquema de cores"
-msgstr "カラースキーム"
+msgstr "配色"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "壁紙から取った色（Escでキャンセル）"
+msgstr "壁紙から取った色（Esc でキャンセル）"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -131,19 +131,18 @@ msgstr "テーマ"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema de cores atual: %s"
-msgstr "現在のカラーテーマ: %s"
+msgid "Cores atuais: %s"
+msgstr "現在の配色: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
-msgid ""
-"Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "適用されたテーマ: %s。新しいGTK端末とアプリはすでに新しい色で開きます。"
+msgid "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "テーマを適用しました: %s。新しく開く端末と GTK アプリには新しい色が使われます。"
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"
-msgstr "適用されたテーマ"
+msgstr "テーマを適用しました"
 
 #: usr/local/bin/voidbr-theme:405
 msgid "Terminais e janelas novas já abrem com as cores novas."
-msgstr "新しいターミナルやウィンドウはすでに新しい色で開きます。"
+msgstr "新しく開く端末やウィンドウには新しい色が使われます。"

@@ -4,19 +4,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-screenshot\n"
-"POT-Creation-Date: 2026-12-06 09:09-0400\n"
-"PO-Revision-Date: 2026-12-06 09:09-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ko\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-screenshot:17
 msgid "Imagens"
-msgstr "이미지"
+msgstr "사진"
 
 #: usr/local/bin/voidbr-screenshot:18
 msgid "Capturas de tela"
@@ -28,4 +28,4 @@ msgstr "스크린샷"
 
 #: usr/local/bin/voidbr-screenshot:24
 msgid "Salva em %s e copiada"
-msgstr "%s에 저장되고 복사됨"
+msgstr "%s에 저장하고 복사했습니다"

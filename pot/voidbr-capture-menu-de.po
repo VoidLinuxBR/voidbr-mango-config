@@ -4,52 +4,52 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: de\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
 msgid "Capturar uma área"
-msgstr "Einen Bereich erfassen"
+msgstr "Bildschirmfoto eines Bereichs"
 
 #: usr/local/bin/voidbr-capture-menu:17
-msgid "Capturar tela inteira"
-msgstr "Erfassen Sie den Vollbildmodus"
+msgid "Capturar a tela inteira"
+msgstr "Bildschirmfoto des ganzen Bildschirms"
 
 #: usr/local/bin/voidbr-capture-menu:18
 msgid "Capturar uma janela"
-msgstr "Erfassen Sie ein Fenster"
+msgstr "Bildschirmfoto eines Fensters"
 
 #: usr/local/bin/voidbr-capture-menu:19
 msgid "Gravar uma área"
-msgstr "Einen Bereich aufnehmen"
+msgstr "Bereich aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:20
-msgid "Gravar tela inteira"
-msgstr "Nehmen Sie den gesamten Bildschirm auf"
+msgid "Gravar a tela inteira"
+msgstr "Ganzen Bildschirm aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:21
 msgid "Gravar uma janela"
-msgstr "Nehmen Sie ein Fenster auf"
+msgstr "Fenster aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:22
 msgid "Gravar uma área com som"
-msgstr "Einen Bereich mit Ton aufnehmen"
+msgstr "Bereich mit Ton aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:23
-msgid "Gravar tela inteira com som"
-msgstr "Den gesamten Bildschirm mit Ton aufnehmen"
+msgid "Gravar a tela inteira com som"
+msgstr "Ganzen Bildschirm mit Ton aufnehmen"
 
 #: usr/local/bin/voidbr-capture-menu:25
-msgid "Pesquisar..."
-msgstr "Suchen..."
+msgid "Digite para pesquisar..."
+msgstr "Zum Suchen tippen..."
 
 #: usr/local/bin/voidbr-capture-menu:31
-msgid "Captura"
-msgstr "Erfassen"
+msgid "Captura de tela e vídeo"
+msgstr "Bildschirmfoto und Video"

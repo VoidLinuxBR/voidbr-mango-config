@@ -4,43 +4,43 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 09:05-0400\n"
-"PO-Revision-Date: 2026-12-06 09:05-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-mango-layout-status:26
-msgid "Lado a Lado / Master-Stack"
-msgstr "并排/主堆栈"
+msgid "Lado a lado"
+msgstr "并排"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
-msgid "Faixa Deslizante / PaperWM"
-msgstr "滑动条/PaperWM"
+msgid "Faixa deslizante"
+msgstr "横向滚动排列"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
-msgstr "二进制螺旋"
+msgstr "二分螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Linhas e colunas equilibradas"
-msgstr "平衡的行和列"
+msgid "Mosaico equilibrado"
+msgstr "均衡网格"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
-msgstr "单一窗口 / 标签"
+msgstr "单窗口 / 标签页"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
-msgid "Mestre Centralizado"
-msgstr "集中主控"
+msgid "Janela principal no centro"
+msgstr "主窗口居中"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "窗口堆栈"
+msgstr "窗口堆叠"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
@@ -48,46 +48,46 @@ msgstr "垂直分割"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
-msgstr "垂直堆叠"
+msgstr "纵向堆叠"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Linhas e colunas na vertical"
-msgstr "垂直的行和列"
+msgid "Mosaico na vertical"
+msgstr "纵向网格"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "垂直滚动条"
+msgstr "纵向滚动"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
-msgid "Mestre à Direita"
-msgstr "右边的主人"
+msgid "Janela principal à direita"
+msgstr "主窗口在右侧"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "均衡分配"
+msgstr "均匀分布"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "垂直平衡"
+msgstr "纵向均匀分布"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
-msgid "Layout %s"
-msgstr "布局%s"
+msgid "Modo de janelas %s"
+msgstr "窗口布局 %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
-msgid "Layout: %s"
-msgstr "布局：%s"
+msgid "Modo de janelas: %s"
+msgstr "窗口布局：%s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
-msgid "Clique: Próximo layout"
-msgstr "单击：下一个布局"
+msgid "Botão esquerdo: próximo modo de janelas"
+msgstr "左键：下一个布局"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
-msgid "Clique-direito: Menu de layouts"
-msgstr "右键点击：布局菜单"
+msgid "Botão direito: menu dos modos de janelas"
+msgstr "右键：布局菜单"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
-msgid "Scroll: Alternar"
-msgstr "滚动：切换"
+msgid "Rolagem do mouse: trocar o modo de janelas"
+msgstr "鼠标滚轮：切换布局"

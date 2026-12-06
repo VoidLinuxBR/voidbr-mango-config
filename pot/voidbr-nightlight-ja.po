@@ -4,36 +4,36 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-nightlight\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ja\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ja\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-nightlight:21
 msgid "Luz noturna"
-msgstr "ナイトライト"
+msgstr "夜間モード"
 
 #: usr/local/bin/voidbr-nightlight:21
 msgid "Instale o pacote necessário com:"
-msgstr "必要なパッケージを次のようにインストールしてください:"
+msgstr "必要なパッケージを次のコマンドでインストールしてください:"
 
 #: usr/local/bin/voidbr-nightlight:30
 msgid "Luz noturna: ATIVADA"
-msgstr "ナイトライト: ON"
+msgstr "夜間モード: オン"
 
 #: usr/local/bin/voidbr-nightlight:30
-msgid "Clique: desativar"
-msgstr "クリック: 無効にする"
+msgid "Botão esquerdo: desativar"
+msgstr "左クリック: オフにする"
 
 #: usr/local/bin/voidbr-nightlight:33
 msgid "Luz noturna: desligada"
-msgstr "ナイトライト：オフ"
+msgstr "夜間モード: オフ"
 
 #: usr/local/bin/voidbr-nightlight:33
-msgid "Clique: ativar"
-msgstr "クリック: 有効化"
+msgid "Botão esquerdo: ativar"
+msgstr "左クリック: オンにする"

@@ -4,35 +4,35 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-power-menu:11
-msgid "Bloquear a sessão"
-msgstr "锁定会话"
+msgid "Bloquear a tela"
+msgstr "锁定屏幕"
 
 #: usr/local/bin/voidbr-power-menu:12
 msgid "Encerrar a sessão"
-msgstr "结束会话"
+msgstr "注销"
 
 #: usr/local/bin/voidbr-power-menu:13
 msgid "Suspender o computador"
-msgstr "使电脑进入睡眠状态"
+msgstr "挂起"
 
 #: usr/local/bin/voidbr-power-menu:14
 msgid "Reiniciar o computador"
-msgstr "重新启动电脑"
+msgstr "重启"
 
 #: usr/local/bin/voidbr-power-menu:15
 msgid "Desligar o computador"
-msgstr "关闭电脑"
+msgstr "关机"
 
 #: usr/local/bin/voidbr-power-menu:18
 msgid "Opções de energia"

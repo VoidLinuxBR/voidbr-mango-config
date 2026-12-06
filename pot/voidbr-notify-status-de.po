@@ -4,32 +4,32 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-notify-status\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: de\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-notify-status:15
 msgid "Não perturbe: ATIVADO"
-msgstr "Nicht stören: AKTIVIERT"
+msgstr "Nicht stören: AN"
 
 #: usr/local/bin/voidbr-notify-status:15
-msgid "Clique: desativar"
-msgstr "Klicken: deaktivieren"
+msgid "Botão esquerdo: desativar"
+msgstr "Linksklick: ausschalten"
 
 #: usr/local/bin/voidbr-notify-status:16 usr/local/bin/voidbr-notify-status:20
-msgid "Clique-direito: limpar notificações"
+msgid "Botão direito: limpar as notificações"
 msgstr "Rechtsklick: Benachrichtigungen löschen"
 
 #: usr/local/bin/voidbr-notify-status:19
 msgid "Notificações ativas"
-msgstr "Aktive Benachrichtigungen"
+msgstr "Benachrichtigungen an"
 
 #: usr/local/bin/voidbr-notify-status:19
-msgid "Clique: não perturbe"
-msgstr "Klicken: bitte nicht stören"
+msgid "Botão esquerdo: ativar o não perturbe"
+msgstr "Linksklick: „Nicht stören“ einschalten"

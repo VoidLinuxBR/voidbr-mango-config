@@ -4,19 +4,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: fr\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: usr/local/bin/voidbr-display:199
-msgid "Resolução"
-msgstr "Résolution"
+msgid "Resolução da tela"
+msgstr "Résolution de l'écran"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
@@ -25,20 +25,20 @@ msgstr "Taux de rafraîchissement"
 #: usr/local/bin/voidbr-display:241
 #, python-format
 msgid "Área útil com essa escala: %s × %s"
-msgstr "Surface utile avec cette échelle : %s × %s"
+msgstr "Surface utile à cette échelle : %s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
-msgid "Monitores"
-msgstr "Moniteurs"
+msgid "Monitores conectados"
+msgstr "Écrans connectés"
 
 #: usr/local/bin/voidbr-display:262
 #, python-format
 msgid "Resolução, Hz e escala — salvo em %s"
-msgstr "Résolution, Hz et échelle — enregistré dans %s"
+msgstr "Résolution, Hz et échelle — enregistrés dans %s"
 
 #: usr/local/bin/voidbr-display:277
 msgid "Manter as configurações"
-msgstr "Maintenir les paramètres"
+msgstr "Conserver les paramètres"
 
 #: usr/local/bin/voidbr-display:280
 msgid "Voltar às configurações anteriores"
@@ -46,7 +46,7 @@ msgstr "Revenir aux paramètres précédents"
 
 #: usr/local/bin/voidbr-display:290
 msgid "Fechar a janela"
-msgstr "Fermez la fenêtre"
+msgstr "Fermer"
 
 #: usr/local/bin/voidbr-display:293
 msgid "Aplicar as configurações"
@@ -57,4 +57,6 @@ msgstr "Appliquer les paramètres"
 msgid ""
 "Manter estas configurações?\n"
 "Voltando à anterior em %s s..."
-msgstr "Conserver ces paramètres ?\nRevenir au précédent dans %s s..."
+msgstr ""
+"Conserver ces paramètres ?\n"
+"Retour aux précédents dans %s s..."

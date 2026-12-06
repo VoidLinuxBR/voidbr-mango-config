@@ -4,14 +4,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: de\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-record:21
@@ -24,15 +24,15 @@ msgstr "Aufnahmen"
 
 #: usr/local/bin/voidbr-record:63 usr/local/bin/voidbr-record:67
 msgid "Gravação"
-msgstr "Aufnahme"
+msgstr "Bildschirmaufnahme"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "Es gibt bereits eine laufende Aufnahme"
+msgstr "Es läuft bereits eine Aufnahme"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o pacote necessário com:"
-msgstr "Installieren Sie das notwendige Paket mit:"
+msgstr "Installieren Sie das benötigte Paket mit:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
@@ -47,8 +47,8 @@ msgid "janela"
 msgstr "Fenster"
 
 #: usr/local/bin/voidbr-record:96
-msgid "tela inteira"
-msgstr "Vollbild"
+msgid "toda a tela"
+msgstr "ganzer Bildschirm"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
@@ -64,8 +64,8 @@ msgstr "Aufnahme läuft (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
-msgstr "Klicken, um zu stoppen und zu speichern"
+msgstr "Klicken zum Beenden und Speichern"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Modo de uso:"
-msgstr "Gebrauchsanweisung:"
+msgid "Sintaxe:"
+msgstr "Aufruf:"

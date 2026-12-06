@@ -4,90 +4,90 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 09:05-0400\n"
-"PO-Revision-Date: 2026-12-06 09:05-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-mango-layout-status:26
-msgid "Lado a Lado / Master-Stack"
-msgstr "Lado a lado / Master-Stack"
+msgid "Lado a lado"
+msgstr "Lado a lado"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
-msgid "Faixa Deslizante / PaperWM"
-msgstr "Tira Deslizante/PapelWM"
+msgid "Faixa deslizante"
+msgstr "Franja deslizante"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
-msgstr "Espiral Binaria"
+msgstr "Espiral binaria"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Linhas e colunas equilibradas"
-msgstr "Filas y columnas equilibradas"
+msgid "Mosaico equilibrado"
+msgstr "Mosaico equilibrado"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
-msgstr "Ventana única/pestañas"
+msgstr "Ventana única / Pestañas"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
-msgid "Mestre Centralizado"
-msgstr "Maestro Centralizado"
+msgid "Janela principal no centro"
+msgstr "Ventana principal en el centro"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "Pila de Ventanas"
+msgstr "Pila de ventanas"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "División Vertical"
+msgstr "División vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
-msgstr "Pila Vertical"
+msgstr "Pila vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Linhas e colunas na vertical"
-msgstr "Filas y columnas en vertical"
+msgid "Mosaico na vertical"
+msgstr "Mosaico vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Desplazador vertical"
+msgstr "Desplazamiento vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
-msgid "Mestre à Direita"
-msgstr "Maestro de la derecha"
+msgid "Janela principal à direita"
+msgstr "Ventana principal a la derecha"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "Distribución Equilibrada"
+msgstr "Distribución equilibrada"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "Equilibrado vertical"
+msgstr "Equilibrada vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
-msgid "Layout %s"
-msgstr "Diseño %s"
+msgid "Modo de janelas %s"
+msgstr "Disposición de ventanas %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
-msgid "Layout: %s"
-msgstr "Diseño: %s"
+msgid "Modo de janelas: %s"
+msgstr "Disposición de ventanas: %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
-msgid "Clique: Próximo layout"
-msgstr "Haga clic: Siguiente diseño"
+msgid "Botão esquerdo: próximo modo de janelas"
+msgstr "Clic izquierdo: siguiente disposición"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
-msgid "Clique-direito: Menu de layouts"
-msgstr "Haga clic derecho: menú Diseño"
+msgid "Botão direito: menu dos modos de janelas"
+msgstr "Clic derecho: menú de disposiciones"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
-msgid "Scroll: Alternar"
-msgstr "Desplazamiento: Alternar"
+msgid "Rolagem do mouse: trocar o modo de janelas"
+msgstr "Rueda del ratón: cambiar la disposición"

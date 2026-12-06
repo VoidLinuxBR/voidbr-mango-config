@@ -4,56 +4,56 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 09:05-0400\n"
-"PO-Revision-Date: 2026-12-06 09:05-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: fr\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: fr\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
-msgid "Lado a Lado / Master-Stack"
-msgstr "Côte à côte / Master-Stack"
+msgid "Lado a lado"
+msgstr "Côte à côte"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
-msgid "Faixa Deslizante / PaperWM"
-msgstr "Bande coulissante / PaperWM"
+msgid "Faixa deslizante"
+msgstr "Bande défilante"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
 msgstr "Spirale binaire dynamique"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Linhas e colunas de tamanho igual"
-msgstr "Lignes et colonnes de taille égale"
+msgid "Mosaico com janelas do mesmo tamanho"
+msgstr "Mosaïque de fenêtres de même taille"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "Fenêtre Unique / Focalisation Totale"
+msgstr "Fenêtre unique / Plein focus"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
-msgid "Mestre Centralizado"
-msgstr "Maître centralisé"
+msgid "Janela principal no centro"
+msgstr "Fenêtre principale au centre"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Janelas empilhadas como um baralho"
-msgstr "Windows empilés comme un jeu de cartes"
+msgid "Pilha de janelas, como um baralho"
+msgstr "Fenêtres empilées comme un jeu de cartes"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "Division verticale des écrans"
+msgstr "Division verticale"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
-msgid "Seletor de Layouts"
-msgstr "Sélecteur de mises en page"
+msgid "Modos de janelas"
+msgstr "Dispositions des fenêtres"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
-msgid "Seletor de Modo de Tiling"
-msgstr "Sélecteur de mode de mosaïque"
+msgid "Escolha o modo de janelas"
+msgstr "Choisissez la disposition des fenêtres"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "Choisissez la disposition des fenêtres dans MangoWM (ou appuyez sur 1-8 / Esc)"
+msgstr "Choisissez l'organisation des fenêtres dans MangoWM (ou appuyez sur 1-8 / Échap)"

@@ -4,15 +4,15 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_TW\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_TW\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-record:21
 msgid "Vídeos"
@@ -20,23 +20,23 @@ msgstr "影片"
 
 #: usr/local/bin/voidbr-record:22
 msgid "Gravações"
-msgstr "錄音"
+msgstr "錄影"
 
 #: usr/local/bin/voidbr-record:63 usr/local/bin/voidbr-record:67
 msgid "Gravação"
-msgstr "錄音"
+msgstr "螢幕錄影"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "已經有一個錄音正在進行"
+msgstr "已有錄影正在進行"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o pacote necessário com:"
-msgstr "請安裝所需的套件："
+msgstr "請用以下指令安裝所需的套件："
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
-msgstr "錄音失敗"
+msgstr "錄影失敗"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
@@ -44,28 +44,28 @@ msgstr "區域"
 
 #: usr/local/bin/voidbr-record:95
 msgid "janela"
-msgstr "窗戶"
+msgstr "視窗"
 
 #: usr/local/bin/voidbr-record:96
-msgid "tela inteira"
+msgid "toda a tela"
 msgstr "全螢幕"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
-msgstr "有聲音"
+msgstr "含聲音"
 
 #: usr/local/bin/voidbr-record:111
 msgid "Gravação salva"
-msgstr "錄音已保存"
+msgstr "錄影已儲存"
 
 #: usr/local/bin/voidbr-record:120
 msgid "Gravação em andamento (%s)"
-msgstr "錄音進行中 (%s)"
+msgstr "錄影中（%s）"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
-msgstr "點擊以停止並保存"
+msgstr "點擊以停止並儲存"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Modo de uso:"
-msgstr "使用方法："
+msgid "Sintaxe:"
+msgstr "用法："

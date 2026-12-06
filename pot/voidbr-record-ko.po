@@ -4,14 +4,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ko\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-record:21
@@ -20,52 +20,52 @@ msgstr "비디오"
 
 #: usr/local/bin/voidbr-record:22
 msgid "Gravações"
-msgstr "녹음"
+msgstr "녹화"
 
 #: usr/local/bin/voidbr-record:63 usr/local/bin/voidbr-record:67
 msgid "Gravação"
-msgstr "녹음"
+msgstr "화면 녹화"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "이미 녹음이 진행 중입니다"
+msgstr "이미 녹화 중입니다"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o pacote necessário com:"
-msgstr "다음으로 필요한 패키지를 설치하세요:"
+msgstr "다음 명령으로 필요한 패키지를 설치하세요:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
-msgstr "녹음 실패"
+msgstr "녹화 실패"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
-msgstr "지역"
+msgstr "영역"
 
 #: usr/local/bin/voidbr-record:95
 msgid "janela"
-msgstr "창문"
+msgstr "창"
 
 #: usr/local/bin/voidbr-record:96
-msgid "tela inteira"
+msgid "toda a tela"
 msgstr "전체 화면"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
-msgstr "소리와 함께"
+msgstr "소리 포함"
 
 #: usr/local/bin/voidbr-record:111
 msgid "Gravação salva"
-msgstr "녹음 저장됨"
+msgstr "녹화 저장됨"
 
 #: usr/local/bin/voidbr-record:120
 msgid "Gravação em andamento (%s)"
-msgstr "녹음 진행 중 (%s)"
+msgstr "녹화 중 (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
-msgstr "클릭하여 중지하고 저장"
+msgstr "클릭하면 중지 후 저장"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Modo de uso:"
-msgstr "사용 방법:"
+msgid "Sintaxe:"
+msgstr "사용법:"

@@ -4,14 +4,14 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 09:09-0400\n"
-"PO-Revision-Date: 2026-12-06 09:09-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: de\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: de\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-theme:34
@@ -20,39 +20,39 @@ msgstr "Hintergrundbild (automatisch)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
-msgstr "Ausgeglichen"
+msgstr "Ausgewogen"
 
 #: usr/local/bin/voidbr-theme:45
-msgid "padrão do Android, tons suaves"
-msgstr "Android-Standard, sanfte Töne"
+msgid "o mesmo do Android, tons suaves"
+msgstr "wie bei Android, sanfte Töne"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
-msgstr "Lebendig"
+msgstr "Lebhaft"
 
 #: usr/local/bin/voidbr-theme:46
-msgid "cores mais saturadas"
-msgstr "sättigendere Farben"
+msgid "cores mais intensas"
+msgstr "intensivere Farben"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "Expressivo"
-msgstr "Ausdrucksvoll"
+msgstr "Ausdrucksstark"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "mische unerwartete Töne"
+msgstr "mischt unerwartete Töne"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
-msgstr "Treu dem Bild"
+msgstr "Bildgetreu"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "folgt den echten Farben des Wallpapers"
+msgstr "folgt den echten Farben des Hintergrundbilds"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "Fidelidade máxima às cores"
-msgstr "Maximale Treue zu den Farben"
+msgstr "Maximale Farbtreue"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -64,7 +64,7 @@ msgstr "Obstsalat"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
-msgstr "bunt gefärbt"
+msgstr "sehr bunt"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "Arco-íris"
@@ -72,7 +72,7 @@ msgstr "Regenbogen"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "destaque colorido, fundo neutro"
-msgstr "farbige Hervorhebung, neutraler Hintergrund"
+msgstr "farbige Akzente, neutraler Hintergrund"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
@@ -84,11 +84,11 @@ msgstr "fast farblos"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "Monochromatisch"
+msgstr "Monochrom"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "somente tons de cinza"
-msgstr "nur Grautöne"
+msgstr "nur Graustufen"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
@@ -97,17 +97,17 @@ msgstr "Fehlende Farben in %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
 msgid "Tema personalizado"
-msgstr "Benutzerdefiniertes Thema"
+msgstr "Eigenes Design"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
-msgid "Tema '%s' não existe. Temas: %s"
-msgstr "Thema '%s' existiert nicht. Themen: %s"
+msgid "O tema %s não existe. Temas disponíveis: %s"
+msgstr "Das Design %s existiert nicht. Verfügbare Designs: %s"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
-msgid "Esquema '%s' não existe. Opções: %s"
-msgstr "Schema '%s' existiert nicht. Optionen: %s"
+msgid "O esquema de cores %s não existe. Opções disponíveis: %s"
+msgstr "Das Farbschema %s existiert nicht. Verfügbare Optionen: %s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
@@ -119,31 +119,30 @@ msgstr "Suchen..."
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Esquema de cores"
-msgstr "Farbpalette"
+msgstr "Farbschema"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "Farben vom Hintergrundbild genommen (Esc bricht ab)"
+msgstr "Farben aus dem Hintergrundbild (Esc bricht ab)"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
-msgstr "Thema"
+msgstr "Design"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Tema de cores atual: %s"
-msgstr "Aktuelles Farbsthema: %s"
+msgid "Cores atuais: %s"
+msgstr "Aktuelle Farben: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
-msgid ""
-"Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "Angewandtes Thema: %s. Neue GTK-Apps und -Terminals öffnen bereits mit den neuen Farben."
+msgid "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
+msgstr "Design angewendet: %s. Neue Terminals und GTK-Anwendungen öffnen sich mit den neuen Farben."
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"
-msgstr "Angewandtes Thema"
+msgstr "Design angewendet"
 
 #: usr/local/bin/voidbr-theme:405
 msgid "Terminais e janelas novas já abrem com as cores novas."
-msgstr "Neue Terminals und Fenster öffnen sich bereits mit den neuen Farben."
+msgstr "Neue Terminals und Fenster öffnen sich mit den neuen Farben."

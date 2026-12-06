@@ -4,55 +4,55 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 09:05-0400\n"
-"PO-Revision-Date: 2026-12-06 09:05-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: pt_BR\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: pt_BR\n"
 "Plural-Forms: nplurals=2; plural=(n > 1);\n"
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
-msgid "Lado a Lado / Master-Stack"
-msgstr "Lado a Lado / Master-Stack"
+msgid "Lado a lado"
+msgstr "Lado a lado"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
-msgid "Faixa Deslizante / PaperWM"
-msgstr "Faixa Deslizante / PaperWM"
+msgid "Faixa deslizante"
+msgstr "Faixa deslizante"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
 msgstr "Espiral Binária Dinâmica"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
-msgid "Linhas e colunas de tamanho igual"
-msgstr "Linhas e colunas de tamanho igual"
+msgid "Mosaico com janelas do mesmo tamanho"
+msgstr "Mosaico com janelas do mesmo tamanho"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
 msgstr "Janela Única / Foco Total"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
-msgid "Mestre Centralizado"
-msgstr "Mestre Centralizado"
+msgid "Janela principal no centro"
+msgstr "Janela principal no centro"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
-msgid "Janelas empilhadas como um baralho"
-msgstr "Janelas empilhadas como um baralho"
+msgid "Pilha de janelas, como um baralho"
+msgstr "Pilha de janelas, como um baralho"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
 msgstr "Divisão Vertical das Telas"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
-msgid "Seletor de Layouts"
-msgstr "Seletor de Layouts"
+msgid "Modos de janelas"
+msgstr "Modos de janelas"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
-msgid "Seletor de Modo de Tiling"
-msgstr "Seletor de Modo de Tiling"
+msgid "Escolha o modo de janelas"
+msgstr "Escolha o modo de janelas"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"

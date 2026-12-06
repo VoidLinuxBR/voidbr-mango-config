@@ -4,30 +4,29 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-wallpaper-picker\n"
-"POT-Creation-Date: 2026-12-06 09:10-0400\n"
-"PO-Revision-Date: 2026-12-06 09:10-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-wallpaper-picker:33
 msgid "Imagens"
-msgstr "图像"
+msgstr "图片"
 
-#: usr/local/bin/voidbr-wallpaper-picker:175
-#: usr/local/bin/voidbr-wallpaper-picker:190
-msgid "Galeria de Papéis de Parede"
-msgstr "壁纸画廊"
+#: usr/local/bin/voidbr-wallpaper-picker:175 usr/local/bin/voidbr-wallpaper-picker:190
+msgid "Galeria de imagens de fundo"
+msgstr "壁纸库"
 
 #: usr/local/bin/voidbr-wallpaper-picker:194
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
-msgstr "点击图片立即应用（或按 Esc 键关闭）"
+msgstr "点击图片即可立即应用（按 Esc 关闭）"
 
 #: usr/local/bin/voidbr-wallpaper-picker:258
 #, python-format
 msgid "Nenhuma imagem em %s"
-msgstr "%s 中没有图像"
+msgstr "%s 中没有图片"

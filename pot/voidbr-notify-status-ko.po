@@ -4,32 +4,32 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-notify-status\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ko\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-notify-status:15
 msgid "Não perturbe: ATIVADO"
-msgstr "방해 금지: 활성화됨"
+msgstr "방해 금지: 켜짐"
 
 #: usr/local/bin/voidbr-notify-status:15
-msgid "Clique: desativar"
-msgstr "클릭: 비활성화"
+msgid "Botão esquerdo: desativar"
+msgstr "왼쪽 클릭: 끄기"
 
 #: usr/local/bin/voidbr-notify-status:16 usr/local/bin/voidbr-notify-status:20
-msgid "Clique-direito: limpar notificações"
-msgstr "마우스 오른쪽 버튼 클릭: 알림 지우기"
+msgid "Botão direito: limpar as notificações"
+msgstr "오른쪽 클릭: 알림 지우기"
 
 #: usr/local/bin/voidbr-notify-status:19
 msgid "Notificações ativas"
-msgstr "활성 알림"
+msgstr "알림 켜짐"
 
 #: usr/local/bin/voidbr-notify-status:19
-msgid "Clique: não perturbe"
-msgstr "클릭: 방해 금지"
+msgid "Botão esquerdo: ativar o não perturbe"
+msgstr "왼쪽 클릭: 방해 금지 켜기"

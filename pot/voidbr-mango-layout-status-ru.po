@@ -4,91 +4,90 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 09:05-0400\n"
-"PO-Revision-Date: 2026-12-06 09:05-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ru\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: ru\n"
-"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
-"n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
+"Plural-Forms: nplurals=3; plural=(n%10==1 && n%100!=11 ? 0 : n%10>=2 && n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #: usr/local/bin/voidbr-mango-layout-status:26
-msgid "Lado a Lado / Master-Stack"
-msgstr "Параллельно / Мастер-стек"
+msgid "Lado a lado"
+msgstr "Рядом"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
-msgid "Faixa Deslizante / PaperWM"
-msgstr "Раздвижная полоса / PaperWM"
+msgid "Faixa deslizante"
+msgstr "Прокручиваемая лента"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
-msgstr "Бинарная спираль"
+msgstr "Двоичная спираль"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
-msgid "Linhas e colunas equilibradas"
-msgstr "Сбалансированные строки и столбцы"
+msgid "Mosaico equilibrado"
+msgstr "Сбалансированная сетка"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
-msgstr "Единое окно / Вкладки"
+msgstr "Одно окно / Вкладки"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
-msgid "Mestre Centralizado"
-msgstr "Централизованный мастер"
+msgid "Janela principal no centro"
+msgstr "Главное окно по центру"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "Стек окон"
+msgstr "Стопка окон"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "Вертикальное деление"
+msgstr "Вертикальное разделение"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
-msgstr "Вертикальный стек"
+msgstr "Вертикальная стопка"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Linhas e colunas na vertical"
-msgstr "Вертикальные строки и столбцы"
+msgid "Mosaico na vertical"
+msgstr "Вертикальная сетка"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Вертикальный скроллер"
+msgstr "Вертикальная прокрутка"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
-msgid "Mestre à Direita"
-msgstr "Мастер справа"
+msgid "Janela principal à direita"
+msgstr "Главное окно справа"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "Сбалансированное распределение"
+msgstr "Равномерное распределение"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "Вертикальная сбалансированная"
+msgstr "Равномерно по вертикали"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
-msgid "Layout %s"
-msgstr "Макет %s"
+msgid "Modo de janelas %s"
+msgstr "Расположение окон %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
-msgid "Layout: %s"
-msgstr "Макет: %s"
+msgid "Modo de janelas: %s"
+msgstr "Расположение окон: %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
-msgid "Clique: Próximo layout"
-msgstr "Щелкните: Следующий макет"
+msgid "Botão esquerdo: próximo modo de janelas"
+msgstr "Левый клик: следующее расположение"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
-msgid "Clique-direito: Menu de layouts"
-msgstr "Щелкните правой кнопкой мыши: Меню макетов"
+msgid "Botão direito: menu dos modos de janelas"
+msgstr "Правый клик: меню расположений"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
-msgid "Scroll: Alternar"
-msgstr "Прокрутка: Переключить"
+msgid "Rolagem do mouse: trocar o modo de janelas"
+msgstr "Колесо мыши: сменить расположение"

@@ -4,19 +4,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 09:08-0400\n"
-"PO-Revision-Date: 2026-12-06 09:08-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: es\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-record:21
 msgid "Vídeos"
-msgstr "Videos"
+msgstr "Vídeos"
 
 #: usr/local/bin/voidbr-record:22
 msgid "Gravações"
@@ -24,11 +24,11 @@ msgstr "Grabaciones"
 
 #: usr/local/bin/voidbr-record:63 usr/local/bin/voidbr-record:67
 msgid "Gravação"
-msgstr "Grabación"
+msgstr "Grabación de pantalla"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "Ya existe una grabación en curso"
+msgstr "Ya hay una grabación en curso"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o pacote necessário com:"
@@ -36,7 +36,7 @@ msgstr "Instale el paquete necesario con:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
-msgstr "Grabación fallida"
+msgstr "La grabación falló"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
@@ -47,8 +47,8 @@ msgid "janela"
 msgstr "ventana"
 
 #: usr/local/bin/voidbr-record:96
-msgid "tela inteira"
-msgstr "tela entera"
+msgid "toda a tela"
+msgstr "toda la pantalla"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
@@ -67,5 +67,5 @@ msgid "Clique para parar e salvar"
 msgstr "Haga clic para detener y guardar"
 
 #: usr/local/bin/voidbr-record:132
-msgid "Modo de uso:"
-msgstr "Modo de uso:"
+msgid "Sintaxe:"
+msgstr "Uso:"

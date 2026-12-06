@@ -4,19 +4,19 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: zh_CN\n"
-"Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-display:199
-msgid "Resolução"
-msgstr "解决"
+msgid "Resolução da tela"
+msgstr "屏幕分辨率"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
@@ -25,16 +25,16 @@ msgstr "刷新率"
 #: usr/local/bin/voidbr-display:241
 #, python-format
 msgid "Área útil com essa escala: %s × %s"
-msgstr "使用该比例的有效面积：%s × %s"
+msgstr "此缩放下的可用区域：%s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
-msgid "Monitores"
-msgstr "显示器"
+msgid "Monitores conectados"
+msgstr "已连接的显示器"
 
 #: usr/local/bin/voidbr-display:262
 #, python-format
 msgid "Resolução, Hz e escala — salvo em %s"
-msgstr "分辨率、赫兹和比例——已保存在 %s"
+msgstr "分辨率、Hz 和缩放 — 保存在 %s"
 
 #: usr/local/bin/voidbr-display:277
 msgid "Manter as configurações"
@@ -42,11 +42,11 @@ msgstr "保留设置"
 
 #: usr/local/bin/voidbr-display:280
 msgid "Voltar às configurações anteriores"
-msgstr "返回之前的设置"
+msgstr "恢复之前的设置"
 
 #: usr/local/bin/voidbr-display:290
 msgid "Fechar a janela"
-msgstr "关上窗户"
+msgstr "关闭"
 
 #: usr/local/bin/voidbr-display:293
 msgid "Aplicar as configurações"
@@ -57,4 +57,6 @@ msgstr "应用设置"
 msgid ""
 "Manter estas configurações?\n"
 "Voltando à anterior em %s s..."
-msgstr "保留这些设置吗？\n返回到 %s 中的上一个..."
+msgstr ""
+"保留这些设置吗？\n"
+"%s 秒后恢复之前的设置..."

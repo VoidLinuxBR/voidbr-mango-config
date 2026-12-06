@@ -4,23 +4,23 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 09:04-0400\n"
-"PO-Revision-Date: 2026-12-06 09:04-0400\n"
+"POT-Creation-Date: 2026-12-06 09:29-0400\n"
+"PO-Revision-Date: 2026-12-06 09:29-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: it\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=UTF-8\n"
 "Content-Transfer-Encoding: 8bit\n"
-"Language: it\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
 #: usr/local/bin/voidbr-capture-menu:16
 msgid "Capturar uma área"
-msgstr "Catturare un'area"
+msgstr "Cattura un'area"
 
 #: usr/local/bin/voidbr-capture-menu:17
-msgid "Capturar tela inteira"
-msgstr "Cattura lo schermo intero"
+msgid "Capturar a tela inteira"
+msgstr "Cattura l'intero schermo"
 
 #: usr/local/bin/voidbr-capture-menu:18
 msgid "Capturar uma janela"
@@ -28,28 +28,28 @@ msgstr "Cattura una finestra"
 
 #: usr/local/bin/voidbr-capture-menu:19
 msgid "Gravar uma área"
-msgstr "Registrare un'area"
+msgstr "Registra un'area"
 
 #: usr/local/bin/voidbr-capture-menu:20
-msgid "Gravar tela inteira"
+msgid "Gravar a tela inteira"
 msgstr "Registra l'intero schermo"
 
 #: usr/local/bin/voidbr-capture-menu:21
 msgid "Gravar uma janela"
-msgstr "Registrare una finestra"
+msgstr "Registra una finestra"
 
 #: usr/local/bin/voidbr-capture-menu:22
 msgid "Gravar uma área com som"
-msgstr "Registrare un'area con suono"
+msgstr "Registra un'area con audio"
 
 #: usr/local/bin/voidbr-capture-menu:23
-msgid "Gravar tela inteira com som"
-msgstr "Registrare l'intero schermo con audio"
+msgid "Gravar a tela inteira com som"
+msgstr "Registra l'intero schermo con audio"
 
 #: usr/local/bin/voidbr-capture-menu:25
-msgid "Pesquisar..."
-msgstr "Cercare..."
+msgid "Digite para pesquisar..."
+msgstr "Digita per cercare..."
 
 #: usr/local/bin/voidbr-capture-menu:31
-msgid "Captura"
-msgstr "Catturare"
+msgid "Captura de tela e vídeo"
+msgstr "Screenshot e video"

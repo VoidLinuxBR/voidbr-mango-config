@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -17,11 +17,11 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
 msgid "Lado a Lado / Master-Stack"
-msgstr "Бок о бок / Мастер-стек"
+msgstr "Параллельно / Мастер-стек"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
-msgstr "Раздвижная полоса / PaperWM"
+msgstr "Скользящий диапазон / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
@@ -41,20 +41,20 @@ msgstr "Централизованный мастер"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
 msgid "Pilha de Janelas em Cartas"
-msgstr "Стек окон в картах"
+msgstr "Стек окон на письмах"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "Вертикальное деление экрана"
+msgstr "Вертикальное деление экранов"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
-msgstr "Выбор макета"
+msgstr "Селектор макетов"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
-msgstr "Селектор режима укладки"
+msgstr "Выбор режима мозаики"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "Выберите расположение окон в MangoWM (или нажмите 1-8/Esc)"
+msgstr "Выберите расположение окон в MangoWM (или нажмите 1-8 / Esc)"

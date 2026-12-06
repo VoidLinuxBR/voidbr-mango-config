@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -27,7 +27,7 @@ msgid "Encerrar sessão"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
-msgid "Bloquear tela (hyprlock)"
+msgid "Bloquear a sessão (hyprlock)"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
@@ -67,7 +67,7 @@ msgid "Captura da tela inteira (salva e copia)"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
-msgid "Captura de área (abre no satty para anotar)"
+msgid "Captura de uma área (abre o satty para fazer anotações)"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
@@ -111,7 +111,7 @@ msgid "Mover foco por direção"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
-msgid "Trocar janela de lugar"
+msgid "Trocar a posição da janela"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:47

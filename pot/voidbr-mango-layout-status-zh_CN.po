@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,19 +16,19 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "并排/主堆栈"
+msgstr "并排 / 主堆栈"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
-msgstr "滑动条/PaperWM"
+msgstr "滑动条 / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
-msgstr "二元螺旋"
+msgstr "二进制螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
 msgid "Grade Balanceada"
-msgstr "平衡网格"
+msgstr "平衡电网"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -36,7 +36,7 @@ msgstr "单一窗口/选项卡"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
 msgid "Mestre Centralizado"
-msgstr "集中式主控"
+msgstr "集中主控"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
@@ -44,27 +44,27 @@ msgstr "窗口堆栈"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "垂直划分"
+msgstr "垂直分割"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "垂直堆栈"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "垂直等级"
+msgid "Grade de janelas vertical"
+msgstr "垂直窗格"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "垂直滚动条"
+msgstr "垂直卷轴"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
-msgstr "大师在右边"
+msgstr "右边的主人"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "平衡分布"
+msgstr "均衡分配"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"

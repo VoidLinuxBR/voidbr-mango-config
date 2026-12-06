@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-wallpaper-picker\n"
-"POT-Creation-Date: 2026-12-06 08:03-0400\n"
-"PO-Revision-Date: 2026-12-06 08:03-0400\n"
+"POT-Creation-Date: 2026-12-06 08:59-0400\n"
+"PO-Revision-Date: 2026-12-06 08:59-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -30,4 +30,4 @@ msgstr "Haz clic en la imagen para aplicar instantáneamente (o Esc para cerrar)
 #: usr/local/bin/voidbr-wallpaper-picker:258
 #, python-format
 msgid "Nenhuma imagem em %s"
-msgstr "No hay imagen en %s"
+msgstr "Ninguna imagen en %s"

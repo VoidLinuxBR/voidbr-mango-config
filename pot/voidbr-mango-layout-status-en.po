@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "Side by Side / Master-Stack"
+msgstr "Side-by-Side / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
@@ -44,15 +44,15 @@ msgstr "Window Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "Vertical division"
+msgstr "Vertical Division"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "Vertical Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "Grade Vertical"
+msgid "Grade de janelas vertical"
+msgstr "Vertical window grille"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"

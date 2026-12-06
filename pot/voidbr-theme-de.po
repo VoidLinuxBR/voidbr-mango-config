@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:02-0400\n"
-"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -40,7 +40,7 @@ msgstr "Ausdrucksvoll"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "mische unerwartete Töne"
+msgstr "mischt unerwartete Töne"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
@@ -48,11 +48,11 @@ msgstr "Treu dem Bild"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "folgt den echten Farben des Wallpapers"
+msgstr "Befolgen Sie die tatsächlichen Farben der Tapete"
 
 #: usr/local/bin/voidbr-theme:49
-msgid "Fidelidade máxima"
-msgstr "Maximale Loyalität"
+msgid "Fidelidade máxima às cores"
+msgstr "Maximale Farbtreue"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -87,22 +87,22 @@ msgid "Monocromático"
 msgstr "Monochromatisch"
 
 #: usr/local/bin/voidbr-theme:53
-msgid "tons de cinza"
-msgstr "Grautöne"
+msgid "somente tons de cinza"
+msgstr "nur Grautöne"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
-msgid "Faltam cores em %s: %s"
-msgstr "Ich vermisse die Kerne von %s: %s"
+msgid "Cores ausentes em %s: %s"
+msgstr "Fehlende Farben in %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
-msgid "Personalizado"
-msgstr "Personalisierte"
+msgid "Tema personalizado"
+msgstr "Benutzerdefiniertes Thema"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
 msgid "Tema '%s' não existe. Temas: %s"
-msgstr "Das Thema „%s“ existiert nicht. Themen: %s"
+msgstr "Thema '%s' existiert nicht. Themen: %s"
 
 #: usr/local/bin/voidbr-theme:153
 #, python-format
@@ -115,15 +115,15 @@ msgstr "Matugen ist fehlgeschlagen:"
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
-msgstr "Zu suchen..."
+msgstr "Suchen..."
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Esquema"
-msgstr "Schema"
+msgstr "Schaubild"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "Farben vom Hintergrundbild genommen (Esc bricht ab)"
+msgstr "Farben vom Hintergrundbild übernommen (Esc bricht ab)"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -131,8 +131,8 @@ msgstr "Thema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Atual: %s"
-msgstr "Tatsächlich: %s"
+msgid "Tema atual: %s"
+msgstr "Aktuelles Thema: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
@@ -146,4 +146,4 @@ msgstr "Angewandtes Thema"
 
 #: usr/local/bin/voidbr-theme:405
 msgid "Terminais e janelas novas já abrem com as cores novas."
-msgstr "Neue Terminals und Fenster öffnen sich bereits mit den neuen Farben."
+msgstr "Neue Terminals und Fenster öffnen sich jetzt in neuen Farben."

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr "Binäre Spirale"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
 msgid "Grade Balanceada"
-msgstr "Ausgewogenes Gitter"
+msgstr "Ausgeglichene Bewertung"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -40,23 +40,23 @@ msgstr "Zentraler Meister"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "Fensterstapel"
+msgstr "Stapel von Windows"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "Vertikale Aufteilung"
+msgstr "Vertikale Teilung"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "Vertikaler Stapel"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "Vertikale Note"
+msgid "Grade de janelas vertical"
+msgstr "Vertikales Fenstergitter"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Vertikaler Bildlauf"
+msgstr "Vertikaler Scroller"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -68,7 +68,7 @@ msgstr "Ausgewogene Verteilung"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "Vertikal ausbalanciert"
+msgstr "Vertikal ausgewogen"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format

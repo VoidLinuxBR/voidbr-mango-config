@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -37,19 +37,19 @@ msgid "Resolução, Hz e escala — salvo em %s"
 msgstr ""
 
 #: usr/local/bin/voidbr-display:277
-msgid "Manter"
+msgid "Manter as configurações"
 msgstr ""
 
 #: usr/local/bin/voidbr-display:280
-msgid "Reverter"
+msgid "Voltar às configurações anteriores"
 msgstr ""
 
 #: usr/local/bin/voidbr-display:290
-msgid "Fechar"
+msgid "Fechar a janela"
 msgstr ""
 
 #: usr/local/bin/voidbr-display:293
-msgid "Aplicar"
+msgid "Aplicar as configurações"
 msgstr ""
 
 #: usr/local/bin/voidbr-display:335

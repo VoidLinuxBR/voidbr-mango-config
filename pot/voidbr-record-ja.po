@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-record:21
 msgid "Vídeos"
-msgstr "ビデオ"
+msgstr "動画"
 
 #: usr/local/bin/voidbr-record:22
 msgid "Gravações"
@@ -48,7 +48,7 @@ msgstr "窓"
 
 #: usr/local/bin/voidbr-record:96
 msgid "tela inteira"
-msgstr "全画面"
+msgstr "全画面表示"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
@@ -59,13 +59,13 @@ msgid "Gravação salva"
 msgstr "保存された録音"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "グラバンド (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "録音中 (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
-msgstr "クリックして停止して保存します"
+msgstr "クリックして停止して保存"
 
 #: usr/local/bin/voidbr-record:132
 msgid "Uso:"
-msgstr "使用法:"
+msgstr "使用："

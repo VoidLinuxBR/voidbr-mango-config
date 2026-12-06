@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-nightlight\n"
-"POT-Creation-Date: 2026-12-06 08:00-0400\n"
-"PO-Revision-Date: 2026-12-06 08:00-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -27,13 +27,13 @@ msgid "Luz noturna: ATIVADA"
 msgstr "Luz noturna: ATIVADA"
 
 #: usr/local/bin/voidbr-nightlight:30
-msgid "Clique: desligar"
-msgstr "Clique: desligar"
+msgid "Clique: desativar"
+msgstr "Clique: desativar"
 
 #: usr/local/bin/voidbr-nightlight:33
 msgid "Luz noturna: desligada"
 msgstr "Luz noturna: desligada"
 
 #: usr/local/bin/voidbr-nightlight:33
-msgid "Clique: ligar"
-msgstr "Clique: ligar"
+msgid "Clique: ativar"
+msgstr "Clique: ativar"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-osd\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,16 +15,16 @@ msgstr ""
 "Plural-Forms: nplurals=1; plural=0;\n"
 
 #: usr/local/bin/voidbr-osd:35
-msgid "Mudo"
-msgstr "무언"
+msgid "Som mudo"
+msgstr "음소거"
 
 #: usr/local/bin/voidbr-osd:40
 msgid "Volume"
 msgstr "용량"
 
 #: usr/local/bin/voidbr-osd:51
-msgid "Brilho"
-msgstr "빛남"
+msgid "Brilho do monitor"
+msgstr "모니터 밝기"
 
 #: usr/local/bin/voidbr-osd:54
 msgid "Uso:"

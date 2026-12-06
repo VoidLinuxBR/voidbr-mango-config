@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-nexttag\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -17,4 +17,4 @@ msgstr ""
 #: usr/local/bin/voidbr-mango-nexttag:59
 #, python-format
 msgid "Ir para a tag %s (livre)"
-msgstr "Ir para una etiqueta %s (libro)"
+msgstr "Ir a la etiqueta %s (gratis)"

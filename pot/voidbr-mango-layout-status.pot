@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -51,7 +51,7 @@ msgid "Pilha Vertical"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
+msgid "Grade de janelas vertical"
 msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:36

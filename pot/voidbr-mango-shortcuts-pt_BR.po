@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -27,8 +27,8 @@ msgid "Encerrar sessão"
 msgstr "Encerrar sessão"
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
-msgid "Bloquear tela (hyprlock)"
-msgstr "Bloquear tela (hyprlock)"
+msgid "Bloquear a sessão (hyprlock)"
+msgstr "Bloquear a sessão (hyprlock)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
@@ -44,7 +44,7 @@ msgstr "Aplicativos"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
 msgid "Abrir terminal (foot)"
-msgstr "Terminal aberto (pé)"
+msgstr "Abrir terminal (foot)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -67,8 +67,8 @@ msgid "Captura da tela inteira (salva e copia)"
 msgstr "Captura da tela inteira (salva e copia)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
-msgid "Captura de área (abre no satty para anotar)"
-msgstr "Captura de área (aberto não satty para pontuar)"
+msgid "Captura de uma área (abre o satty para fazer anotações)"
+msgstr "Captura de uma área (abre o satty para fazer anotações)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
 msgid "Menu de captura e gravação; gravando: parar e salvar"
@@ -111,8 +111,8 @@ msgid "Mover foco por direção"
 msgstr "Mover foco por direção"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
-msgid "Trocar janela de lugar"
-msgstr "Trocar janela de lugar"
+msgid "Trocar a posição da janela"
+msgstr "Trocar a posição da janela"
 
 #: usr/local/bin/voidbr-mango-shortcuts:47
 msgid "Minimizar janela"
@@ -144,7 +144,7 @@ msgstr "Redimensionar janela"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
 msgid "Workspaces / Tags"
-msgstr "Espaços de trabalho/Tags"
+msgstr "Workspaces / Tags"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
 msgid "Ir para tag"
@@ -156,7 +156,7 @@ msgstr "Mover janela para tag"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
-msgstr "Etiqueta anterior / próxima"
+msgstr "Tag anterior / próxima"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
 msgid "Tag anterior / próxima com janelas"

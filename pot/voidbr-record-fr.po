@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -59,8 +59,8 @@ msgid "Gravação salva"
 msgstr "Enregistrement enregistré"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "Enregistrement (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "Enregistrement en cours (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"

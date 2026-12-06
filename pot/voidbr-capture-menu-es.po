@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:53-0400\n"
+"PO-Revision-Date: 2026-12-06 08:53-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:16
 msgid "Capturar área"
-msgstr "Área de captura"
+msgstr "Capturar área"
 
 #: usr/local/bin/voidbr-capture-menu:17
 msgid "Capturar tela inteira"
@@ -24,7 +24,7 @@ msgstr "Capturar pantalla completa"
 
 #: usr/local/bin/voidbr-capture-menu:18
 msgid "Capturar janela"
-msgstr "Ventana de captura"
+msgstr "Capturar ventana"
 
 #: usr/local/bin/voidbr-capture-menu:19
 msgid "Gravar área"
@@ -36,7 +36,7 @@ msgstr "Grabar pantalla completa"
 
 #: usr/local/bin/voidbr-capture-menu:21
 msgid "Gravar janela"
-msgstr "Grabar ventana"
+msgstr "Ventana de grabación"
 
 #: usr/local/bin/voidbr-capture-menu:22
 msgid "Gravar área com som"
@@ -48,7 +48,7 @@ msgstr "Grabar pantalla completa con sonido"
 
 #: usr/local/bin/voidbr-capture-menu:25
 msgid "Pesquisar..."
-msgstr "Para buscar..."
+msgstr "Buscar..."
 
 #: usr/local/bin/voidbr-capture-menu:31
 msgid "Captura"

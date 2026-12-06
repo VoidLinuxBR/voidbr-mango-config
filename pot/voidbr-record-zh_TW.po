@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -56,11 +56,11 @@ msgstr "有聲音"
 
 #: usr/local/bin/voidbr-record:111
 msgid "Gravação salva"
-msgstr "錄音已保存"
+msgstr "儲存的錄音"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "格拉凡多 (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "正在錄音 (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
@@ -68,4 +68,4 @@ msgstr "點擊以停止並保存"
 
 #: usr/local/bin/voidbr-record:132
 msgid "Uso:"
-msgstr "用法："
+msgstr "使用："

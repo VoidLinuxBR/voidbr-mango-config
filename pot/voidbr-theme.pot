@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:02-0400\n"
-"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -51,7 +51,7 @@ msgid "segue as cores reais do wallpaper"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:49
-msgid "Fidelidade máxima"
+msgid "Fidelidade máxima às cores"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:49
@@ -87,16 +87,16 @@ msgid "Monocromático"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:53
-msgid "tons de cinza"
+msgid "somente tons de cinza"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
-msgid "Faltam cores em %s: %s"
+msgid "Cores ausentes em %s: %s"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:123
-msgid "Personalizado"
+msgid "Tema personalizado"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:129
@@ -131,7 +131,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Atual: %s"
+msgid "Tema atual: %s"
 msgstr ""
 
 #: usr/local/bin/voidbr-theme:401

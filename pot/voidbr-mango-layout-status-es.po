@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,19 +16,19 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "Lado a Lado / Master-Stack"
+msgstr "Lado a lado / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
-msgstr "Banda Deslizante / PaperWM"
+msgstr "Tira Deslizante/PapelWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
-msgstr "Espiral binaria"
+msgstr "Espiral Binaria"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
 msgid "Grade Balanceada"
-msgstr "Rejilla equilibrada"
+msgstr "Cuadrícula equilibrada"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
@@ -40,19 +40,19 @@ msgstr "Maestro Centralizado"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
-msgstr "pila de ventanas"
+msgstr "Pila de Ventanas"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "división vertical"
+msgstr "División Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "Pila vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "Rejilla Vertical"
+msgid "Grade de janelas vertical"
+msgstr "Reja de ventanas vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
@@ -64,7 +64,7 @@ msgstr "Maestro de la derecha"
 
 #: usr/local/bin/voidbr-mango-layout-status:38
 msgid "Distribuição Balanceada"
-msgstr "Distribución Equilibrada"
+msgstr "Distribución equilibrada"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
@@ -86,8 +86,8 @@ msgstr "Haga clic en: Siguiente diseño"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"
-msgstr "Haga clic derecho: menú Diseño"
+msgstr "Clic derecho: Menú de diseños"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Scroll: Alternar"
-msgstr "Desplazamiento: Alternar"
+msgstr "Desplazarse: alternar"

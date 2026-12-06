@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,11 +24,11 @@ msgstr "Recargar configuración"
 
 #: usr/local/bin/voidbr-mango-shortcuts:21
 msgid "Encerrar sessão"
-msgstr "Cerrar sesión"
+msgstr "Finalizar la sesión"
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
-msgid "Bloquear tela (hyprlock)"
-msgstr "Bloquear tela (hyprlock)"
+msgid "Bloquear a sessão (hyprlock)"
+msgstr "Bloquear la sesión (hyprlock)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
@@ -44,7 +44,7 @@ msgstr "Aplicaciones"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
 msgid "Abrir terminal (foot)"
-msgstr "Abrir terminal (foot)"
+msgstr "Terminal abierto (pie)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -52,7 +52,7 @@ msgstr "Lanzador de aplicaciones (Rofi)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:29
 msgid "Galeria de Papéis de Parede"
-msgstr "Galería de fondos de pantalla"
+msgstr "Galería de Fondos de Pantalla"
 
 #: usr/local/bin/voidbr-mango-shortcuts:30
 msgid "Histórico da área de transferência"
@@ -60,15 +60,15 @@ msgstr "Historial del portapapeles"
 
 #: usr/local/bin/voidbr-mango-shortcuts:32
 msgid "Captura e Gravação"
-msgstr "Captura y grabación"
+msgstr "Captura y Grabación"
 
 #: usr/local/bin/voidbr-mango-shortcuts:33
 msgid "Captura da tela inteira (salva e copia)"
-msgstr "Captura de pantalla completa (guarda y copia)"
+msgstr "Captura de pantalla completa (guardar y copiar)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
-msgid "Captura de área (abre no satty para anotar)"
-msgstr "Captura de área (abre no satty para anotar)"
+msgid "Captura de uma área (abre o satty para fazer anotações)"
+msgstr "Captura de un área (abre el satty para hacer anotaciones)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
 msgid "Menu de captura e gravação; gravando: parar e salvar"
@@ -76,7 +76,7 @@ msgstr "Menú de captura y grabación; grabando: detener y guardar"
 
 #: usr/local/bin/voidbr-mango-shortcuts:37
 msgid "Janelas e Foco"
-msgstr "Ventanas y Foco"
+msgstr "Windows y enfoque"
 
 #: usr/local/bin/voidbr-mango-shortcuts:38
 msgid "Fechar janela ativa"
@@ -100,7 +100,7 @@ msgstr "Alternar modo flotante"
 
 #: usr/local/bin/voidbr-mango-shortcuts:43
 msgid "Próxima janela"
-msgstr "Siguiente ventana"
+msgstr "siguiente ventana"
 
 #: usr/local/bin/voidbr-mango-shortcuts:44
 msgid "Saltar entre janelas"
@@ -111,8 +111,8 @@ msgid "Mover foco por direção"
 msgstr "Mover foco por dirección"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
-msgid "Trocar janela de lugar"
-msgstr "Reemplazar ventana"
+msgid "Trocar a posição da janela"
+msgstr "Cambiar la posición de la ventana"
 
 #: usr/local/bin/voidbr-mango-shortcuts:47
 msgid "Minimizar janela"
@@ -124,15 +124,15 @@ msgstr "Restaurar ventana minimizada"
 
 #: usr/local/bin/voidbr-mango-shortcuts:49
 msgid "Janela visível em todas as tags"
-msgstr "Ventana visible en todas las etiquetas."
+msgstr "Ventana visible en todas las etiquetas"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
-msgstr "Ventana siempre arriba (superpuesta)"
+msgstr "Ventana siempre encima (overlay)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
 msgid "Mostrar / esconder o scratchpad"
-msgstr "Mostrar / ocultar el bloc de notas"
+msgstr "Mostrar/ocultar el bloc de notas"
 
 #: usr/local/bin/voidbr-mango-shortcuts:52
 msgid "Mover janela flutuante"
@@ -152,11 +152,11 @@ msgstr "Ir a la etiqueta"
 
 #: usr/local/bin/voidbr-mango-shortcuts:57
 msgid "Mover janela para tag"
-msgstr "Mover ventana a etiqueta"
+msgstr "Mover ventana para etiquetar"
 
 #: usr/local/bin/voidbr-mango-shortcuts:58
 msgid "Tag anterior / próxima"
-msgstr "Etiqueta anterior / siguiente"
+msgstr "Etiqueta anterior/siguiente"
 
 #: usr/local/bin/voidbr-mango-shortcuts:59
 msgid "Tag anterior / próxima com janelas"
@@ -176,7 +176,7 @@ msgstr "Mover ventana a otro monitor"
 
 #: usr/local/bin/voidbr-mango-shortcuts:64
 msgid "Layouts e Tiling"
-msgstr "Diseños y Mosaicos"
+msgstr "Diseños y Mosaico"
 
 #: usr/local/bin/voidbr-mango-shortcuts:65
 msgid "Abrir menu gráfico de layouts"
@@ -204,20 +204,20 @@ msgstr "Disminuir: alternar dirección dividida"
 
 #: usr/local/bin/voidbr-mango-shortcuts:71
 msgid "Aumentar / diminuir espaçamento"
-msgstr "Aumentar / disminuir el espaciado"
+msgstr "Aumentar/disminuir el espacio"
 
 #: usr/local/bin/voidbr-mango-shortcuts:72
 msgid "Ligar / desligar espaçamento"
-msgstr "Activar/desactivar el espaciado"
+msgstr "Encender / apagar espaciado"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
 msgid "Atalhos do VoidBR Mango"
-msgstr "Atajos de VoidBR Mango"
+msgstr "Atajos de mango VoidBR"
 
 #: usr/local/bin/voidbr-mango-shortcuts:165
 msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "😥 Atajos de mango de VoidBR"
+msgstr "󰘥 Atajos de VoidBR Mango"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."
-msgstr "Buscar acceso directo..."
+msgstr "Buscar atajo..."

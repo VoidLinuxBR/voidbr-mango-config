@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-display:199
 msgid "Resolução"
-msgstr "決議"
+msgstr "解決"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
@@ -25,7 +25,7 @@ msgstr "更新率"
 #: usr/local/bin/voidbr-display:241
 #, python-format
 msgid "Área útil com essa escala: %s × %s"
-msgstr "以此比例的使用面積：%s × %s"
+msgstr "此比例的有用區域：%s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
 msgid "Monitores"
@@ -37,24 +37,24 @@ msgid "Resolução, Hz e escala — salvo em %s"
 msgstr "解析度、Hz 與比例 — 儲存在 %s 中"
 
 #: usr/local/bin/voidbr-display:277
-msgid "Manter"
-msgstr "保持"
+msgid "Manter as configurações"
+msgstr "保留設定"
 
 #: usr/local/bin/voidbr-display:280
-msgid "Reverter"
-msgstr "撤銷"
+msgid "Voltar às configurações anteriores"
+msgstr "回到先前的設定"
 
 #: usr/local/bin/voidbr-display:290
-msgid "Fechar"
-msgstr "關閉"
+msgid "Fechar a janela"
+msgstr "關上窗戶"
 
 #: usr/local/bin/voidbr-display:293
-msgid "Aplicar"
-msgstr "應用"
+msgid "Aplicar as configurações"
+msgstr "應用程式設定"
 
 #: usr/local/bin/voidbr-display:335
 #, python-format
 msgid ""
 "Manter estas configurações?\n"
 "Voltando à anterior em %s s..."
-msgstr "要保持這些設定嗎？\n回到上一個在 %s 中的..."
+msgstr "保留這些設定嗎？\n回到 %s 中的上一個..."

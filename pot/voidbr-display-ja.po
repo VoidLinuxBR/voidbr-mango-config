@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-display:199
 msgid "Resolução"
-msgstr "解像度"
+msgstr "解決"
 
 #: usr/local/bin/voidbr-display:200
 msgid "Taxa de atualização"
@@ -25,7 +25,7 @@ msgstr "更新率"
 #: usr/local/bin/voidbr-display:241
 #, python-format
 msgid "Área útil com essa escala: %s × %s"
-msgstr "このスケールで有用な領域: %s × %s"
+msgstr "このスケールでの有効面積: %s × %s"
 
 #: usr/local/bin/voidbr-display:246 usr/local/bin/voidbr-display:260
 msgid "Monitores"
@@ -37,20 +37,20 @@ msgid "Resolução, Hz e escala — salvo em %s"
 msgstr "解像度、Hz、スケール — %s に保存"
 
 #: usr/local/bin/voidbr-display:277
-msgid "Manter"
-msgstr "維持する"
+msgid "Manter as configurações"
+msgstr "設定を維持する"
 
 #: usr/local/bin/voidbr-display:280
-msgid "Reverter"
-msgstr "逆行する"
+msgid "Voltar às configurações anteriores"
+msgstr "以前の設定に戻る"
 
 #: usr/local/bin/voidbr-display:290
-msgid "Fechar"
-msgstr "閉じるには"
+msgid "Fechar a janela"
+msgstr "ウィンドウを閉じる"
 
 #: usr/local/bin/voidbr-display:293
-msgid "Aplicar"
-msgstr "適用する"
+msgid "Aplicar as configurações"
+msgstr "設定を適用する"
 
 #: usr/local/bin/voidbr-display:335
 #, python-format

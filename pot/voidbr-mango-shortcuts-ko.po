@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-shortcuts\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-shortcuts:19
 msgid "Sistema"
-msgstr "시스템"
+msgstr "체계"
 
 #: usr/local/bin/voidbr-mango-shortcuts:20
 msgid "Recarregar configuração"
@@ -27,12 +27,12 @@ msgid "Encerrar sessão"
 msgstr "로그아웃"
 
 #: usr/local/bin/voidbr-mango-shortcuts:22
-msgid "Bloquear tela (hyprlock)"
-msgstr "락패브릭(하이프록)"
+msgid "Bloquear a sessão (hyprlock)"
+msgstr "세션 잠금(hyprlock)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:23
 msgid "Janela de ajuda de atalhos"
-msgstr "단축키 도움말 창"
+msgstr "바로가기 도움말 창"
 
 #: usr/local/bin/voidbr-mango-shortcuts:24
 msgid "Trocar tema de cores"
@@ -44,7 +44,7 @@ msgstr "응용"
 
 #: usr/local/bin/voidbr-mango-shortcuts:27
 msgid "Abrir terminal (foot)"
-msgstr "개방형 터미널(피트)"
+msgstr "터미널 열기 (foot)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:28
 msgid "Lançador de aplicativos (Rofi)"
@@ -60,15 +60,15 @@ msgstr "클립보드 기록"
 
 #: usr/local/bin/voidbr-mango-shortcuts:32
 msgid "Captura e Gravação"
-msgstr "캡처 및 녹음"
+msgstr "캡처 및 녹화"
 
 #: usr/local/bin/voidbr-mango-shortcuts:33
 msgid "Captura da tela inteira (salva e copia)"
-msgstr "전체 화면 캡처(저장 및 복사)"
+msgstr "전체 화면 캡처 (저장 및 복사)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:34
-msgid "Captura de área (abre no satty para anotar)"
-msgstr "영역 캡처(점수를 얻기 위해 열려 있지 않음)"
+msgid "Captura de uma área (abre o satty para fazer anotações)"
+msgstr "영역 캡처(메모를 작성하기 위해 새티 열기)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:35
 msgid "Menu de captura e gravação; gravando: parar e salvar"
@@ -104,15 +104,15 @@ msgstr "다음 창"
 
 #: usr/local/bin/voidbr-mango-shortcuts:44
 msgid "Saltar entre janelas"
-msgstr "창들 사이를 뛰어다니다"
+msgstr "창 사이를 이동"
 
 #: usr/local/bin/voidbr-mango-shortcuts:45
 msgid "Mover foco por direção"
-msgstr "방향으로 초점 이동"
+msgstr "방향별로 초점 이동"
 
 #: usr/local/bin/voidbr-mango-shortcuts:46
-msgid "Trocar janela de lugar"
-msgstr "창 교체"
+msgid "Trocar a posição da janela"
+msgstr "창 위치 바꾸기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:47
 msgid "Minimizar janela"
@@ -128,7 +128,7 @@ msgstr "모든 태그에 창이 표시됨"
 
 #: usr/local/bin/voidbr-mango-shortcuts:50
 msgid "Janela sempre por cima (overlay)"
-msgstr "항상 위에 있는 창 (오버레이)"
+msgstr "창은 항상 위에 있음(오버레이)"
 
 #: usr/local/bin/voidbr-mango-shortcuts:51
 msgid "Mostrar / esconder o scratchpad"
@@ -144,7 +144,7 @@ msgstr "창 크기 조정"
 
 #: usr/local/bin/voidbr-mango-shortcuts:55
 msgid "Workspaces / Tags"
-msgstr "작업공간/태그"
+msgstr "작업 공간 / 태그"
 
 #: usr/local/bin/voidbr-mango-shortcuts:56
 msgid "Ir para tag"
@@ -164,7 +164,7 @@ msgstr "창이 있는 이전/다음 태그"
 
 #: usr/local/bin/voidbr-mango-shortcuts:60
 msgid "Levar janela para a tag vizinha"
-msgstr "창을 이웃 태그로 이동"
+msgstr "창을 인접한 태그로 이동"
 
 #: usr/local/bin/voidbr-mango-shortcuts:61
 msgid "Focar outro monitor"
@@ -188,11 +188,11 @@ msgstr "다음 레이아웃으로 전환"
 
 #: usr/local/bin/voidbr-mango-shortcuts:67
 msgid "Resetar proporção no Scroller"
-msgstr "스크롤러에서 비율 초기화"
+msgstr "스크롤러에서 종횡비 재설정"
 
 #: usr/local/bin/voidbr-mango-shortcuts:68
 msgid "Ciclar presets de proporção"
-msgstr "주기 종횡비 사전 설정"
+msgstr "비율 프리셋 순환"
 
 #: usr/local/bin/voidbr-mango-shortcuts:69
 msgid "Scroller: empilhar janela"
@@ -200,7 +200,7 @@ msgstr "스크롤러: 스택 창"
 
 #: usr/local/bin/voidbr-mango-shortcuts:70
 msgid "Dwindle: alternar direção do split"
-msgstr "감소: 분할 방향 전환"
+msgstr "Dwindle: 분할 방향 전환"
 
 #: usr/local/bin/voidbr-mango-shortcuts:71
 msgid "Aumentar / diminuir espaçamento"
@@ -212,12 +212,12 @@ msgstr "간격 켜기/끄기"
 
 #: usr/local/bin/voidbr-mango-shortcuts:154
 msgid "Atalhos do VoidBR Mango"
-msgstr "VoidBR 망고 바로가기"
+msgstr "VoidBR 망고의 단축키"
 
 #: usr/local/bin/voidbr-mango-shortcuts:165
 msgid "󰘥 Atalhos do VoidBR Mango"
-msgstr "󰘥 VoidBR Mango 단축키"
+msgstr "·VoidBR 망고 단축키"
 
 #: usr/local/bin/voidbr-mango-shortcuts:176
 msgid "Pesquisar atalho..."
-msgstr "검색 바로가기..."
+msgstr "바로가기 검색..."

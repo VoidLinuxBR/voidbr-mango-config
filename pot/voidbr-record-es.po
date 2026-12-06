@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-record:21
 msgid "Vídeos"
-msgstr "Vídeos"
+msgstr "Videos"
 
 #: usr/local/bin/voidbr-record:22
 msgid "Gravações"
@@ -28,7 +28,7 @@ msgstr "Grabación"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "Ya existe una grabación en curso"
+msgstr "Ya hay una grabación en progreso."
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o wf-recorder:"
@@ -36,7 +36,7 @@ msgstr "Instale la grabadora wf:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
-msgstr "Grabación falló"
+msgstr "Grabación fallida"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
@@ -59,8 +59,8 @@ msgid "Gravação salva"
 msgstr "Grabación guardada"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "Gravando (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "Grabación en curso (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
@@ -68,4 +68,4 @@ msgstr "Haga clic para detener y guardar"
 
 #: usr/local/bin/voidbr-record:132
 msgid "Uso:"
-msgstr "Uso:"
+msgstr "Usar:"

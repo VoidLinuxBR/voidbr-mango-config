@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -28,7 +28,7 @@ msgstr "녹음"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "이미 녹화가 진행 중입니다."
+msgstr "이미 녹음이 진행 중입니다"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o wf-recorder:"
@@ -40,7 +40,7 @@ msgstr "녹음 실패"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
-msgstr "영역"
+msgstr "지역"
 
 #: usr/local/bin/voidbr-record:95
 msgid "janela"
@@ -59,12 +59,12 @@ msgid "Gravação salva"
 msgstr "녹음 저장됨"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "녹화 중 (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "녹화 진행 중 (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
-msgstr "클릭하여 중지하고 저장"
+msgstr "중지하고 저장하려면 클릭하세요."
 
 #: usr/local/bin/voidbr-record:132
 msgid "Uso:"

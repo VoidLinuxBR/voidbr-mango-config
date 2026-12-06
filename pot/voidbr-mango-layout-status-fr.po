@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "Côte à côte / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
-msgstr "Bande Glissante / PaperWM"
+msgstr "Bande coulissante / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-status:28
 msgid "Espiral Binária"
@@ -51,8 +51,8 @@ msgid "Pilha Vertical"
 msgstr "Pile verticale"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "Catégorie verticale"
+msgid "Grade de janelas vertical"
+msgstr "Grille de fenêtres verticale"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
@@ -68,17 +68,17 @@ msgstr "Répartition équilibrée"
 
 #: usr/local/bin/voidbr-mango-layout-status:39
 msgid "Balanceada Vertical"
-msgstr "Équilibrée Verticale"
+msgstr "Équilibré vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
 msgid "Layout %s"
-msgstr "Mise en page %s"
+msgstr "Disposition %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
 msgid "Layout: %s"
-msgstr "Disposition : %s"
+msgstr "Mise en page : %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 msgid "Clique: Próximo layout"

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:02-0400\n"
-"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -51,8 +51,8 @@ msgid "segue as cores reais do wallpaper"
 msgstr "遵循壁纸的真实颜色"
 
 #: usr/local/bin/voidbr-theme:49
-msgid "Fidelidade máxima"
-msgstr "最大忠诚度"
+msgid "Fidelidade máxima às cores"
+msgstr "色彩的极致忠实"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -64,7 +64,7 @@ msgstr "水果沙拉"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
-msgstr "非常丰富多彩"
+msgstr "色彩鲜艳"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "Arco-íris"
@@ -72,7 +72,7 @@ msgstr "彩虹"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "destaque colorido, fundo neutro"
-msgstr "彩色突出，浅色背景"
+msgstr "彩色亮点，中性背景"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
@@ -80,24 +80,24 @@ msgstr "中性的"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "quase sem cor"
-msgstr "几乎无色"
+msgstr "几乎没有颜色"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "单色的"
+msgstr "单色"
 
 #: usr/local/bin/voidbr-theme:53
-msgid "tons de cinza"
-msgstr "灰色调"
+msgid "somente tons de cinza"
+msgstr "只有灰色阴影"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
-msgid "Faltam cores em %s: %s"
-msgstr "我怀念%s的核心：%s"
+msgid "Cores ausentes em %s: %s"
+msgstr "%s 中缺失的颜色：%s"
 
 #: usr/local/bin/voidbr-theme:123
-msgid "Personalizado"
-msgstr "定制"
+msgid "Tema personalizado"
+msgstr "自定义主题"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
@@ -111,7 +111,7 @@ msgstr "模式 '%s' 不存在。选项：%s"
 
 #: usr/local/bin/voidbr-theme:164
 msgid "matugen falhou:"
-msgstr "matugen 失败:"
+msgstr "马图根失败："
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
@@ -123,7 +123,7 @@ msgstr "方案"
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Cores tiradas do wallpaper (Esc cancela)"
-msgstr "从壁纸提取的颜色（按 Esc 取消）"
+msgstr "取自壁纸的颜色（Esc 取消）"
 
 #: usr/local/bin/voidbr-theme:203
 msgid "Tema"
@@ -131,8 +131,8 @@ msgstr "主题"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Atual: %s"
-msgstr "当前: %s"
+msgid "Tema atual: %s"
+msgstr "当前主题：%s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format

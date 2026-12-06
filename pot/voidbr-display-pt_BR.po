@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-display\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -37,20 +37,20 @@ msgid "Resolução, Hz e escala — salvo em %s"
 msgstr "Resolução, Hz e escala — salvo em %s"
 
 #: usr/local/bin/voidbr-display:277
-msgid "Manter"
-msgstr "Manter"
+msgid "Manter as configurações"
+msgstr "Manter as configurações"
 
 #: usr/local/bin/voidbr-display:280
-msgid "Reverter"
-msgstr "Reverter"
+msgid "Voltar às configurações anteriores"
+msgstr "Voltar às configurações anteriores"
 
 #: usr/local/bin/voidbr-display:290
-msgid "Fechar"
-msgstr "Fechar"
+msgid "Fechar a janela"
+msgstr "Fechar a janela"
 
 #: usr/local/bin/voidbr-display:293
-msgid "Aplicar"
-msgstr "Aplicar"
+msgid "Aplicar as configurações"
+msgstr "Aplicar as configurações"
 
 #: usr/local/bin/voidbr-display:335
 #, python-format

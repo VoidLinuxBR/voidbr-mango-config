@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -32,15 +32,15 @@ msgstr "Griglia bilanciata uniforme"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "Finestra singola/Fuoco completo"
+msgstr "Finestra Unica / Focus Totale"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
-msgstr "Maestro Centralizzato"
+msgstr "Maestro centralizzato"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
 msgid "Pilha de Janelas em Cartas"
-msgstr "Pila di Finestre in Carte"
+msgstr "Mucchio di Finestre in Carte"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
@@ -48,12 +48,12 @@ msgstr "Divisione Verticale degli Schermi"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
-msgstr "Selettore di Layout"
+msgstr "Selettore di layout"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
-msgstr "Selettore della modalità di affiancamento"
+msgstr "Selettore della Modalità di Tiling"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "Scegli l'organizzazione delle finestre in MangoWM (o premi 1-8 / Esc)"
+msgstr "Scegli la disposizione delle finestre in MangoWM (o premi 1-8 / Esc)"

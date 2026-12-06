@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "並排 / 主堆疊"
+msgstr "並排/主堆棧"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
@@ -28,15 +28,15 @@ msgstr "二進位螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-status:29
 msgid "Grade Balanceada"
-msgstr "平衡電網"
+msgstr "平衡網格"
 
 #: usr/local/bin/voidbr-mango-layout-status:30
 msgid "Janela Única / Abas"
-msgstr "單一視窗/選項卡"
+msgstr "單一窗口 / 標籤"
 
 #: usr/local/bin/voidbr-mango-layout-status:31
 msgid "Mestre Centralizado"
-msgstr "集中主控"
+msgstr "集中式主控"
 
 #: usr/local/bin/voidbr-mango-layout-status:32
 msgid "Pilha de Janelas"
@@ -51,12 +51,12 @@ msgid "Pilha Vertical"
 msgstr "垂直堆疊"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "垂直格"
+msgid "Grade de janelas vertical"
+msgstr "垂直窗花"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "垂直滾動條"
+msgstr "垂直捲動條"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -73,20 +73,20 @@ msgstr "垂直平衡"
 #: usr/local/bin/voidbr-mango-layout-status:52
 #, python-format
 msgid "Layout %s"
-msgstr "版面 %s"
+msgstr "布局 %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 #, python-format
 msgid "Layout: %s"
-msgstr "版面：%s"
+msgstr "版面配置: %s"
 
 #: usr/local/bin/voidbr-mango-layout-status:55
 msgid "Clique: Próximo layout"
-msgstr "點選：下一個佈局"
+msgstr "點擊：下一個佈局"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"
-msgstr "右鍵點擊：版面配置選單"
+msgstr "右鍵單擊：佈局選單"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Scroll: Alternar"

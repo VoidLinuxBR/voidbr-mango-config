@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-status\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:55-0400\n"
+"PO-Revision-Date: 2026-12-06 08:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-status:26
 msgid "Lado a Lado / Master-Stack"
-msgstr "Lado a lado / Master-Stack"
+msgstr "Lado a Lado / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-status:27
 msgid "Faixa Deslizante / PaperWM"
@@ -44,19 +44,19 @@ msgstr "Pilha de Janelas"
 
 #: usr/local/bin/voidbr-mango-layout-status:33
 msgid "Divisão Vertical"
-msgstr "Divisão vertical"
+msgstr "Divisão Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:34
 msgid "Pilha Vertical"
 msgstr "Pilha Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:35
-msgid "Grade Vertical"
-msgstr "Grau vertical"
+msgid "Grade de janelas vertical"
+msgstr "Grade de janelas vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:36
 msgid "Scroller Vertical"
-msgstr "Rolador Vertical"
+msgstr "Scroller Vertical"
 
 #: usr/local/bin/voidbr-mango-layout-status:37
 msgid "Mestre à Direita"
@@ -86,8 +86,8 @@ msgstr "Clique: Próximo layout"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Clique-direito: Menu de layouts"
-msgstr "Clique-direito: Menu de layouts"
+msgstr "Clique com o botão direito: Menu de layouts"
 
 #: usr/local/bin/voidbr-mango-layout-status:56
 msgid "Scroll: Alternar"
-msgstr "Rolar: Alternar"
+msgstr "Scroll: Alternar"

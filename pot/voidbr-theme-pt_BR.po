@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:02-0400\n"
-"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: pt_BR <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "Papel de parede (automático)"
+msgstr "Wallpaper (automático)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -40,7 +40,7 @@ msgstr "Expressivo"
 
 #: usr/local/bin/voidbr-theme:47
 msgid "mistura tons inesperados"
-msgstr "mistura de tons inesperados"
+msgstr "mistura tons inesperados"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "Fiel à imagem"
@@ -51,8 +51,8 @@ msgid "segue as cores reais do wallpaper"
 msgstr "segue as cores reais do papel de parede"
 
 #: usr/local/bin/voidbr-theme:49
-msgid "Fidelidade máxima"
-msgstr "Fidelidade máxima"
+msgid "Fidelidade máxima às cores"
+msgstr "Fidelidade máxima às cores"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -87,17 +87,17 @@ msgid "Monocromático"
 msgstr "Monocromático"
 
 #: usr/local/bin/voidbr-theme:53
-msgid "tons de cinza"
-msgstr "tons de cinza"
+msgid "somente tons de cinza"
+msgstr "somente tons de cinza"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
-msgid "Faltam cores em %s: %s"
-msgstr "Faltam cores em %s: %s"
+msgid "Cores ausentes em %s: %s"
+msgstr "Cores ausentes em %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
-msgid "Personalizado"
-msgstr "Personalizado"
+msgid "Tema personalizado"
+msgstr "Tema personalizado"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
@@ -131,8 +131,8 @@ msgstr "Tema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Atual: %s"
-msgstr "Real: %s"
+msgid "Tema atual: %s"
+msgstr "Tema atual: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format

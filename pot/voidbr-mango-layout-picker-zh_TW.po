@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -20,7 +20,7 @@ msgstr "並排 / 主堆疊"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
-msgstr "滑動條/PaperWM"
+msgstr "滑動區 / PaperWM"
 
 #: usr/local/bin/voidbr-mango-layout-picker:25
 msgid "Espiral Binária Dinâmica"
@@ -28,11 +28,11 @@ msgstr "動態二元螺旋"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
 msgid "Grade Balanceada Uniforme"
-msgstr "均衡網格"
+msgstr "均勻平衡網格"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
-msgstr "單一窗口 / 全面聚焦"
+msgstr "單視窗/全焦點"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
@@ -40,15 +40,15 @@ msgstr "集中主控"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
 msgid "Pilha de Janelas em Cartas"
-msgstr "堆疊視窗在卡片中"
+msgstr "字母上的一疊窗戶"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "垂直螢幕分割"
+msgstr "螢幕垂直分割"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
-msgstr "佈局選擇器"
+msgstr "版面配置選擇器"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
@@ -56,4 +56,4 @@ msgstr "平鋪模式選擇器"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "在 MangoWM 中選擇視窗排列（或按 1-8 / Esc）"
+msgstr "在 MangoWM 中選擇窗口的排列方式（或按 1-8 / Esc）"

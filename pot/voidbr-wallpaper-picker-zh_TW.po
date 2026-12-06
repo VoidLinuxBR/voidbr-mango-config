@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-wallpaper-picker\n"
-"POT-Creation-Date: 2026-12-06 08:03-0400\n"
-"PO-Revision-Date: 2026-12-06 08:03-0400\n"
+"POT-Creation-Date: 2026-12-06 08:59-0400\n"
+"PO-Revision-Date: 2026-12-06 08:59-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -25,9 +25,9 @@ msgstr "壁紙庫"
 
 #: usr/local/bin/voidbr-wallpaper-picker:194
 msgid "Clique na imagem para aplicar instantaneamente (ou Esc para fechar)"
-msgstr "點擊圖像立即套用（或 Esc 關閉）"
+msgstr "點擊圖片即可立即應用（或按 Esc 鍵關閉）"
 
 #: usr/local/bin/voidbr-wallpaper-picker:258
 #, python-format
 msgid "Nenhuma imagem em %s"
-msgstr "%s 中沒有圖像"
+msgstr "%s 中沒有任何圖片"

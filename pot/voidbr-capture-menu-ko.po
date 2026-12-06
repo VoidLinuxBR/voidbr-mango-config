@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:53-0400\n"
+"PO-Revision-Date: 2026-12-06 08:53-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-capture-menu:16
 msgid "Capturar área"
-msgstr "캡처 영역"
+msgstr "영역 캡처"
 
 #: usr/local/bin/voidbr-capture-menu:17
 msgid "Capturar tela inteira"
@@ -40,11 +40,11 @@ msgstr "기록 창"
 
 #: usr/local/bin/voidbr-capture-menu:22
 msgid "Gravar área com som"
-msgstr "음성과 함께 영역 녹화"
+msgstr "소리가 있는 녹음 영역"
 
 #: usr/local/bin/voidbr-capture-menu:23
 msgid "Gravar tela inteira com som"
-msgstr "소리와 함께 전체 화면 녹화"
+msgstr "화면 전체를 소리와 함께 녹화하기"
 
 #: usr/local/bin/voidbr-capture-menu:25
 msgid "Pesquisar..."
@@ -52,4 +52,4 @@ msgstr "검색..."
 
 #: usr/local/bin/voidbr-capture-menu:31
 msgid "Captura"
-msgstr "캡처"
+msgstr "포착"

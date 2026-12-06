@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-osd\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,17 +16,17 @@ msgstr ""
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2);\n"
 
 #: usr/local/bin/voidbr-osd:35
-msgid "Mudo"
-msgstr "Молчаливый"
+msgid "Som mudo"
+msgstr "Отключить звук"
 
 #: usr/local/bin/voidbr-osd:40
 msgid "Volume"
 msgstr "Объем"
 
 #: usr/local/bin/voidbr-osd:51
-msgid "Brilho"
-msgstr "Блеск"
+msgid "Brilho do monitor"
+msgstr "Яркость монитора"
 
 #: usr/local/bin/voidbr-osd:54
 msgid "Uso:"
-msgstr "Применение:"
+msgstr "Использовать:"

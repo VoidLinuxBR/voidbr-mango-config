@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 08:48-0400\n"
-"PO-Revision-Date: 2026-12-06 08:48-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,15 +24,15 @@ msgstr "セッションを終了する"
 
 #: usr/local/bin/voidbr-power-menu:13
 msgid "Suspender"
-msgstr "つるす"
+msgstr "中断する"
 
 #: usr/local/bin/voidbr-power-menu:14
 msgid "Reiniciar o computador"
-msgstr "コンピュータを再起動する"
+msgstr "コンピュータを再起動します"
 
 #: usr/local/bin/voidbr-power-menu:15
 msgid "Desligar o computador"
-msgstr "コンピューターの電源を切ります"
+msgstr "コンピュータをシャットダウンする"
 
 #: usr/local/bin/voidbr-power-menu:18
 msgid "Opções de energia"

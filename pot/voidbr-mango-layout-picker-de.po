@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
 msgid "Lado a Lado / Master-Stack"
-msgstr "Side-by-Side / Master-Stack"
+msgstr "Seite an Seite / Master-Stack"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
@@ -28,7 +28,7 @@ msgstr "Dynamische binäre Spirale"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
 msgid "Grade Balanceada Uniforme"
-msgstr "Gleichmäßig Ausgeglichene Gitter"
+msgstr "Ausgewogener Gleichmäßiger Rost"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
@@ -36,7 +36,7 @@ msgstr "Einzelfenster/voller Fokus"
 
 #: usr/local/bin/voidbr-mango-layout-picker:28
 msgid "Mestre Centralizado"
-msgstr "Zentraler Meister"
+msgstr "Zentralisierter Meister"
 
 #: usr/local/bin/voidbr-mango-layout-picker:29
 msgid "Pilha de Janelas em Cartas"
@@ -44,7 +44,7 @@ msgstr "Fensterstapel in Karten"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "Vertikale Bildschirmteilung"
+msgstr "Vertikale Teilung der Bildschirme"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
@@ -52,7 +52,7 @@ msgstr "Layout-Auswahl"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
-msgstr "Kachelmodus-Auswahl"
+msgstr "Auswahl des Kachelmodus"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"

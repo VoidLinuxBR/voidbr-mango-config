@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-window-title\n"
-"POT-Creation-Date: 2026-12-06 08:00-0400\n"
-"PO-Revision-Date: 2026-12-06 08:00-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -17,9 +17,9 @@ msgstr ""
 #: usr/local/bin/voidbr-mango-window-title:36
 #, python-format
 msgid "Janela: %s"
-msgstr "Fenêtre : %s"
+msgstr "Fenêtre : %s"
 
 #: usr/local/bin/voidbr-mango-window-title:36
 #, python-format
 msgid "App: %s"
-msgstr "Application : %s"
+msgstr "App : %s"

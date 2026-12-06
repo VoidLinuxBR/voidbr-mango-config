@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-capture-menu\n"
-"POT-Creation-Date: 2026-12-06 07:57-0400\n"
-"PO-Revision-Date: 2026-12-06 07:57-0400\n"
+"POT-Creation-Date: 2026-12-06 08:53-0400\n"
+"PO-Revision-Date: 2026-12-06 08:53-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -48,7 +48,7 @@ msgstr "Record entire screen with sound"
 
 #: usr/local/bin/voidbr-capture-menu:25
 msgid "Pesquisar..."
-msgstr "To look for..."
+msgstr "Search..."
 
 #: usr/local/bin/voidbr-capture-menu:31
 msgid "Captura"

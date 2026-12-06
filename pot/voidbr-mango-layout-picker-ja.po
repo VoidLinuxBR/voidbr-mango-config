@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-layout-picker\n"
-"POT-Creation-Date: 2026-12-06 07:58-0400\n"
-"PO-Revision-Date: 2026-12-06 07:58-0400\n"
+"POT-Creation-Date: 2026-12-06 08:54-0400\n"
+"PO-Revision-Date: 2026-12-06 08:54-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ja <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-mango-layout-picker:23
 msgid "Lado a Lado / Master-Stack"
-msgstr "サイドバイサイド / マスタースタック"
+msgstr "並列 / マスタースタック"
 
 #: usr/local/bin/voidbr-mango-layout-picker:24
 msgid "Faixa Deslizante / PaperWM"
@@ -28,7 +28,7 @@ msgstr "ダイナミックバイナリスパイラル"
 
 #: usr/local/bin/voidbr-mango-layout-picker:26
 msgid "Grade Balanceada Uniforme"
-msgstr "均等にバランスされた格子"
+msgstr "均一なバランスのグリッド"
 
 #: usr/local/bin/voidbr-mango-layout-picker:27
 msgid "Janela Única / Foco Total"
@@ -44,7 +44,7 @@ msgstr "手紙の上の窓の積み重ね"
 
 #: usr/local/bin/voidbr-mango-layout-picker:30
 msgid "Divisão Vertical das Telas"
-msgstr "縦画面分割"
+msgstr "画面の垂直分割"
 
 #: usr/local/bin/voidbr-mango-layout-picker:113
 msgid "Seletor de Layouts"
@@ -52,8 +52,8 @@ msgstr "レイアウトセレクター"
 
 #: usr/local/bin/voidbr-mango-layout-picker:129
 msgid "Seletor de Modo de Tiling"
-msgstr "タイリングモードセレクター"
+msgstr "タイルモードセレクター"
 
 #: usr/local/bin/voidbr-mango-layout-picker:133
 msgid "Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"
-msgstr "MangoWMでウィンドウの配置を選択（または1-8 / Escを押してください）"
+msgstr "MangoWM でウィンドウの配置を選択します (または 1-8 / Esc を押します)"

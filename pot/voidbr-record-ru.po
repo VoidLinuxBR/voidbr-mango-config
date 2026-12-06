@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -29,7 +29,7 @@ msgstr "Запись"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "Уже идет запись"
+msgstr "Запись уже идет"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o wf-recorder:"
@@ -49,7 +49,7 @@ msgstr "окно"
 
 #: usr/local/bin/voidbr-record:96
 msgid "tela inteira"
-msgstr "полноэкранный"
+msgstr "полный экран"
 
 #: usr/local/bin/voidbr-record:98
 msgid "com som"
@@ -60,8 +60,8 @@ msgid "Gravação salva"
 msgstr "Сохраненная запись"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "Запись (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "Запись идет (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
@@ -69,4 +69,4 @@ msgstr "Нажмите, чтобы остановить и сохранить"
 
 #: usr/local/bin/voidbr-record:132
 msgid "Uso:"
-msgstr "Применение:"
+msgstr "Использовать:"

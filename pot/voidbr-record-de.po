@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-record\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -28,15 +28,15 @@ msgstr "Aufnahme"
 
 #: usr/local/bin/voidbr-record:63
 msgid "Já existe uma gravação em andamento"
-msgstr "Es gibt bereits eine laufende Aufnahme"
+msgstr "Es läuft bereits eine Aufnahme"
 
 #: usr/local/bin/voidbr-record:67
 msgid "Instale o wf-recorder:"
-msgstr "Wf-Recorder installieren:"
+msgstr "Installieren Sie den wf-recorder:"
 
 #: usr/local/bin/voidbr-record:89
 msgid "Gravação falhou"
-msgstr "Aufnahme fehlgeschlagen"
+msgstr "Die Aufnahme ist fehlgeschlagen"
 
 #: usr/local/bin/voidbr-record:94
 msgid "área"
@@ -59,13 +59,13 @@ msgid "Gravação salva"
 msgstr "Aufnahme gespeichert"
 
 #: usr/local/bin/voidbr-record:120
-msgid "Gravando (%s)"
-msgstr "Gravando (%s)"
+msgid "Gravação em andamento (%s)"
+msgstr "Aufnahme läuft (%s)"
 
 #: usr/local/bin/voidbr-record:121
 msgid "Clique para parar e salvar"
-msgstr "Klicken Sie, um zu stoppen und zu speichern"
+msgstr "Klicken Sie zum Stoppen und Speichern"
 
 #: usr/local/bin/voidbr-record:132
 msgid "Uso:"
-msgstr "Verwendung:"
+msgstr "Verwenden:"

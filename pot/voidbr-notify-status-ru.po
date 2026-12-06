@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-notify-status\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ru <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -17,7 +17,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-notify-status:15
 msgid "Não perturbe: ATIVADO"
-msgstr "Не беспокоить: ВКЛЮЧЕНО"
+msgstr "Не беспокоить: ВКЛ."
 
 #: usr/local/bin/voidbr-notify-status:15
 msgid "Clique: desativar"

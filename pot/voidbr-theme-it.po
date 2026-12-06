@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:02-0400\n"
-"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "Wallpaper (automatico)"
+msgstr "Sfondi (automatico)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -24,7 +24,7 @@ msgstr "Equilibrato"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "standard di Android, toni soft"
+msgstr "modello di Android, toni soft"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
@@ -48,11 +48,11 @@ msgstr "Fedele all'immagine"
 
 #: usr/local/bin/voidbr-theme:48
 msgid "segue as cores reais do wallpaper"
-msgstr "Segui i colori reali dello sfondo"
+msgstr "segue i colori reali dello sfondo"
 
 #: usr/local/bin/voidbr-theme:49
-msgid "Fidelidade máxima"
-msgstr "Massima fedeltà"
+msgid "Fidelidade máxima às cores"
+msgstr "Massima fedeltà dei colori"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -84,20 +84,20 @@ msgstr "quasi senza colore"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "Monocromatico"
+msgstr "Monocromo"
 
 #: usr/local/bin/voidbr-theme:53
-msgid "tons de cinza"
-msgstr "sfumature di grigio"
+msgid "somente tons de cinza"
+msgstr "solo toni di grigio"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
-msgid "Faltam cores em %s: %s"
-msgstr "Mancano colori in %s: %s"
+msgid "Cores ausentes em %s: %s"
+msgstr "Colori mancanti in %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
-msgid "Personalizado"
-msgstr "Costume"
+msgid "Tema personalizado"
+msgstr "Tema personalizzato"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
@@ -115,7 +115,7 @@ msgstr "matugen ha fallito:"
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
-msgstr "Cercare..."
+msgstr "Per cercare..."
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Esquema"
@@ -131,14 +131,14 @@ msgstr "Tema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Atual: %s"
-msgstr "Attuale: %s"
+msgid "Tema atual: %s"
+msgstr "Tema attuale: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format
 msgid ""
 "Tema aplicado: %s. Terminais e apps GTK novos já abrem com as cores novas."
-msgstr "Tema applicato: %s. Terminali e app GTK nuovi si aprono già con i nuovi colori."
+msgstr "Tema applicato: %s. Nuovi terminali e app GTK ora si aprono con i nuovi colori."
 
 #: usr/local/bin/voidbr-theme:404
 msgid "Tema aplicado"

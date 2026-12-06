@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-theme\n"
-"POT-Creation-Date: 2026-12-06 08:02-0400\n"
-"PO-Revision-Date: 2026-12-06 08:02-0400\n"
+"POT-Creation-Date: 2026-12-06 08:58-0400\n"
+"PO-Revision-Date: 2026-12-06 08:58-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -16,7 +16,7 @@ msgstr ""
 
 #: usr/local/bin/voidbr-theme:34
 msgid "Wallpaper (automático)"
-msgstr "Wallpaper (automático)"
+msgstr "Fondo de pantalla (automático)"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "Equilibrado"
@@ -24,7 +24,7 @@ msgstr "Equilibrado"
 
 #: usr/local/bin/voidbr-theme:45
 msgid "padrão do Android, tons suaves"
-msgstr "estándar de Android, tonos suaves"
+msgstr "Android predeterminado, tonos suaves"
 
 #: usr/local/bin/voidbr-theme:46
 msgid "Vibrante"
@@ -51,8 +51,8 @@ msgid "segue as cores reais do wallpaper"
 msgstr "sigue los colores reales del fondo de pantalla"
 
 #: usr/local/bin/voidbr-theme:49
-msgid "Fidelidade máxima"
-msgstr "Máxima fidelidad"
+msgid "Fidelidade máxima às cores"
+msgstr "Máxima fidelidad de color"
 
 #: usr/local/bin/voidbr-theme:49
 msgid "ainda mais próximo da imagem"
@@ -60,7 +60,7 @@ msgstr "aún más cerca de la imagen"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "Salada de frutas"
-msgstr "Ensalada de fruta"
+msgstr "Ensalada de frutas"
 
 #: usr/local/bin/voidbr-theme:50
 msgid "bem colorido"
@@ -72,7 +72,7 @@ msgstr "Arcoíris"
 
 #: usr/local/bin/voidbr-theme:51
 msgid "destaque colorido, fundo neutro"
-msgstr "resaltado colorido, fondo neutro"
+msgstr "destacado colorido, fondo neutro"
 
 #: usr/local/bin/voidbr-theme:52
 msgid "Neutro"
@@ -84,20 +84,20 @@ msgstr "casi incoloro"
 
 #: usr/local/bin/voidbr-theme:53
 msgid "Monocromático"
-msgstr "Monocromo"
+msgstr "Monocromático"
 
 #: usr/local/bin/voidbr-theme:53
-msgid "tons de cinza"
-msgstr "tonos de gris"
+msgid "somente tons de cinza"
+msgstr "solo tonos de gris"
 
 #: usr/local/bin/voidbr-theme:96
 #, python-format
-msgid "Faltam cores em %s: %s"
-msgstr "Extraño los núcleos de %s: %s"
+msgid "Cores ausentes em %s: %s"
+msgstr "Colores ausentes en %s: %s"
 
 #: usr/local/bin/voidbr-theme:123
-msgid "Personalizado"
-msgstr "Costumbre"
+msgid "Tema personalizado"
+msgstr "Tema personalizado"
 
 #: usr/local/bin/voidbr-theme:129
 #, python-format
@@ -115,7 +115,7 @@ msgstr "matugen falló:"
 
 #: usr/local/bin/voidbr-theme:178
 msgid "Pesquisar..."
-msgstr "Para buscar..."
+msgstr "Buscar..."
 
 #: usr/local/bin/voidbr-theme:188
 msgid "Esquema"
@@ -131,8 +131,8 @@ msgstr "Tema"
 
 #: usr/local/bin/voidbr-theme:203
 #, python-format
-msgid "Atual: %s"
-msgstr "Real: %s"
+msgid "Tema atual: %s"
+msgstr "Tema actual: %s"
 
 #: usr/local/bin/voidbr-theme:401
 #, python-format

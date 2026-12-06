@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-osd\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: usr/local/bin/voidbr-osd:35
-msgid "Mudo"
+msgid "Som mudo"
 msgstr ""
 
 #: usr/local/bin/voidbr-osd:40
@@ -23,7 +23,7 @@ msgid "Volume"
 msgstr ""
 
 #: usr/local/bin/voidbr-osd:51
-msgid "Brilho"
+msgid "Brilho do monitor"
 msgstr ""
 
 #: usr/local/bin/voidbr-osd:54

@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-notify-status\n"
-"POT-Creation-Date: 2026-12-06 08:01-0400\n"
-"PO-Revision-Date: 2026-12-06 08:01-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: fr <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,7 +24,7 @@ msgstr "Clique : désactiver"
 
 #: usr/local/bin/voidbr-notify-status:16 usr/local/bin/voidbr-notify-status:20
 msgid "Clique-direito: limpar notificações"
-msgstr "Clic droit : effacer les notifications"
+msgstr "Clic droit : effacer les notifications"
 
 #: usr/local/bin/voidbr-notify-status:19
 msgid "Notificações ativas"

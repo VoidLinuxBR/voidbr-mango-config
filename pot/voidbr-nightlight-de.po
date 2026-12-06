@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-nightlight\n"
-"POT-Creation-Date: 2026-12-06 08:00-0400\n"
-"PO-Revision-Date: 2026-12-06 08:00-0400\n"
+"POT-Creation-Date: 2026-12-06 08:57-0400\n"
+"PO-Revision-Date: 2026-12-06 08:57-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: de <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -24,16 +24,16 @@ msgstr "Installieren Sie wlsunset:"
 
 #: usr/local/bin/voidbr-nightlight:30
 msgid "Luz noturna: ATIVADA"
-msgstr "Nachtlicht: AKTIVIERT"
+msgstr "Nachtlicht: EIN"
 
 #: usr/local/bin/voidbr-nightlight:30
-msgid "Clique: desligar"
-msgstr "Klicken Sie auf: Ausschalten"
+msgid "Clique: desativar"
+msgstr "Klicken Sie auf: deaktivieren"
 
 #: usr/local/bin/voidbr-nightlight:33
 msgid "Luz noturna: desligada"
 msgstr "Nachtlicht: aus"
 
 #: usr/local/bin/voidbr-nightlight:33
-msgid "Clique: ligar"
-msgstr "Klicken Sie auf: anrufen"
+msgid "Clique: ativar"
+msgstr "Klicken: aktivieren"

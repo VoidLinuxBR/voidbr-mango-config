@@ -185,7 +185,7 @@ def rofi(prompt, mesg, lines):
 def scheme_menu():
     cur = saved_scheme() if current_theme() == WALL_NAME else None
     lines = [f"{'●' if sid == cur else '○'}  {label} — {desc}" for sid, label, desc in SCHEMES]
-    choice = rofi(_("Esquema"), _("Cores tiradas do wallpaper (Esc cancela)"), lines)
+    choice = rofi(_("Esquema de cores"), _("Cores tiradas do wallpaper (Esc cancela)"), lines)
     label = choice[3:].split(" — ")[0].strip()
     return next((sid for sid, lab, _ in SCHEMES if lab == label), None)
 
@@ -200,7 +200,7 @@ def menu():
         lines[0] += f"  ({scheme_label(saved_scheme())})"
     else:
         cur_label = display_name(cur)
-    choice = rofi(_("Tema"), _("Tema atual: %s") % cur_label, lines)[3:].split("  (")[0].strip()
+    choice = rofi(_("Tema"), _("Tema de cores atual: %s") % cur_label, lines)[3:].split("  (")[0].strip()
     slug = next((s for s, name in themes if display_name(name) == choice), None)
     if slug is None:
         sys.exit(0)

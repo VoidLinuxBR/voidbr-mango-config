@@ -56,7 +56,7 @@ def emit(mon):
     if nxt is None:
         out = {"text": "", "tooltip": "", "class": "none"}
     else:
-        out = {"text": str(nxt), "tooltip": _("Ir para a tag %s (livre)") % nxt, "class": "free"}
+        out = {"text": str(nxt), "tooltip": _("Ir para a tag %s (vazia)") % nxt, "class": "free"}
     print(json.dumps(out))
 
 

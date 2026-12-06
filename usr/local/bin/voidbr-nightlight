@@ -18,7 +18,7 @@ if [ "$1" = toggle ]; then
     elif command -v wlsunset >/dev/null; then
         setsid -f wlsunset -S 06:30 -s 18:30 -t 4000 -T 6500 >/dev/null 2>&1
     else
-        notify-send "$(gettext 'Luz noturna')" "$(gettext 'Instale o wlsunset:') sudo xbps-install wlsunset"
+        notify-send "$(gettext 'Luz noturna')" "$(gettext 'Instale o pacote necessário com:') sudo xbps-install wlsunset"
     fi
     sleep 0.2
     pkill -RTMIN+9 waybar

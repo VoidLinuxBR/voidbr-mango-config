@@ -13,13 +13,13 @@ if voidbr-record status | grep -q '"recording"'; then
 fi
 
 # As opcoes sao comparadas pelo texto ja traduzido (o mesmo que aparece no menu)
-op_shot_area="󰩭  $(gettext 'Capturar área')"
+op_shot_area="󰩭  $(gettext 'Capturar uma área')"
 op_shot_screen="󰍹  $(gettext 'Capturar tela inteira')"
-op_shot_window="󰖯  $(gettext 'Capturar janela')"
-op_rec_area="󰑋  $(gettext 'Gravar área')"
+op_shot_window="󰖯  $(gettext 'Capturar uma janela')"
+op_rec_area="󰑋  $(gettext 'Gravar uma área')"
 op_rec_screen="󰑋  $(gettext 'Gravar tela inteira')"
-op_rec_window="󰑋  $(gettext 'Gravar janela')"
-op_rec_area_snd="󰕾  $(gettext 'Gravar área com som')"
+op_rec_window="󰑋  $(gettext 'Gravar uma janela')"
+op_rec_area_snd="󰕾  $(gettext 'Gravar uma área com som')"
 op_rec_screen_snd="󰕾  $(gettext 'Gravar tela inteira com som')"
 
 placeholder=$(gettext 'Pesquisar...')

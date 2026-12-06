@@ -10,7 +10,7 @@ type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 # As opcoes sao comparadas pelo texto ja traduzido (o mesmo que aparece no menu)
 op_lock="󰌾  $(gettext 'Bloquear a sessão')"
 op_logout="󰍃  $(gettext 'Encerrar a sessão')"
-op_suspend="󰤄  $(gettext 'Suspender')"
+op_suspend="󰤄  $(gettext 'Suspender o computador')"
 op_reboot="󰜉  $(gettext 'Reiniciar o computador')"
 op_poweroff="󰐥  $(gettext 'Desligar o computador')"
 

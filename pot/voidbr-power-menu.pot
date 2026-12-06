@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 08:46-0400\n"
-"PO-Revision-Date: 2026-12-06 08:46-0400\n"
+"POT-Creation-Date: 2026-12-06 08:48-0400\n"
+"PO-Revision-Date: 2026-12-06 08:48-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: none\n"
 "MIME-Version: 1.0\n"
@@ -15,7 +15,7 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: usr/local/bin/voidbr-power-menu:11
-msgid "Bloquear a tela"
+msgid "Bloquear a sessão"
 msgstr ""
 
 #: usr/local/bin/voidbr-power-menu:12

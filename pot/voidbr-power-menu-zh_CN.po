@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-power-menu\n"
-"POT-Creation-Date: 2026-12-06 08:46-0400\n"
-"PO-Revision-Date: 2026-12-06 08:46-0400\n"
+"POT-Creation-Date: 2026-12-06 08:48-0400\n"
+"PO-Revision-Date: 2026-12-06 08:48-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
 "MIME-Version: 1.0\n"
@@ -15,8 +15,8 @@ msgstr ""
 "Plural-Forms: nplurals=INTEGER; plural=EXPRESSION;\n"
 
 #: usr/local/bin/voidbr-power-menu:11
-msgid "Bloquear a tela"
-msgstr "锁在布料上"
+msgid "Bloquear a sessão"
+msgstr "锁定会话"
 
 #: usr/local/bin/voidbr-power-menu:12
 msgid "Encerrar a sessão"

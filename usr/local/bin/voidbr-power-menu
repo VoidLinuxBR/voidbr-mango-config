@@ -8,14 +8,14 @@ export TEXTDOMAIN=voidbr-power-menu
 type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 
 # As opcoes sao comparadas pelo texto ja traduzido (o mesmo que aparece no menu)
-op_lock="󰌾  $(gettext 'Bloquear')"
-op_logout="󰍃  $(gettext 'Sair da sessão')"
+op_lock="󰌾  $(gettext 'Bloquear a tela')"
+op_logout="󰍃  $(gettext 'Encerrar a sessão')"
 op_suspend="󰤄  $(gettext 'Suspender')"
-op_reboot="󰜉  $(gettext 'Reiniciar')"
-op_poweroff="󰐥  $(gettext 'Desligar')"
+op_reboot="󰜉  $(gettext 'Reiniciar o computador')"
+op_poweroff="󰐥  $(gettext 'Desligar o computador')"
 
 ESCOLHA=$(printf '%s\n' "$op_lock" "$op_logout" "$op_suspend" "$op_reboot" "$op_poweroff" |
-    voidbr-rofi -dmenu -i -p "$(gettext 'Energia')")
+    voidbr-rofi -dmenu -i -p "$(gettext 'Opções de energia')")
 
 case "$ESCOLHA" in
     "$op_lock")     /usr/local/bin/voidbr-lock ;;

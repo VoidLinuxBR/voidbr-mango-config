@@ -8,7 +8,7 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, Gdk
 
-APPNAME = "voidbr-shortcuts"
+APPNAME = "voidbr-mango-shortcuts"  # = nome do arquivo (.mo gerado pelo chili-tradutor-go)
 LOCALEDIR = "/usr/share/locale"
 
 gettext.bindtextdomain(APPNAME, LOCALEDIR)

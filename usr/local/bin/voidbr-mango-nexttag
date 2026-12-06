@@ -13,6 +13,13 @@ import subprocess
 import sys
 import time
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-mango-nexttag.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-mango-nexttag", "/usr/share/locale")
+gettext.textdomain("voidbr-mango-nexttag")
+_ = gettext.gettext
+
 sys.stdout.reconfigure(line_buffering=True)
 # Sai em silencio quando o Waybar fecha (sem "Broken pipe")
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
@@ -49,7 +56,7 @@ def emit(mon):
     if nxt is None:
         out = {"text": "", "tooltip": "", "class": "none"}
     else:
-        out = {"text": str(nxt), "tooltip": f"Ir para a tag {nxt} (livre)", "class": "free"}
+        out = {"text": str(nxt), "tooltip": _("Ir para a tag %s (livre)") % nxt, "class": "free"}
     print(json.dumps(out))
 
 

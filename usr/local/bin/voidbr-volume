@@ -19,6 +19,13 @@ gi.require_version("Gdk", "3.0")
 gi.require_version("GtkLayerShell", "0.1")
 from gi.repository import Gdk, GLib, Gtk, GtkLayerShell, Pango
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-volume.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-volume", "/usr/share/locale")
+gettext.textdomain("voidbr-volume")
+_ = gettext.gettext
+
 SINK = "@DEFAULT_AUDIO_SINK@"
 WIDTH = 300
 BAR_GAP = 2  # contado a partir da borda de baixo da barra (area reservada)
@@ -123,7 +130,7 @@ def read_state():
 def device_name():
     m = re.search(r'node\.nick = "([^"]+)"', wpctl("inspect", SINK)) or \
         re.search(r'node\.description = "([^"]+)"', wpctl("inspect", SINK))
-    return m.group(1) if m else "Saída padrão"
+    return m.group(1) if m else _("Saída padrão")
 
 
 def popup_left_margin():
@@ -141,7 +148,7 @@ def popup_left_margin():
 
 class VolumePopup(Gtk.Window):
     def __init__(self):
-        super().__init__(title="Volume")
+        super().__init__(title=_("Volume"))
         self.set_default_size(WIDTH, -1)
 
         GtkLayerShell.init_for_window(self)
@@ -168,7 +175,7 @@ class VolumePopup(Gtk.Window):
         self.add(self.box)
 
         # Cabecalho: titulo + dispositivo
-        title = Gtk.Label(label="󰕾  Volume", xalign=0)
+        title = Gtk.Label(label="󰕾  " + _("Volume"), xalign=0)
         title.get_style_context().add_class("title")
         dev = Gtk.Label(label=device_name(), xalign=0, ellipsize=Pango.EllipsizeMode.END)
         dev.get_style_context().add_class("device")
@@ -219,11 +226,11 @@ class VolumePopup(Gtk.Window):
         if muted:
             ctx.add_class("muted")
             btn.add_class("active")
-            self.mute_btn.set_label("󰝟  Som mudo — clique para ativar")
+            self.mute_btn.set_label("󰝟  " + _("Som mudo — clique para ativar"))
         else:
             ctx.remove_class("muted")
             btn.remove_class("active")
-            self.mute_btn.set_label("󰖁  Silenciar")
+            self.mute_btn.set_label("󰖁  " + _("Silenciar"))
         return True
 
     def on_scale(self, scale):

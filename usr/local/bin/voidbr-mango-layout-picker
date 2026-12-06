@@ -12,15 +12,22 @@ import gi
 gi.require_version("Gtk", "4.0")
 from gi.repository import Gtk, Gdk, GLib
 
+# Traducao (gettext): textos em pt_BR, traduzidos por
+# /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-mango-layout-picker.mo
+import gettext  # noqa: E402
+gettext.bindtextdomain("voidbr-mango-layout-picker", "/usr/share/locale")
+gettext.textdomain("voidbr-mango-layout-picker")
+_ = gettext.gettext
+
 LAYOUTS = [
-    ("tile", "󰕰 Tile", "Lado a Lado / Master-Stack", "1"),
-    ("scroller", "󰹑 Scroller", "Faixa Deslizante / PaperWM", "2"),
-    ("dwindle", "󱒆 Dwindle", "Espiral Binária Dinâmica", "3"),
-    ("grid", "󰝘 Grid", "Grade Balanceada Uniforme", "4"),
-    ("monocle", "󰊓 Monocle", "Janela Única / Foco Total", "5"),
-    ("center_tile", "󰕭 Center Tile", "Mestre Centralizado", "6"),
-    ("deck", "󰕮 Deck", "Pilha de Janelas em Cartas", "7"),
-    ("vertical_tile", "󰕱 V-Tile", "Divisão Vertical das Telas", "8"),
+    ("tile", "󰕰 Tile", _("Lado a Lado / Master-Stack"), "1"),
+    ("scroller", "󰹑 Scroller", _("Faixa Deslizante / PaperWM"), "2"),
+    ("dwindle", "󱒆 Dwindle", _("Espiral Binária Dinâmica"), "3"),
+    ("grid", "󰝘 Grid", _("Grade Balanceada Uniforme"), "4"),
+    ("monocle", "󰊓 Monocle", _("Janela Única / Foco Total"), "5"),
+    ("center_tile", "󰕭 Center Tile", _("Mestre Centralizado"), "6"),
+    ("deck", "󰕮 Deck", _("Pilha de Janelas em Cartas"), "7"),
+    ("vertical_tile", "󰕱 V-Tile", _("Divisão Vertical das Telas"), "8"),
 ]
 
 # Paleta central (~/.config/voidbr/colors.ini, gerada por voidbr-theme)
@@ -103,7 +110,7 @@ def get_current_layout():
 
 class LayoutPicker(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title="Seletor de Layouts")
+        super().__init__(application=app, title=_("Seletor de Layouts"))
         self.set_default_size(580, 420)
         self.set_resizable(False)
 
@@ -119,11 +126,11 @@ class LayoutPicker(Gtk.ApplicationWindow):
         self.set_child(main_box)
 
         # Header
-        lbl_title = Gtk.Label(label="󰕰  Seletor de Modo de Tiling")
+        lbl_title = Gtk.Label(label="󰕰  " + _("Seletor de Modo de Tiling"))
         lbl_title.add_css_class("header-title")
         main_box.append(lbl_title)
 
-        lbl_sub = Gtk.Label(label="Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)")
+        lbl_sub = Gtk.Label(label=_("Escolha a organização das janelas no MangoWM (ou pressione 1-8 / Esc)"))
         lbl_sub.add_css_class("header-sub")
         main_box.append(lbl_sub)
 

@@ -6,6 +6,11 @@
 # O aviso e uma notificacao do mako (app-name voidbr-osd) com barra de
 # progresso; a seguinte substitui a anterior em vez de empilhar.
 # ====================================================================
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-osd.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-osd
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
 SINK=@DEFAULT_AUDIO_SINK@
 STEP=5
 ID_FILE="${XDG_RUNTIME_DIR:-/tmp}/voidbr-osd.id"
@@ -27,12 +32,12 @@ volume)
     info=$(wpctl get-volume "$SINK")   # "Volume: 0.45" ou "Volume: 0.45 [MUTED]"
     pct=$(echo "$info" | awk '{ printf "%d", $2 * 100 + 0.5 }')
     case "$info" in
-    *MUTED*) aviso audio-volume-muted "Mudo" "$pct" ;;
+    *MUTED*) aviso audio-volume-muted "$(gettext 'Mudo')" "$pct" ;;
     *)
         if [ "$pct" -lt 34 ]; then icon=audio-volume-low
         elif [ "$pct" -lt 67 ]; then icon=audio-volume-medium
         else icon=audio-volume-high; fi
-        aviso "$icon" "Volume $pct%" "$pct"
+        aviso "$icon" "$(gettext 'Volume') $pct%" "$pct"
         ;;
     esac
     ;;
@@ -43,10 +48,10 @@ brilho)
     *) exit 1 ;;
     esac
     pct=$(brightnessctl -m | cut -d, -f4 | tr -d %)
-    aviso display-brightness "Brilho $pct%" "$pct"
+    aviso display-brightness "$(gettext 'Brilho') $pct%" "$pct"
     ;;
 *)
-    echo "uso: voidbr-osd volume +|-|mudo | brilho +|-" >&2
+    echo "$(gettext 'Uso:') voidbr-osd volume +|-|mudo | brilho +|-" >&2
     exit 1
     ;;
 esac

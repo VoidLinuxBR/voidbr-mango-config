@@ -5,13 +5,20 @@
 #      voidbr-nightlight toggle   -> liga/desliga
 # Horario fixo (06:30 - 18:30), sem depender de localizacao.
 # ====================================================================
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-nightlight.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-nightlight
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+# escapa texto para dentro de uma string JSON
+json_esc() { local s="$1"; s="${s//\\/\\\\}"; s="${s//\"/\\\"}"; printf '%s' "$s"; }
+
 if [ "$1" = toggle ]; then
     if pgrep -x wlsunset >/dev/null; then
         pkill -x wlsunset
     elif command -v wlsunset >/dev/null; then
         setsid -f wlsunset -S 06:30 -s 18:30 -t 4000 -T 6500 >/dev/null 2>&1
     else
-        notify-send "Luz noturna" "Instale o wlsunset: sudo xbps-install wlsunset"
+        notify-send "$(gettext 'Luz noturna')" "$(gettext 'Instale o wlsunset:') sudo xbps-install wlsunset"
     fi
     sleep 0.2
     pkill -RTMIN+9 waybar
@@ -19,7 +26,9 @@ if [ "$1" = toggle ]; then
 fi
 
 if pgrep -x wlsunset >/dev/null; then
-    echo '{"text": "󰖔", "tooltip": "Luz noturna: ATIVADA (18:30 - 06:30)\nClique: desligar", "class": "on"}'
+    printf '{"text": "󰖔", "tooltip": "%s (18:30 - 06:30)\\n%s", "class": "on"}\n' \
+        "$(json_esc "$(gettext 'Luz noturna: ATIVADA')")" "$(json_esc "$(gettext 'Clique: desligar')")"
 else
-    echo '{"text": "󰖨", "tooltip": "Luz noturna: desligada\nClique: ligar", "class": "off"}'
+    printf '{"text": "󰖨", "tooltip": "%s\\n%s", "class": "off"}\n' \
+        "$(json_esc "$(gettext 'Luz noturna: desligada')")" "$(json_esc "$(gettext 'Clique: ligar')")"
 fi

@@ -8,7 +8,18 @@
 # Video em ~/Vídeos/Gravações. Usa a GPU (VA-API) se funcionar,
 # senao x264 (superfast) no processador. Limitado a 60 fps.
 # ====================================================================
-DIR="$HOME/Vídeos/Gravações"
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-record.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-record
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+# escapa texto para dentro de uma string JSON
+json_esc() { local s="$1"; s="${s//\\/\\\\}"; s="${s//\"/\\\"}"; printf '%s' "$s"; }
+
+# Pasta de Videos do usuario no idioma dele (xdg-user-dir); sem ela
+# configurada, ~/<Videos traduzido>
+vids=$(xdg-user-dir VIDEOS 2>/dev/null)
+[ -n "$vids" ] && [ "$vids" != "$HOME" ] || vids="$HOME/$(gettext 'Vídeos')"
+DIR="$vids/$(gettext 'Gravações')"
 STATE="${XDG_RUNTIME_DIR:-/tmp}/voidbr-record"
 FPS=60
 
@@ -49,11 +60,11 @@ codec_args() {
 start() {
     mode="$1"; som="$2"
     if is_recording; then
-        notify-send "Gravação" "Já existe uma gravação em andamento"
+        notify-send "$(gettext 'Gravação')" "$(gettext 'Já existe uma gravação em andamento')"
         exit 1
     fi
     if ! command -v wf-recorder >/dev/null; then
-        notify-send "Gravação" "Instale o wf-recorder: sudo xbps-install wf-recorder"
+        notify-send "$(gettext 'Gravação')" "$(gettext 'Instale o wf-recorder:') sudo xbps-install wf-recorder"
         exit 1
     fi
     mkdir -p "$DIR"
@@ -75,10 +86,17 @@ start() {
     pid=$!
     sleep 0.5
     if ! kill -0 "$pid" 2>/dev/null; then
-        notify-send -u critical "Gravação falhou" "$(tail -n 3 "$STATE.log")"
+        notify-send -u critical "$(gettext 'Gravação falhou')" "$(tail -n 3 "$STATE.log")"
         exit 1
     fi
-    printf '%s\n%s\n%s\n%s\n' "$pid" "$(date +%s)" "$f" "$mode${som:+ com som}" > "$STATE"
+    # descricao para o tooltip do Waybar, ja traduzida
+    case "$mode" in
+        area)   what=$(gettext 'área') ;;
+        janela) what=$(gettext 'janela') ;;
+        *)      what=$(gettext 'tela inteira') ;;
+    esac
+    [ "$som" = "--som" ] && what="$what $(gettext 'com som')"
+    printf '%s\n%s\n%s\n%s\n' "$pid" "$(date +%s)" "$f" "$what" > "$STATE"
     refresh_bar
 }
 
@@ -90,15 +108,17 @@ stop() {
     for _ in $(seq 50); do kill -0 "$pid" 2>/dev/null || break; sleep 0.1; done
     rm -f "$STATE"
     refresh_bar
-    notify-send "Gravação salva" "$f"
+    notify-send "$(gettext 'Gravação salva')" "$f"
 }
 
 status() {
     if is_recording; then
         start_ts=$(sed -n 2p "$STATE"); what=$(sed -n 4p "$STATE")
         s=$(( $(date +%s) - start_ts ))
-        printf '{"text": "󰑊 %02d:%02d", "tooltip": "Gravando (%s)\\nClique para parar e salvar", "class": "recording"}\n' \
-            $((s / 60)) $((s % 60)) "$what"
+        printf '{"text": "󰑊 %02d:%02d", "tooltip": "%s\\n%s", "class": "recording"}\n' \
+            $((s / 60)) $((s % 60)) \
+            "$(json_esc "$(tpl=$(gettext 'Gravando (%s)'); printf '%s' "${tpl//%s/$what}")")" \
+            "$(json_esc "$(gettext 'Clique para parar e salvar')")"
     else
         echo '{"text": "", "class": "idle"}'
     fi
@@ -109,5 +129,5 @@ case "$1" in
     status)     status ;;
     --geometry) geometry "$2" ;;
     area|tela|janela) start "$1" "$2" ;;
-    *) echo "Uso: voidbr-record area|tela|janela [--som] | parar | status" >&2; exit 1 ;;
+    *) echo "$(gettext 'Uso:') voidbr-record area|tela|janela [--som] | parar | status" >&2; exit 1 ;;
 esac

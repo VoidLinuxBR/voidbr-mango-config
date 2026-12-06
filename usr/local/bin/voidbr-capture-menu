@@ -3,21 +3,33 @@
 # VoidBR Mango - Menu de captura e gravacao (rofi)
 # Se houver gravacao em andamento, para direto (sem menu).
 # ====================================================================
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-capture-menu.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-capture-menu
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
 if voidbr-record status | grep -q '"recording"'; then
     exec voidbr-record parar
 fi
 
-OPCOES="󰩭  Capturar área
-󰍹  Capturar tela inteira
-󰖯  Capturar janela
-󰑋  Gravar área
-󰑋  Gravar tela inteira
-󰑋  Gravar janela
-󰕾  Gravar área com som
-󰕾  Gravar tela inteira com som"
+# As opcoes sao comparadas pelo texto ja traduzido (o mesmo que aparece no menu)
+op_shot_area="󰩭  $(gettext 'Capturar área')"
+op_shot_screen="󰍹  $(gettext 'Capturar tela inteira')"
+op_shot_window="󰖯  $(gettext 'Capturar janela')"
+op_rec_area="󰑋  $(gettext 'Gravar área')"
+op_rec_screen="󰑋  $(gettext 'Gravar tela inteira')"
+op_rec_window="󰑋  $(gettext 'Gravar janela')"
+op_rec_area_snd="󰕾  $(gettext 'Gravar área com som')"
+op_rec_screen_snd="󰕾  $(gettext 'Gravar tela inteira com som')"
 
-ESCOLHA=$(printf '%s\n' "$OPCOES" | voidbr-rofi -dmenu -i -p "Captura" \
-    -theme-str 'entry { placeholder: "Pesquisar..."; } listview { lines: 8; }')
+placeholder=$(gettext 'Pesquisar...')
+placeholder=${placeholder//\\/\\\\}
+placeholder=${placeholder//\"/\\\"}
+
+ESCOLHA=$(printf '%s\n' "$op_shot_area" "$op_shot_screen" "$op_shot_window" \
+    "$op_rec_area" "$op_rec_screen" "$op_rec_window" "$op_rec_area_snd" "$op_rec_screen_snd" |
+    voidbr-rofi -dmenu -i -p "$(gettext 'Captura')" \
+        -theme-str "entry { placeholder: \"$placeholder\"; } listview { lines: 8; }")
 
 [ -n "$ESCOLHA" ] || exit 0
 
@@ -26,12 +38,12 @@ ESCOLHA=$(printf '%s\n' "$OPCOES" | voidbr-rofi -dmenu -i -p "Captura" \
 sleep 0.9
 
 case "$ESCOLHA" in
-    *"Capturar área"*)             voidbr-screenshot area ;;
-    *"Capturar tela inteira"*)     voidbr-screenshot tela ;;
-    *"Capturar janela"*)           voidbr-screenshot janela ;;
-    *"Gravar área com som"*)       voidbr-record area --som ;;
-    *"Gravar tela inteira com som"*) voidbr-record tela --som ;;
-    *"Gravar área"*)               voidbr-record area ;;
-    *"Gravar tela inteira"*)       voidbr-record tela ;;
-    *"Gravar janela"*)             voidbr-record janela ;;
+    "$op_shot_area")      voidbr-screenshot area ;;
+    "$op_shot_screen")    voidbr-screenshot tela ;;
+    "$op_shot_window")    voidbr-screenshot janela ;;
+    "$op_rec_area_snd")   voidbr-record area --som ;;
+    "$op_rec_screen_snd") voidbr-record tela --som ;;
+    "$op_rec_area")       voidbr-record area ;;
+    "$op_rec_screen")     voidbr-record tela ;;
+    "$op_rec_window")     voidbr-record janela ;;
 esac

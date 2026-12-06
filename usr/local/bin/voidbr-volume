@@ -130,7 +130,7 @@ def read_state():
 def device_name():
     m = re.search(r'node\.nick = "([^"]+)"', wpctl("inspect", SINK)) or \
         re.search(r'node\.description = "([^"]+)"', wpctl("inspect", SINK))
-    return m.group(1) if m else _("Saída padrão")
+    return m.group(1) if m else _("Dispositivo de som padrão")
 
 
 def popup_left_margin():
@@ -148,7 +148,7 @@ def popup_left_margin():
 
 class VolumePopup(Gtk.Window):
     def __init__(self):
-        super().__init__(title=_("Volume"))
+        super().__init__(title=_("Volume do som"))
         self.set_default_size(WIDTH, -1)
 
         GtkLayerShell.init_for_window(self)
@@ -175,7 +175,7 @@ class VolumePopup(Gtk.Window):
         self.add(self.box)
 
         # Cabecalho: titulo + dispositivo
-        title = Gtk.Label(label="󰕾  " + _("Volume"), xalign=0)
+        title = Gtk.Label(label="󰕾  " + _("Volume do som"), xalign=0)
         title.get_style_context().add_class("title")
         dev = Gtk.Label(label=device_name(), xalign=0, ellipsize=Pango.EllipsizeMode.END)
         dev.get_style_context().add_class("device")
@@ -226,7 +226,7 @@ class VolumePopup(Gtk.Window):
         if muted:
             ctx.add_class("muted")
             btn.add_class("active")
-            self.mute_btn.set_label("󰝟  " + _("Som mudo — clique para ativar"))
+            self.mute_btn.set_label("󰝟  " + _("Som desligado — clique para ligar"))
         else:
             ctx.remove_class("muted")
             btn.remove_class("active")

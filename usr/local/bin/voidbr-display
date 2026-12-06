@@ -196,7 +196,7 @@ class MonitorCard(Gtk.Box):
             [f"{s:g}x  ({int(s * 100)}%)" for s in self.scale_values])
         self.scale_dd.set_selected(self.scale_values.index(round(output.get("scale", 1.0), 2)))
 
-        for row, (label, widget) in enumerate([(_("Resolução"), self.res_dd),
+        for row, (label, widget) in enumerate([(_("Resolução da tela"), self.res_dd),
                                                (_("Taxa de atualização"), self.hz_dd),
                                                ("Escala", self.scale_dd)]):
             lbl = Gtk.Label(label=label, xalign=0)
@@ -243,7 +243,7 @@ class MonitorCard(Gtk.Box):
 
 class DisplayWindow(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title=_("Monitores"))
+        super().__init__(application=app, title=_("Monitores conectados"))
         self.set_default_size(520, -1)
         self.set_resizable(False)
 
@@ -257,7 +257,7 @@ class DisplayWindow(Gtk.ApplicationWindow):
             getattr(box, f"set_margin_{side}")(20)
         self.set_child(box)
 
-        title = Gtk.Label(label="󰍹  " + _("Monitores"))
+        title = Gtk.Label(label="󰍹  " + _("Monitores conectados"))
         title.add_css_class("header-title")
         sub = Gtk.Label(label=_("Resolução, Hz e escala — salvo em %s") % "~/.config/mango/monitors.conf")
         sub.add_css_class("header-sub")

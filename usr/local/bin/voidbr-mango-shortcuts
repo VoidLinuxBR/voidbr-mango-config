@@ -19,26 +19,26 @@ SHORTCUTS = [
     (_("Sistema"), [
         ("Super + R", _("Recarregar configuração")),
         ("Super + M", _("Encerrar sessão")),
-        ("Super + Esc", _("Bloquear a sessão (hyprlock)")),
+        ("Super + Esc", _("Bloquear a tela (hyprlock)")),
         ("Super + F1", _("Janela de ajuda de atalhos")),
         ("Super + Shift + T", _("Trocar tema de cores")),
     ]),
     (_("Aplicativos"), [
         ("Super / Alt + Return", _("Abrir o terminal")),
         ("Super / Alt + Space", _("Lançador de aplicativos (Rofi)")),
-        ("Super / Alt + W", _("Galeria de Papéis de Parede")),
+        ("Super / Alt + W", _("Galeria de imagens de fundo")),
         ("Super + V", _("Histórico da área de transferência")),
     ]),
-    (_("Captura e Gravação"), [
-        ("Print", _("Captura da tela inteira (salva e copia)")),
-        ("Super + Shift + S", _("Captura de uma área (abre o satty para fazer anotações)")),
-        ("Super + Shift + R", _("Menu de captura e gravação; gravando: parar e salvar")),
+    (_("Capturas de tela e gravação de vídeo"), [
+        ("Print", _("Capturar a tela inteira (salva e copia)")),
+        ("Super + Shift + S", _("Capturar uma área e fazer anotações (satty)")),
+        ("Super + Shift + R", _("Menu de capturas e gravação de vídeo; durante a gravação: parar e salvar")),
     ]),
-    (_("Janelas e Foco"), [
+    (_("Gerenciar janelas"), [
         ("Super / Alt + Q", _("Fechar janela ativa")),
         ("Super / Alt + F", _("Alternar tela cheia")),
         ("Super / Alt + Shift + F", _("Tela cheia falsa (dentro do espaço da janela)")),
-        ("Super / Alt + A", _("Alternar maximizar")),
+        ("Super / Alt + A", _("Maximizar / restaurar a janela")),
         ("Super / Alt + \\", _("Alternar modo flutuante")),
         ("Super + Tab", _("Próxima janela")),
         ("Alt + Tab", _("Saltar entre janelas")),
@@ -46,30 +46,30 @@ SHORTCUTS = [
         ("Super + Shift + ← ↑ ↓ →", _("Trocar a posição da janela")),
         ("Super + I", _("Minimizar janela")),
         ("Super + Shift + I", _("Restaurar janela minimizada")),
-        ("Super + G", _("Janela visível em todas as tags")),
+        ("Super + G", _("Janela visível em todas as áreas de trabalho")),
         ("Super + O", _("Janela sempre por cima (overlay)")),
-        ("Alt + Z", _("Mostrar / esconder o scratchpad")),
+        ("Alt + Z", _("Mostrar / esconder a janela oculta (scratchpad)")),
         ("Ctrl + Shift + ← ↑ ↓ →", _("Mover janela flutuante")),
         ("Ctrl + Alt + ← ↑ ↓ →", _("Redimensionar janela")),
     ]),
-    (_("Workspaces / Tags"), [
-        ("Ctrl + 1..9", _("Ir para tag")),
-        ("Alt + 1..9", _("Mover a janela para outra tag")),
-        ("Super + ← / →", _("Tag anterior / próxima")),
-        ("Ctrl + ← / →", _("Tag anterior / próxima com janelas")),
-        ("Ctrl + Super + ← / →", _("Levar janela para a tag vizinha")),
-        ("Alt + Shift + ← / →", _("Focar outro monitor")),
+    (_("Áreas de trabalho (tags)"), [
+        ("Ctrl + 1..9", _("Ir para a área de trabalho")),
+        ("Alt + 1..9", _("Mover a janela para outra área de trabalho")),
+        ("Super + ← / →", _("Área de trabalho anterior / próxima")),
+        ("Ctrl + ← / →", _("Área de trabalho anterior / próxima com janelas")),
+        ("Ctrl + Super + ← / →", _("Levar a janela para a área de trabalho vizinha")),
+        ("Alt + Shift + ← / →", _("Mover o foco para outro monitor")),
         ("Super + Alt + ← / →", _("Levar janela para outro monitor")),
     ]),
-    (_("Layouts e Tiling"), [
-        ("Super / Alt + L", _("Abrir menu gráfico de layouts")),
-        ("Super + N", _("Ciclar para o próximo layout")),
+    (_("Modos de janelas"), [
+        ("Super / Alt + L", _("Abrir o menu dos modos de janelas")),
+        ("Super + N", _("Passar para o próximo modo de janelas")),
         ("Alt + E", _("Resetar proporção no Scroller")),
         ("Alt + X", _("Ciclar presets de proporção")),
         ("Ctrl + Alt + Super + ← ↑ ↓ →", _("Scroller: empilhar janela")),
         ("Alt + Shift + Return", _("Dwindle: alternar direção do split")),
         ("Alt + Shift + X / Z", _("Aumentar / diminuir espaçamento")),
-        ("Alt + Shift + R", _("Ligar / desligar espaçamento")),
+        ("Alt + Shift + R", _("Ativar / desativar o espaçamento")),
     ]),
 ]
 
@@ -173,7 +173,7 @@ class Win(Gtk.ApplicationWindow):
                        margin_start=16, margin_end=16)
 
         self.search = Gtk.SearchEntry()
-        self.search.set_placeholder_text(_("Pesquisar atalho..."))
+        self.search.set_placeholder_text(_("Pesquisar atalho de teclado..."))
         root.append(self.search)
 
         scrolled = Gtk.ScrolledWindow()

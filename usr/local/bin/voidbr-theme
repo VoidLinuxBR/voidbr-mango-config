@@ -42,8 +42,8 @@ DEFAULT_SCHEME = "scheme-tonal-spot"
 
 # Esquemas do matugen mostrados no submenu "Wallpaper"
 SCHEMES = [
-    ("scheme-tonal-spot", _("Equilibrado"), _("padrão do Android, tons suaves")),
-    ("scheme-vibrant", _("Vibrante"), _("cores mais saturadas")),
+    ("scheme-tonal-spot", _("Equilibrado"), _("o mesmo do Android, tons suaves")),
+    ("scheme-vibrant", _("Vibrante"), _("cores mais intensas")),
     ("scheme-expressive", _("Expressivo"), _("mistura tons inesperados")),
     ("scheme-content", _("Fiel à imagem"), _("segue as cores reais do wallpaper")),
     ("scheme-fidelity", _("Fidelidade máxima às cores"), _("ainda mais próximo da imagem")),
@@ -126,7 +126,7 @@ def current_theme():
 def select_theme(slug):
     src = os.path.join(THEMES, f"{slug}.ini")
     if not os.path.isfile(src):
-        sys.exit(_("Tema '%s' não existe. Temas: %s") % (slug, ", ".join(t[0] for t in list_themes())))
+        sys.exit(_("O tema %s não existe. Temas disponíveis: %s") % (slug, ", ".join(t[0] for t in list_themes())))
     with open(src) as f:
         body = f.read()
     with open(PALETTE, "w") as f:
@@ -150,7 +150,7 @@ def generate_from_wallpaper(scheme=None):
     if scheme is None:
         scheme = saved_scheme()
     elif not any(scheme == sid for sid, _, _ in SCHEMES):
-        sys.exit(_("Esquema '%s' não existe. Opções: %s") % (scheme, ", ".join(sc[0] for sc in SCHEMES)))
+        sys.exit(_("O esquema de cores %s não existe. Opções disponíveis: %s") % (scheme, ", ".join(sc[0] for sc in SCHEMES)))
     with open(WALL_SCHEME_FILE, "w") as f:
         f.write(scheme + "\n")
     wall = os.path.realpath(WALLPAPER)
@@ -200,7 +200,7 @@ def menu():
         lines[0] += f"  ({scheme_label(saved_scheme())})"
     else:
         cur_label = display_name(cur)
-    choice = rofi(_("Tema"), _("Tema de cores atual: %s") % cur_label, lines)[3:].split("  (")[0].strip()
+    choice = rofi(_("Tema"), _("Cores atuais: %s") % cur_label, lines)[3:].split("  (")[0].strip()
     slug = next((s for s, name in themes if display_name(name) == choice), None)
     if slug is None:
         sys.exit(0)

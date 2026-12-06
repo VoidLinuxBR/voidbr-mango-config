@@ -14,21 +14,21 @@ fi
 
 # As opcoes sao comparadas pelo texto ja traduzido (o mesmo que aparece no menu)
 op_shot_area="󰩭  $(gettext 'Capturar uma área')"
-op_shot_screen="󰍹  $(gettext 'Capturar tela inteira')"
+op_shot_screen="󰍹  $(gettext 'Capturar a tela inteira')"
 op_shot_window="󰖯  $(gettext 'Capturar uma janela')"
 op_rec_area="󰑋  $(gettext 'Gravar uma área')"
-op_rec_screen="󰑋  $(gettext 'Gravar tela inteira')"
+op_rec_screen="󰑋  $(gettext 'Gravar a tela inteira')"
 op_rec_window="󰑋  $(gettext 'Gravar uma janela')"
 op_rec_area_snd="󰕾  $(gettext 'Gravar uma área com som')"
-op_rec_screen_snd="󰕾  $(gettext 'Gravar tela inteira com som')"
+op_rec_screen_snd="󰕾  $(gettext 'Gravar a tela inteira com som')"
 
-placeholder=$(gettext 'Pesquisar...')
+placeholder=$(gettext 'Digite para pesquisar...')
 placeholder=${placeholder//\\/\\\\}
 placeholder=${placeholder//\"/\\\"}
 
 ESCOLHA=$(printf '%s\n' "$op_shot_area" "$op_shot_screen" "$op_shot_window" \
     "$op_rec_area" "$op_rec_screen" "$op_rec_window" "$op_rec_area_snd" "$op_rec_screen_snd" |
-    voidbr-rofi -dmenu -i -p "$(gettext 'Captura')" \
+    voidbr-rofi -dmenu -i -p "$(gettext 'Captura de tela e vídeo')" \
         -theme-str "entry { placeholder: \"$placeholder\"; } listview { lines: 8; }")
 
 [ -n "$ESCOLHA" ] || exit 0

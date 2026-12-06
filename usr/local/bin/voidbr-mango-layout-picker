@@ -20,13 +20,13 @@ gettext.textdomain("voidbr-mango-layout-picker")
 _ = gettext.gettext
 
 LAYOUTS = [
-    ("tile", "󰕰 Tile", _("Lado a Lado / Master-Stack"), "1"),
-    ("scroller", "󰹑 Scroller", _("Faixa Deslizante / PaperWM"), "2"),
+    ("tile", "󰕰 Tile", _("Lado a lado") + " / Master-Stack", "1"),
+    ("scroller", "󰹑 Scroller", _("Faixa deslizante") + " / PaperWM", "2"),
     ("dwindle", "󱒆 Dwindle", _("Espiral Binária Dinâmica"), "3"),
-    ("grid", "󰝘 Grid", _("Linhas e colunas de tamanho igual"), "4"),
+    ("grid", "󰝘 Grid", _("Mosaico com janelas do mesmo tamanho"), "4"),
     ("monocle", "󰊓 Monocle", _("Janela Única / Foco Total"), "5"),
-    ("center_tile", "󰕭 Center Tile", _("Mestre Centralizado"), "6"),
-    ("deck", "󰕮 Deck", _("Janelas empilhadas como um baralho"), "7"),
+    ("center_tile", "󰕭 Center Tile", _("Janela principal no centro"), "6"),
+    ("deck", "󰕮 Deck", _("Pilha de janelas, como um baralho"), "7"),
     ("vertical_tile", "󰕱 V-Tile", _("Divisão Vertical das Telas"), "8"),
 ]
 
@@ -110,7 +110,7 @@ def get_current_layout():
 
 class LayoutPicker(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title=_("Seletor de Layouts"))
+        super().__init__(application=app, title=_("Modos de janelas"))
         self.set_default_size(580, 420)
         self.set_resizable(False)
 
@@ -126,7 +126,7 @@ class LayoutPicker(Gtk.ApplicationWindow):
         self.set_child(main_box)
 
         # Header
-        lbl_title = Gtk.Label(label="󰕰  " + _("Seletor de Modo de Tiling"))
+        lbl_title = Gtk.Label(label="󰕰  " + _("Escolha o modo de janelas"))
         lbl_title.add_css_class("header-title")
         main_box.append(lbl_title)
 

@@ -12,10 +12,10 @@ json_esc() { local s="$1"; s="${s//\\/\\\\}"; s="${s//\"/\\\"}"; printf '%s' "$s
 
 if makoctl mode 2>/dev/null | grep -qx do-not-disturb; then
     printf '{"text": "󰂛", "tooltip": "%s\\n%s\\n%s", "class": "dnd"}\n' \
-        "$(json_esc "$(gettext 'Não perturbe: ATIVADO')")" "$(json_esc "$(gettext 'Clique: desativar')")" \
-        "$(json_esc "$(gettext 'Clique-direito: limpar notificações')")"
+        "$(json_esc "$(gettext 'Não perturbe: ATIVADO')")" "$(json_esc "$(gettext 'Botão esquerdo: desativar')")" \
+        "$(json_esc "$(gettext 'Botão direito: limpar as notificações')")"
 else
     printf '{"text": "󰂚", "tooltip": "%s\\n%s\\n%s", "class": "on"}\n' \
-        "$(json_esc "$(gettext 'Notificações ativas')")" "$(json_esc "$(gettext 'Clique: não perturbe')")" \
-        "$(json_esc "$(gettext 'Clique-direito: limpar notificações')")"
+        "$(json_esc "$(gettext 'Notificações ativas')")" "$(json_esc "$(gettext 'Botão esquerdo: ativar o não perturbe')")" \
+        "$(json_esc "$(gettext 'Botão direito: limpar as notificações')")"
 fi

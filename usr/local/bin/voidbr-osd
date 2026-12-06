@@ -32,12 +32,12 @@ volume)
     info=$(wpctl get-volume "$SINK")   # "Volume: 0.45" ou "Volume: 0.45 [MUTED]"
     pct=$(echo "$info" | awk '{ printf "%d", $2 * 100 + 0.5 }')
     case "$info" in
-    *MUTED*) aviso audio-volume-muted "$(gettext 'Som mudo')" "$pct" ;;
+    *MUTED*) aviso audio-volume-muted "$(gettext 'Som desligado')" "$pct" ;;
     *)
         if [ "$pct" -lt 34 ]; then icon=audio-volume-low
         elif [ "$pct" -lt 67 ]; then icon=audio-volume-medium
         else icon=audio-volume-high; fi
-        aviso "$icon" "$(gettext 'Volume') $pct%" "$pct"
+        aviso "$icon" "$(gettext 'Volume do som') $pct%" "$pct"
         ;;
     esac
     ;;
@@ -51,7 +51,7 @@ brilho)
     aviso display-brightness "$(gettext 'Nível de brilho') $pct%" "$pct"
     ;;
 *)
-    echo "$(gettext 'Modo de uso:') voidbr-osd volume +|-|mudo | brilho +|-" >&2
+    echo "$(gettext 'Sintaxe:') voidbr-osd volume +|-|mudo | brilho +|-" >&2
     exit 1
     ;;
 esac

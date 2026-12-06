@@ -23,18 +23,18 @@ sys.stdout.reconfigure(line_buffering=True)
 signal.signal(signal.SIGPIPE, signal.SIG_DFL)
 
 LAYOUT_NAMES = {
-    "T": ("󰕰 Tile", _("Lado a Lado / Master-Stack")),
-    "S": ("󰹑 Scroller", _("Faixa Deslizante / PaperWM")),
+    "T": ("󰕰 Tile", _("Lado a lado") + " / Master-Stack"),
+    "S": ("󰹑 Scroller", _("Faixa deslizante") + " / PaperWM"),
     "DW": ("󱒆 Dwindle", _("Espiral Binária")),
-    "G": ("󰝘 Grid", _("Linhas e colunas equilibradas")),
+    "G": ("󰝘 Grid", _("Mosaico equilibrado")),
     "M": ("󰊓 Monocle", _("Janela Única / Abas")),
-    "CT": ("󰕭 Center Tile", _("Mestre Centralizado")),
+    "CT": ("󰕭 Center Tile", _("Janela principal no centro")),
     "K": ("󰕮 Deck", _("Pilha de Janelas")),
     "VT": ("󰕱 V-Tile", _("Divisão Vertical")),
     "VK": ("󰕮 V-Deck", _("Pilha Vertical")),
-    "VG": ("󰝘 V-Grid", _("Linhas e colunas na vertical")),
+    "VG": ("󰝘 V-Grid", _("Mosaico na vertical")),
     "VS": ("󰹑 V-Scroller", _("Scroller Vertical")),
-    "RT": ("󰕰 R-Tile", _("Mestre à Direita")),
+    "RT": ("󰕰 R-Tile", _("Janela principal à direita")),
     "F": ("󰝘 Fair", _("Distribuição Balanceada")),
     "VF": ("󰝘 V-Fair", _("Balanceada Vertical")),
 }
@@ -49,11 +49,11 @@ def print_layout(sym):
     if sym == last:
         return
     last = sym
-    name, desc = LAYOUT_NAMES.get(sym, (f"󰕰 {sym}", _("Layout %s") % sym))
+    name, desc = LAYOUT_NAMES.get(sym, (f"󰕰 {sym}", _("Modo de janelas %s") % sym))
     out = {
         "text": name,
-        "tooltip": "\n".join([_("Layout: %s") % desc, _("Clique: Próximo layout"),
-                               _("Clique-direito: Menu de layouts"), _("Scroll: Alternar")]),
+        "tooltip": "\n".join([_("Modo de janelas: %s") % desc, _("Botão esquerdo: próximo modo de janelas"),
+                               _("Botão direito: menu dos modos de janelas"), _("Rolagem do mouse: trocar o modo de janelas")]),
         "class": sym.lower(),
     }
     try:

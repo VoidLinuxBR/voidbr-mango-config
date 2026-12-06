@@ -93,7 +93,7 @@ start() {
     case "$mode" in
         area)   what=$(gettext 'área') ;;
         janela) what=$(gettext 'janela') ;;
-        *)      what=$(gettext 'tela inteira') ;;
+        *)      what=$(gettext 'toda a tela') ;;
     esac
     [ "$som" = "--som" ] && what="$what $(gettext 'com som')"
     printf '%s\n%s\n%s\n%s\n' "$pid" "$(date +%s)" "$f" "$what" > "$STATE"
@@ -129,5 +129,5 @@ case "$1" in
     status)     status ;;
     --geometry) geometry "$2" ;;
     area|tela|janela) start "$1" "$2" ;;
-    *) echo "$(gettext 'Modo de uso:') voidbr-record area|tela|janela [--som] | parar | status" >&2; exit 1 ;;
+    *) echo "$(gettext 'Sintaxe:') voidbr-record area|tela|janela [--som] | parar | status" >&2; exit 1 ;;
 esac

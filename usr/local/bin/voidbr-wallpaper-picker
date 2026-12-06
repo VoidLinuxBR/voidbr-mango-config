@@ -172,7 +172,7 @@ def apply_wallpaper(path):
 
 class WallpaperPicker(Gtk.ApplicationWindow):
     def __init__(self, app):
-        super().__init__(application=app, title=_("Galeria de Papéis de Parede"))
+        super().__init__(application=app, title=_("Galeria de imagens de fundo"))
         self.set_default_size(780, 520)
         self.set_resizable(False)
 
@@ -187,7 +187,7 @@ class WallpaperPicker(Gtk.ApplicationWindow):
         main_box.set_margin_end(16)
         self.set_child(main_box)
 
-        lbl_title = Gtk.Label(label="󰸉  " + _("Galeria de Papéis de Parede"))
+        lbl_title = Gtk.Label(label="󰸉  " + _("Galeria de imagens de fundo"))
         lbl_title.add_css_class("header-title")
         main_box.append(lbl_title)
 

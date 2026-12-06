@@ -32,7 +32,7 @@ LAYOUT_NAMES = {
     "K": ("󰕮 Deck", _("Pilha de Janelas")),
     "VT": ("󰕱 V-Tile", _("Divisão Vertical")),
     "VK": ("󰕮 V-Deck", _("Pilha Vertical")),
-    "VG": ("󰝘 V-Grid", _("Grade Vertical")),
+    "VG": ("󰝘 V-Grid", _("Grade de janelas vertical")),
     "VS": ("󰹑 V-Scroller", _("Scroller Vertical")),
     "RT": ("󰕰 R-Tile", _("Mestre à Direita")),
     "F": ("󰝘 Fair", _("Distribuição Balanceada")),

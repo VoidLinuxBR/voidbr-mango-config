@@ -19,7 +19,7 @@ SHORTCUTS = [
     (_("Sistema"), [
         ("Super + R", _("Recarregar configuração")),
         ("Super + M", _("Encerrar sessão")),
-        ("Super + Esc", _("Bloquear tela (hyprlock)")),
+        ("Super + Esc", _("Bloquear a sessão (hyprlock)")),
         ("Super + F1", _("Janela de ajuda de atalhos")),
         ("Super + Shift + T", _("Trocar tema de cores")),
     ]),
@@ -31,7 +31,7 @@ SHORTCUTS = [
     ]),
     (_("Captura e Gravação"), [
         ("Print", _("Captura da tela inteira (salva e copia)")),
-        ("Super + Shift + S", _("Captura de área (abre no satty para anotar)")),
+        ("Super + Shift + S", _("Captura de uma área (abre o satty para fazer anotações)")),
         ("Super + Shift + R", _("Menu de captura e gravação; gravando: parar e salvar")),
     ]),
     (_("Janelas e Foco"), [
@@ -43,7 +43,7 @@ SHORTCUTS = [
         ("Super + Tab", _("Próxima janela")),
         ("Alt + Tab", _("Saltar entre janelas")),
         ("Alt + ← ↑ ↓ →", _("Mover foco por direção")),
-        ("Super + Shift + ← ↑ ↓ →", _("Trocar janela de lugar")),
+        ("Super + Shift + ← ↑ ↓ →", _("Trocar a posição da janela")),
         ("Super + I", _("Minimizar janela")),
         ("Super + Shift + I", _("Restaurar janela minimizada")),
         ("Super + G", _("Janela visível em todas as tags")),

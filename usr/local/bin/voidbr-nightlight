@@ -27,8 +27,8 @@ fi
 
 if pgrep -x wlsunset >/dev/null; then
     printf '{"text": "󰖔", "tooltip": "%s (18:30 - 06:30)\\n%s", "class": "on"}\n' \
-        "$(json_esc "$(gettext 'Luz noturna: ATIVADA')")" "$(json_esc "$(gettext 'Clique: desligar')")"
+        "$(json_esc "$(gettext 'Luz noturna: ATIVADA')")" "$(json_esc "$(gettext 'Clique: desativar')")"
 else
     printf '{"text": "󰖨", "tooltip": "%s\\n%s", "class": "off"}\n' \
-        "$(json_esc "$(gettext 'Luz noturna: desligada')")" "$(json_esc "$(gettext 'Clique: ligar')")"
+        "$(json_esc "$(gettext 'Luz noturna: desligada')")" "$(json_esc "$(gettext 'Clique: ativar')")"
 fi

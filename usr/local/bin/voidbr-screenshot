@@ -15,7 +15,7 @@ type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
 # configurada, ~/<Imagens traduzido>
 pics=$(xdg-user-dir PICTURES 2>/dev/null)
 [ -n "$pics" ] && [ "$pics" != "$HOME" ] || pics="$HOME/$(gettext 'Imagens')"
-DIR="$pics/$(gettext 'Capturas')"
+DIR="$pics/$(gettext 'Capturas de tela')"
 mkdir -p "$DIR"
 f="$DIR/$(date +%Y-%m-%d_%H%M%S)-${1:-tela}.png"
 

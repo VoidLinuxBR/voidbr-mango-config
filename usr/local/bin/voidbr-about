@@ -16,7 +16,7 @@ pkill -f "^yad --text-info --title=$TITLE" && exit 0
 # Tira os codigos de cor que sobram (o modulo de cores os manda mesmo com --pipe)
 fastfetch --logo none --pipe | sed 's/\x1b\[[0-9;]*m//g' |
     yad --text-info --title="$TITLE" --width=680 --height=480 --wrap \
-        --fontname='monospace 10' --button="$(gettext 'Fechar')":0 &
+        --fontname='monospace 10' --button="$(gettext 'Fechar a janela')":0 &
 pid=$!
 voidbr-click-outside "$pid" >/dev/null 2>&1 &
 wait "$pid"

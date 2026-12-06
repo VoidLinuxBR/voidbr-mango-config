@@ -46,11 +46,11 @@ SCHEMES = [
     ("scheme-vibrant", _("Vibrante"), _("cores mais saturadas")),
     ("scheme-expressive", _("Expressivo"), _("mistura tons inesperados")),
     ("scheme-content", _("Fiel à imagem"), _("segue as cores reais do wallpaper")),
-    ("scheme-fidelity", _("Fidelidade máxima"), _("ainda mais próximo da imagem")),
+    ("scheme-fidelity", _("Fidelidade máxima às cores"), _("ainda mais próximo da imagem")),
     ("scheme-fruit-salad", _("Salada de frutas"), _("bem colorido")),
     ("scheme-rainbow", _("Arco-íris"), _("destaque colorido, fundo neutro")),
     ("scheme-neutral", _("Neutro"), _("quase sem cor")),
-    ("scheme-monochrome", _("Monocromático"), _("tons de cinza")),
+    ("scheme-monochrome", _("Monocromático"), _("somente tons de cinza")),
 ]
 
 # Papel de cada cor da paleta no esquema Material You do matugen.
@@ -93,7 +93,7 @@ def load_palette():
             c[key.strip()] = val.split()[0]
     missing = [k for k in REQUIRED if k not in c]
     if missing:
-        sys.exit(_("Faltam cores em %s: %s") % (PALETTE, ", ".join(missing)))
+        sys.exit(_("Cores ausentes em %s: %s") % (PALETTE, ", ".join(missing)))
     return c
 
 
@@ -120,7 +120,7 @@ def current_theme():
         for line in f:
             if line.startswith("# Tema:"):
                 return line[len("# Tema:"):].strip()
-    return _("Personalizado")
+    return _("Tema personalizado")
 
 
 def select_theme(slug):
@@ -200,7 +200,7 @@ def menu():
         lines[0] += f"  ({scheme_label(saved_scheme())})"
     else:
         cur_label = display_name(cur)
-    choice = rofi(_("Tema"), _("Atual: %s") % cur_label, lines)[3:].split("  (")[0].strip()
+    choice = rofi(_("Tema"), _("Tema atual: %s") % cur_label, lines)[3:].split("  (")[0].strip()
     slug = next((s for s, name in themes if display_name(name) == choice), None)
     if slug is None:
         sys.exit(0)

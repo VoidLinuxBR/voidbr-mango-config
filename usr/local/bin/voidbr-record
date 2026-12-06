@@ -117,7 +117,7 @@ status() {
         s=$(( $(date +%s) - start_ts ))
         printf '{"text": "󰑊 %02d:%02d", "tooltip": "%s\\n%s", "class": "recording"}\n' \
             $((s / 60)) $((s % 60)) \
-            "$(json_esc "$(tpl=$(gettext 'Gravando (%s)'); printf '%s' "${tpl//%s/$what}")")" \
+            "$(json_esc "$(tpl=$(gettext 'Gravação em andamento (%s)'); printf '%s' "${tpl//%s/$what}")")" \
             "$(json_esc "$(gettext 'Clique para parar e salvar')")"
     else
         echo '{"text": "", "class": "idle"}'

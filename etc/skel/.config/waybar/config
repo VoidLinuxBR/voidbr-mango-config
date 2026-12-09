@@ -272,8 +272,8 @@
     "on-click-right": "makoctl dismiss --all"
   },
   "clock": {
-    "format": " {:%H:%M   %x}",
-    "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
+    "format": " {:L%H:%M   %x}",
+    "tooltip-format": "<big>{:L%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
     "on-click": "pkill -f '^python3 .*/voidbr-calendar$' || /usr/local/bin/voidbr-calendar"
   },
   "tray": {

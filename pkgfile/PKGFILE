@@ -93,6 +93,8 @@ post_install() {
 		# Teclado: passa a vir do /etc/rc.conf (keyboard.conf gerado pelo
 		# voidbr-session-start); sai o layout fixo do base.conf
 		[ -f "$dir/base.conf" ] && sed -i -E '/^xkb_rules_(layout|variant)=/d' "$dir/base.conf"
+		# drag_tile_small saiu do Mango 0.19.10 (o padrao antigo ja era 1)
+		[ -f "$dir/base.conf" ] && sed -i -E '/^drag_tile_small *=/d' "$dir/base.conf"
 		[ -f "$dir/config.conf" ] && ! grep -q 'keyboard\.conf' "$dir/config.conf" &&
 			printf '\n# Teclado do sistema (/etc/rc.conf), gerado a cada login por voidbr-session-start\nsource_optional=~/.config/mango/keyboard.conf\n' >>"$dir/config.conf"
 		# Cursor do Mango igual ao dos apps (Bibata)

@@ -6,7 +6,25 @@
 # No Wayland o rofi nao recebe cliques fora da janela dele (o
 # click-to-exit nao funciona): o voidbr-click-outside cobre a tela por
 # baixo e encerra o rofi. Saida e codigo de retorno sao os do rofi.
+#
+# Menu de aplicativos (sem -dmenu): os nomes das abas saem daqui, e nao
+# do config.rasi, para serem traduzidos (gettext). Cada aba lista os apps
+# de uma categoria freedesktop: app novo cai sozinho na aba certa.
 # ====================================================================
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-rofi.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-rofi
+command -v gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+
+case " $* " in
+*" -dmenu "*) set -- "$@" ;;
+*)
+	set -- "$@" \
+		-modi "drun,$(gettext 'Internet'):voidbr-rofi-apps Network,$(gettext 'Mídia'):voidbr-rofi-apps AudioVideo Audio Video Graphics,$(gettext 'Utilitários'):voidbr-rofi-apps Utility Office,$(gettext 'Sistema'):voidbr-rofi-apps System,$(gettext 'Ajustes'):voidbr-rofi-apps Settings DesktopSettings,VoidBR:voidbr-rofi-apps X-VoidBR-Apps" \
+		-display-drun "$(gettext 'Todos')"
+	;;
+esac
+
 # Em segundo plano o sh troca o stdin por /dev/null: guarda antes no fd 3
 exec 3<&0
 rofi "$@" <&3 3<&- &

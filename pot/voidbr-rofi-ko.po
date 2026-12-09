@@ -1,0 +1,39 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-rofi package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-rofi\n"
+"POT-Creation-Date: 2026-12-08 21:56-0400\n"
+"PO-Revision-Date: 2026-12-08 21:56-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: ko\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-rofi:23
+msgid "Internet"
+msgstr "인터넷"
+
+#: usr/local/bin/voidbr-rofi:23
+msgid "Mídia"
+msgstr "멀티미디어"
+
+#: usr/local/bin/voidbr-rofi:23
+msgid "Utilitários"
+msgstr "유틸리티"
+
+#: usr/local/bin/voidbr-rofi:23
+msgid "Sistema"
+msgstr "시스템"
+
+#: usr/local/bin/voidbr-rofi:23
+msgid "Ajustes"
+msgstr "설정"
+
+#: usr/local/bin/voidbr-rofi:24
+msgid "Todos"
+msgstr "전체"

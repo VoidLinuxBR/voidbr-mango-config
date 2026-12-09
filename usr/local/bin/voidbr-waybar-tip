@@ -1,0 +1,45 @@
+#!/usr/bin/env bash
+# ====================================================================
+# VoidBR Mango - Dicas (tooltips) traduzidas dos botoes da Waybar
+# Uso: voidbr-waybar-tip <botao>
+#   botoes: menu about tools screenshot wallpaper theme display help power
+# No ~/.config/waybar/config:
+#   "exec": "voidbr-waybar-tip about", "return-type": "json", "interval": "once"
+# O icone continua no "format" do modulo; daqui sai so a dica.
+# ====================================================================
+# Traducao (gettext): textos em pt_BR, traduzidos por /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-waybar-tip.mo
+export TEXTDOMAINDIR=/usr/share/locale
+export TEXTDOMAIN=voidbr-waybar-tip
+type -P gettext >/dev/null 2>&1 || gettext() { printf '%s' "$1"; }
+# escapa texto para dentro de uma string JSON
+json_esc() { local s="$1"; s="${s//\\/\\\\}"; s="${s//\"/\\\"}"; printf '%s' "$s"; }
+
+nl=$'\n'
+case "${1:-}" in
+menu) tip="$(gettext 'Menu de aplicativos (Super+Espaço)')" ;;
+about) tip="$(gettext 'Sobre o VoidBR e o sistema')" ;;
+tools) tip="$(gettext 'Ferramentas (clique para abrir)')" ;;
+screenshot)
+	tip="$(gettext 'Capturas de tela e gravação de vídeo') (Super+Shift+R)${nl}"
+	tip+="$(gettext 'Botão esquerdo: menu de captura')${nl}"
+	tip+="$(gettext 'Botão direito: capturar a tela inteira') (Print)"
+	;;
+wallpaper) tip="$(gettext 'Galeria de imagens de fundo') (Super+W)" ;;
+theme)
+	tip="$(gettext 'Temas')${nl}"
+	tip+="$(gettext 'Botão esquerdo: trocar o tema de cores do VoidBR')${nl}"
+	tip+="$(gettext 'Botão direito: temas GTK e ícones') (nwg-look)"
+	;;
+display) tip="$(gettext 'Monitores: resolução, Hz e escala')" ;;
+help) tip="$(gettext 'Atalhos de teclado do VoidBR') (Super+F1)" ;;
+power) tip="$(gettext 'Sair, suspender, reiniciar ou desligar')" ;;
+*)
+	printf '%s voidbr-waybar-tip <menu|about|tools|screenshot|wallpaper|theme|display|help|power>\n' "$(gettext 'Sintaxe:')" >&2
+	exit 1
+	;;
+esac
+
+# "text" nao pode ser vazio (a Waybar esconde o modulo); o que aparece
+# na barra e o "format" do modulo, que nao usa {}
+tip="$(json_esc "$tip")"
+printf '{"text": "%s", "tooltip": "%s"}\n' "$1" "${tip//$nl/\\n}"

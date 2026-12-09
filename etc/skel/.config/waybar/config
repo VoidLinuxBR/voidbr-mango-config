@@ -27,20 +27,25 @@
     "tray",
     "custom/power"
   ],
+  // As dicas (tooltips) dos botoes custom/* vem traduzidas do voidbr-waybar-tip
   "custom/menu": {
     "format": "  ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip menu",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Void Linux - Menu de Aplicativos (Super + Espaço)",
     "on-click": "pkill -x rofi || voidbr-rofi -show drun"
   },
-  // Tags em uso + a atual, seguidas da proxima tag livre ("uma a mais")
   // Sobre o VoidBR (fastfetch)
   "custom/about": {
     "format": " VoidBR",
+    "exec": "/usr/local/bin/voidbr-waybar-tip about",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Sobre o VoidBR e o sistema",
     "on-click": "voidbr-about"
   },
+  // Tags em uso + a atual, seguidas da proxima tag livre ("uma a mais")
   "group/tags": {
     "orientation": "inherit",
     "modules": ["ext/workspaces", "custom/nexttag"]
@@ -105,7 +110,7 @@
     "status-icons": {
       "paused": "󰏤"
     },
-    "tooltip-format": "{artist} - {title}\nClique: tocar/pausar | Scroll: faixa",
+    "tooltip-format": "{artist} - {title}",
     "on-scroll-up": "playerctl next",
     "on-scroll-down": "playerctl previous"
   },
@@ -138,39 +143,51 @@
   },
   "custom/tools": {
     "format": " 󰒓 ",
-    "tooltip": true,
-    "tooltip-format": "Ferramentas (clique para abrir)"
+    "exec": "/usr/local/bin/voidbr-waybar-tip tools",
+    "return-type": "json",
+    "interval": "once",
+    "tooltip": true
   },
   "custom/screenshot": {
     "format": " 󰄄 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip screenshot",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Captura e gravação (Super+Shift+R)\nClique: menu (área, tela, janela, gravar)\nClique-direito: tela inteira (Print)",
     "on-click": "pkill -x rofi || /usr/local/bin/voidbr-capture-menu",
     "on-click-right": "/usr/local/bin/voidbr-screenshot tela"
   },
   "custom/wallpaper": {
     "format": " 󰸉 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip wallpaper",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Galeria de Papéis de Parede (Super+W)",
     "on-click": "/usr/local/bin/voidbr-wallpaper-picker"
   },
   "custom/theme": {
     "format": " 󰔎 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip theme",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Temas\nClique: trocar tema de cores (VoidBR)\nClique-direito: temas GTK e ícones (nwg-look)",
     "on-click": "pkill -x rofi || /usr/local/bin/voidbr-theme --menu",
     "on-click-right": "nwg-look"
   },
   "custom/display": {
     "format": " 󰍹 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip display",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Monitores: resolução, Hz e escala",
     "on-click": "/usr/local/bin/voidbr-display"
   },
   "custom/help": {
     "format": " 󰘥 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip help",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Atalhos do VoidBR Mango (Super+F1)",
     "on-click": "/usr/local/bin/voidbr-mango-shortcuts"
   },
   // Volume do PipeWire
@@ -178,7 +195,7 @@
     "format": "{icon} {volume}%",
     "format-muted": "󰝟 {volume}%",
     "format-icons": ["󰕿", "󰖀", "󰕾"],
-    "tooltip-format": "{node_name}\nClique: controle de volume | Meio: mudo | Direito: mixer\nScroll: volume",
+    "tooltip-format": "{node_name} {volume}%",
     "on-click": "pkill -f '^python3 .*/voidbr-volume$' || /usr/local/bin/voidbr-volume",
     "on-click-middle": "wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle",
     "on-click-right": "pavucontrol",
@@ -191,7 +208,7 @@
   "backlight": {
     "format": "{icon} {percent}%",
     "format-icons": ["󰃞", "󰃟", "󰃠"],
-    "tooltip-format": "Brilho da tela\nScroll: ajustar",
+    "tooltip": false,
     "on-scroll-up": "voidbr-osd brilho +",
     "on-scroll-down": "voidbr-osd brilho -"
   },
@@ -201,8 +218,7 @@
   },
   "power-profiles-daemon": {
     "format": "{icon}",
-    "tooltip-format": "Perfil de energia: {profile}\nClique para alternar (eco / equilibrado / desempenho)",
-    "tooltip": true,
+    "tooltip": false,
     "format-icons": {
       "default": "󰾅",
       "performance": "󰓅",
@@ -245,8 +261,7 @@
       "activated": "",
       "deactivated": "󰛊"
     },
-    "tooltip-format-activated": "Manter acordado: ATIVADO",
-    "tooltip-format-deactivated": "Manter acordado: desligado"
+    "tooltip": false
   },
   "custom/notification": {
     "exec": "/usr/local/bin/voidbr-notify-status",
@@ -257,7 +272,7 @@
     "on-click-right": "makoctl dismiss --all"
   },
   "clock": {
-    "format": " {:%H:%M   %d/%m/%Y}",
+    "format": " {:%H:%M   %x}",
     "tooltip-format": "<big>{:%Y %B}</big>\n<tt><small>{calendar}</small></tt>",
     "on-click": "pkill -f '^python3 .*/voidbr-calendar$' || /usr/local/bin/voidbr-calendar"
   },
@@ -267,8 +282,10 @@
   },
   "custom/power": {
     "format": " 󰐥 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip power",
+    "return-type": "json",
+    "interval": "once",
     "tooltip": true,
-    "tooltip-format": "Sair / Suspender / Reiniciar / Desligar",
     "on-click": "pkill -x rofi || /usr/local/bin/voidbr-power-menu"
   }
 }

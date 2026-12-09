@@ -1,0 +1,71 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-waybar-tip package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-waybar-tip\n"
+"POT-Creation-Date: 2026-12-08 21:56-0400\n"
+"PO-Revision-Date: 2026-12-08 21:56-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: es\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+
+#: usr/local/bin/voidbr-waybar-tip:19
+msgid "Menu de aplicativos (Super+Espaço)"
+msgstr "Menú de aplicaciones (Super+Espacio)"
+
+#: usr/local/bin/voidbr-waybar-tip:20
+msgid "Sobre o VoidBR e o sistema"
+msgstr "Acerca de VoidBR y del sistema"
+
+#: usr/local/bin/voidbr-waybar-tip:21
+msgid "Ferramentas (clique para abrir)"
+msgstr "Herramientas (clic para abrir)"
+
+#: usr/local/bin/voidbr-waybar-tip:23
+msgid "Capturas de tela e gravação de vídeo"
+msgstr "Capturas de pantalla y grabación de vídeo"
+
+#: usr/local/bin/voidbr-waybar-tip:24
+msgid "Botão esquerdo: menu de captura"
+msgstr "Clic izquierdo: menú de captura"
+
+#: usr/local/bin/voidbr-waybar-tip:25
+msgid "Botão direito: capturar a tela inteira"
+msgstr "Clic derecho: capturar toda la pantalla"
+
+#: usr/local/bin/voidbr-waybar-tip:27
+msgid "Galeria de imagens de fundo"
+msgstr "Galería de fondos de pantalla"
+
+#: usr/local/bin/voidbr-waybar-tip:29
+msgid "Temas"
+msgstr "Temas"
+
+#: usr/local/bin/voidbr-waybar-tip:30
+msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
+msgstr "Clic izquierdo: cambiar el tema de colores de VoidBR"
+
+#: usr/local/bin/voidbr-waybar-tip:31
+msgid "Botão direito: temas GTK e ícones"
+msgstr "Clic derecho: temas GTK e iconos"
+
+#: usr/local/bin/voidbr-waybar-tip:33
+msgid "Monitores: resolução, Hz e escala"
+msgstr "Monitores: resolución, Hz y escala"
+
+#: usr/local/bin/voidbr-waybar-tip:34
+msgid "Atalhos de teclado do VoidBR"
+msgstr "Atajos de teclado de VoidBR"
+
+#: usr/local/bin/voidbr-waybar-tip:35
+msgid "Sair, suspender, reiniciar ou desligar"
+msgstr "Cerrar sesión, suspender, reiniciar o apagar"
+
+#: usr/local/bin/voidbr-waybar-tip:37
+msgid "Sintaxe:"
+msgstr "Uso:"

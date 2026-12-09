@@ -1,0 +1,71 @@
+# Chili Tradutor Go - 2.1.31-20261203
+# Copyright (C) 2019-2026 Vilmar Catafesta <vcatafesta@gmail.com>
+# This file is distributed under the same license as the voidbr-waybar-tip package.
+msgid ""
+msgstr ""
+"Project-Id-Version: voidbr-waybar-tip\n"
+"POT-Creation-Date: 2026-12-08 21:56-0400\n"
+"PO-Revision-Date: 2026-12-08 21:56-0400\n"
+"Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
+"Language-Team: zh_CN <https://github.com/chililinux/chili-tradutor-go>\n"
+"Language: zh_CN\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=1; plural=0;\n"
+
+#: usr/local/bin/voidbr-waybar-tip:19
+msgid "Menu de aplicativos (Super+Espaço)"
+msgstr "应用程序菜单（Super+空格）"
+
+#: usr/local/bin/voidbr-waybar-tip:20
+msgid "Sobre o VoidBR e o sistema"
+msgstr "关于 VoidBR 和系统"
+
+#: usr/local/bin/voidbr-waybar-tip:21
+msgid "Ferramentas (clique para abrir)"
+msgstr "工具（点击展开）"
+
+#: usr/local/bin/voidbr-waybar-tip:23
+msgid "Capturas de tela e gravação de vídeo"
+msgstr "截图和录屏"
+
+#: usr/local/bin/voidbr-waybar-tip:24
+msgid "Botão esquerdo: menu de captura"
+msgstr "左键：截图菜单"
+
+#: usr/local/bin/voidbr-waybar-tip:25
+msgid "Botão direito: capturar a tela inteira"
+msgstr "右键：截取全屏"
+
+#: usr/local/bin/voidbr-waybar-tip:27
+msgid "Galeria de imagens de fundo"
+msgstr "壁纸库"
+
+#: usr/local/bin/voidbr-waybar-tip:29
+msgid "Temas"
+msgstr "主题"
+
+#: usr/local/bin/voidbr-waybar-tip:30
+msgid "Botão esquerdo: trocar o tema de cores do VoidBR"
+msgstr "左键：更换 VoidBR 颜色主题"
+
+#: usr/local/bin/voidbr-waybar-tip:31
+msgid "Botão direito: temas GTK e ícones"
+msgstr "右键：GTK 主题和图标"
+
+#: usr/local/bin/voidbr-waybar-tip:33
+msgid "Monitores: resolução, Hz e escala"
+msgstr "显示器：分辨率、Hz 和缩放"
+
+#: usr/local/bin/voidbr-waybar-tip:34
+msgid "Atalhos de teclado do VoidBR"
+msgstr "VoidBR 键盘快捷键"
+
+#: usr/local/bin/voidbr-waybar-tip:35
+msgid "Sair, suspender, reiniciar ou desligar"
+msgstr "注销、挂起、重启或关机"
+
+#: usr/local/bin/voidbr-waybar-tip:37
+msgid "Sintaxe:"
+msgstr "用法："

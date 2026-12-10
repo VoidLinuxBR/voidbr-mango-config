@@ -54,6 +54,13 @@ xkb_rules_options=$xkb_options"
 }
 sh_keyboard
 
+# Pastas do usuario (Area de trabalho, Imagens, Musicas...) no idioma da
+# sessao, pelo xdg-user-dirs (o Mango nao roda o autostart, que faz isso nos
+# outros desktops). O -gtk cria os favoritos do gerenciador de arquivos e, se
+# o idioma mudou desde o ultimo login, pergunta se quer renomear as pastas.
+command -v xdg-user-dirs-update >/dev/null 2>&1 && xdg-user-dirs-update
+command -v xdg-user-dirs-gtk-update >/dev/null 2>&1 && xdg-user-dirs-gtk-update &
+
 # Primeiro login: gera os arquivos de cor do tema (Waybar, rofi, foot, mako...)
 [ -f "$HOME/.config/voidbr/colors.css" ] || voidbr-theme >/dev/null 2>&1
 

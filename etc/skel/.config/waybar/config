@@ -138,6 +138,7 @@
       "custom/wallpaper",
       "custom/theme",
       "custom/display",
+      "custom/tweaks",
       "custom/help"
     ]
   },
@@ -181,6 +182,14 @@
     "interval": "once",
     "tooltip": true,
     "on-click": "/usr/local/bin/voidbr-display"
+  },
+  "custom/tweaks": {
+    "format": " 󰖷 ",
+    "exec": "/usr/local/bin/voidbr-waybar-tip tweaks",
+    "return-type": "json",
+    "interval": "once",
+    "tooltip": true,
+    "on-click": "/usr/local/bin/voidbr-mango-tweaks"
   },
   "custom/help": {
     "format": " 󰘥 ",

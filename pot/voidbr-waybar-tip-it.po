@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-waybar-tip\n"
-"POT-Creation-Date: 2026-12-08 21:56-0400\n"
-"PO-Revision-Date: 2026-12-08 21:56-0400\n"
+"POT-Creation-Date: 2026-12-10 23:38-0400\n"
+"PO-Revision-Date: 2026-12-10 23:38-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: it <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: it\n"
@@ -59,13 +59,17 @@ msgid "Monitores: resolução, Hz e escala"
 msgstr "Monitor: risoluzione, Hz e scala"
 
 #: usr/local/bin/voidbr-waybar-tip:34
+msgid "Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login"
+msgstr "Impostazioni di VoidBR: lingua, tastiera, fuso orario e schermata di accesso"
+
+#: usr/local/bin/voidbr-waybar-tip:35
 msgid "Atalhos de teclado do VoidBR"
 msgstr "Scorciatoie da tastiera di VoidBR"
 
-#: usr/local/bin/voidbr-waybar-tip:35
+#: usr/local/bin/voidbr-waybar-tip:36
 msgid "Sair, suspender, reiniciar ou desligar"
 msgstr "Esci, sospendi, riavvia o spegni"
 
-#: usr/local/bin/voidbr-waybar-tip:37
+#: usr/local/bin/voidbr-waybar-tip:38
 msgid "Sintaxe:"
 msgstr "Uso:"

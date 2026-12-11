@@ -2,7 +2,7 @@
 # ====================================================================
 # VoidBR Mango - Dicas (tooltips) traduzidas dos botoes da Waybar
 # Uso: voidbr-waybar-tip <botao>
-#   botoes: menu about tools screenshot wallpaper theme display help power
+#   botoes: menu about tools screenshot wallpaper theme display tweaks help power
 # No ~/.config/waybar/config:
 #   "exec": "voidbr-waybar-tip about", "return-type": "json", "interval": "once"
 # O icone continua no "format" do modulo; daqui sai so a dica.
@@ -31,10 +31,11 @@ theme)
 	tip+="$(gettext 'Botão direito: temas GTK e ícones') (nwg-look)"
 	;;
 display) tip="$(gettext 'Monitores: resolução, Hz e escala')" ;;
+tweaks) tip="$(gettext 'Ajustes do VoidBR: idioma, teclado, fuso horário e tela de login')" ;;
 help) tip="$(gettext 'Atalhos de teclado do VoidBR') (Super+F1)" ;;
 power) tip="$(gettext 'Sair, suspender, reiniciar ou desligar')" ;;
 *)
-	printf '%s voidbr-waybar-tip <menu|about|tools|screenshot|wallpaper|theme|display|help|power>\n' "$(gettext 'Sintaxe:')" >&2
+	printf '%s voidbr-waybar-tip <menu|about|tools|screenshot|wallpaper|theme|display|tweaks|help|power>\n' "$(gettext 'Sintaxe:')" >&2
 	exit 1
 	;;
 esac

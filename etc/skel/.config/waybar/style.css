@@ -100,6 +100,7 @@ button {
 #custom-wallpaper,
 #custom-theme,
 #custom-display,
+#custom-tweaks,
 #custom-help,
 #custom-tools,
 #custom-notification,
@@ -147,6 +148,7 @@ button {
 #custom-wallpaper,
 #custom-theme,
 #custom-display,
+#custom-tweaks,
 #custom-help,
 #custom-tools {
     color: @fg;

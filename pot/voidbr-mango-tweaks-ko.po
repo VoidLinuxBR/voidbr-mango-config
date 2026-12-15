@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-tweaks\n"
-"POT-Creation-Date: 2026-12-10 23:38-0400\n"
-"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"POT-Creation-Date: 2026-12-15 12:55-0400\n"
+"PO-Revision-Date: 2026-12-15 12:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ko\n"
@@ -14,49 +14,81 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:159
+#: usr/local/bin/voidbr-mango-tweaks:172
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "글꼴 작게 (Ctrl -)"
 
-#: usr/local/bin/voidbr-mango-tweaks:160
+#: usr/local/bin/voidbr-mango-tweaks:173
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "기본 크기 (Ctrl 0)"
 
-#: usr/local/bin/voidbr-mango-tweaks:161
+#: usr/local/bin/voidbr-mango-tweaks:174
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "글꼴 크게 (Ctrl +)"
 
-#: usr/local/bin/voidbr-mango-tweaks:169
+#: usr/local/bin/voidbr-mango-tweaks:182
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ 정보 / 만든 사람"
 
-#: usr/local/bin/voidbr-mango-tweaks:195
+#: usr/local/bin/voidbr-mango-tweaks:208
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "언어, 키보드, 시간대, 로그인 화면"
 
-#: usr/local/bin/voidbr-mango-tweaks:206
+#: usr/local/bin/voidbr-mango-tweaks:226
 msgid "🌐 Idioma e região"
 msgstr "🌐 언어 및 지역"
 
-#: usr/local/bin/voidbr-mango-tweaks:207
+#: usr/local/bin/voidbr-mango-tweaks:227
 msgid "🔐 Tela de login"
 msgstr "🔐 로그인 화면"
 
-#: usr/local/bin/voidbr-mango-tweaks:212
+#: usr/local/bin/voidbr-mango-tweaks:232
 #, python-format
 msgid "aba %s desligada: falta o pacote %s"
 msgstr "탭 %s 꺼짐: %s 패키지가 없습니다"
 
-#: usr/local/bin/voidbr-mango-tweaks:215
+#: usr/local/bin/voidbr-mango-tweaks:235
 #, python-format
 msgid "aba %s desligada: %s"
 msgstr "탭 %s 꺼짐: %s"
 
-#: usr/local/bin/voidbr-mango-tweaks:223
+#: usr/local/bin/voidbr-mango-tweaks:243
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "사용할 수 있는 탭이 없습니다: voidbr-utils와 voidbr-sddm-themes를 설치하세요."
 
-#: usr/local/bin/voidbr-mango-tweaks:268
+#: usr/local/bin/voidbr-mango-tweaks:262
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 기본값"
+
+#: usr/local/bin/voidbr-mango-tweaks:263
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "Mango, 바, 테마 설정을 VoidBR 기본값으로 되돌립니다(백업 포함)."
+
+#: usr/local/bin/voidbr-mango-tweaks:279
+msgid "Restaurar o padrão VoidBR?"
+msgstr "VoidBR 기본값으로 되돌릴까요?"
+
+#: usr/local/bin/voidbr-mango-tweaks:280
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, 바, 테마, 단축키가 VoidBR 기본값(/etc/skel의 파일)으로 돌아가고, 설정 모드도 VoidBR로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:283
+msgid "Cancelar"
+msgstr "취소"
+
+#: usr/local/bin/voidbr-mango-tweaks:283
+msgid "Restaurar"
+msgstr "되돌리기"
+
+#: usr/local/bin/voidbr-mango-tweaks:302
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "VoidBR 기본값으로 되돌리지 못했습니다"
+
+#: usr/local/bin/voidbr-mango-tweaks:304
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ VoidBR 기본값으로 되돌렸습니다. 모두 보려면 로그아웃한 다음 다시 로그인하세요."
+
+#: usr/local/bin/voidbr-mango-tweaks:349
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
@@ -66,6 +98,6 @@ msgstr ""
 "언어, 키보드, 시간대\n"
 "그리고 로그인 화면."
 
-#: usr/local/bin/voidbr-mango-tweaks:297
+#: usr/local/bin/voidbr-mango-tweaks:378
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "사용법: voidbr-mango-tweaks [--aba regiao|login]"

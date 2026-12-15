@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-tweaks\n"
-"POT-Creation-Date: 2026-12-10 23:38-0400\n"
-"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"POT-Creation-Date: 2026-12-15 12:55-0400\n"
+"PO-Revision-Date: 2026-12-15 12:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: es <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: es\n"
@@ -14,49 +14,81 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:159
+#: usr/local/bin/voidbr-mango-tweaks:172
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "Reducir la fuente (Ctrl -)"
 
-#: usr/local/bin/voidbr-mango-tweaks:160
+#: usr/local/bin/voidbr-mango-tweaks:173
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "Tamaño normal (Ctrl 0)"
 
-#: usr/local/bin/voidbr-mango-tweaks:161
+#: usr/local/bin/voidbr-mango-tweaks:174
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "Aumentar la fuente (Ctrl +)"
 
-#: usr/local/bin/voidbr-mango-tweaks:169
+#: usr/local/bin/voidbr-mango-tweaks:182
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ Acerca de / Créditos"
 
-#: usr/local/bin/voidbr-mango-tweaks:195
+#: usr/local/bin/voidbr-mango-tweaks:208
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "Idioma, teclado, zona horaria y pantalla de inicio de sesión"
 
-#: usr/local/bin/voidbr-mango-tweaks:206
+#: usr/local/bin/voidbr-mango-tweaks:226
 msgid "🌐 Idioma e região"
 msgstr "🌐 Idioma y región"
 
-#: usr/local/bin/voidbr-mango-tweaks:207
+#: usr/local/bin/voidbr-mango-tweaks:227
 msgid "🔐 Tela de login"
 msgstr "🔐 Pantalla de inicio de sesión"
 
-#: usr/local/bin/voidbr-mango-tweaks:212
+#: usr/local/bin/voidbr-mango-tweaks:232
 #, python-format
 msgid "aba %s desligada: falta o pacote %s"
 msgstr "pestaña %s desactivada: falta el paquete %s"
 
-#: usr/local/bin/voidbr-mango-tweaks:215
+#: usr/local/bin/voidbr-mango-tweaks:235
 #, python-format
 msgid "aba %s desligada: %s"
 msgstr "pestaña %s desactivada: %s"
 
-#: usr/local/bin/voidbr-mango-tweaks:223
+#: usr/local/bin/voidbr-mango-tweaks:243
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "No hay pestañas disponibles: instala voidbr-utils y voidbr-sddm-themes."
 
-#: usr/local/bin/voidbr-mango-tweaks:268
+#: usr/local/bin/voidbr-mango-tweaks:262
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ Predeterminado de VoidBR"
+
+#: usr/local/bin/voidbr-mango-tweaks:263
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "Devuelve la configuración de Mango, la barra y el tema al predeterminado de VoidBR (con copia de seguridad)."
+
+#: usr/local/bin/voidbr-mango-tweaks:279
+msgid "Restaurar o padrão VoidBR?"
+msgstr "¿Restaurar el predeterminado de VoidBR?"
+
+#: usr/local/bin/voidbr-mango-tweaks:280
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, la barra, el tema y los atajos vuelven al predeterminado de VoidBR (los archivos de /etc/skel), y el modo de configuración vuelve a ser VoidBR. Los archivos actuales se guardan en ~/.voidbr-skel-backup-<fecha>."
+
+#: usr/local/bin/voidbr-mango-tweaks:283
+msgid "Cancelar"
+msgstr "Cancelar"
+
+#: usr/local/bin/voidbr-mango-tweaks:283
+msgid "Restaurar"
+msgstr "Restaurar"
+
+#: usr/local/bin/voidbr-mango-tweaks:302
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "no se pudo restaurar el predeterminado de VoidBR"
+
+#: usr/local/bin/voidbr-mango-tweaks:304
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ Predeterminado de VoidBR restaurado. Sal de la sesión y entra de nuevo para verlo todo."
+
+#: usr/local/bin/voidbr-mango-tweaks:349
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
@@ -66,6 +98,6 @@ msgstr ""
 "idioma, teclado, zona horaria\n"
 "y pantalla de inicio de sesión."
 
-#: usr/local/bin/voidbr-mango-tweaks:297
+#: usr/local/bin/voidbr-mango-tweaks:378
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "Uso: voidbr-mango-tweaks [--aba regiao|login]"

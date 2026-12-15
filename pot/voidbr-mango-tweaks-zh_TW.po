@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-tweaks\n"
-"POT-Creation-Date: 2026-12-10 23:38-0400\n"
-"PO-Revision-Date: 2026-12-10 23:38-0400\n"
+"POT-Creation-Date: 2026-12-15 12:55-0400\n"
+"PO-Revision-Date: 2026-12-15 12:55-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: zh_TW <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: zh_TW\n"
@@ -14,49 +14,81 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:159
+#: usr/local/bin/voidbr-mango-tweaks:172
 msgid "Diminuir a fonte (Ctrl -)"
 msgstr "縮小字型（Ctrl -）"
 
-#: usr/local/bin/voidbr-mango-tweaks:160
+#: usr/local/bin/voidbr-mango-tweaks:173
 msgid "Tamanho normal (Ctrl 0)"
 msgstr "正常大小（Ctrl 0）"
 
-#: usr/local/bin/voidbr-mango-tweaks:161
+#: usr/local/bin/voidbr-mango-tweaks:174
 msgid "Aumentar a fonte (Ctrl +)"
 msgstr "放大字型（Ctrl +）"
 
-#: usr/local/bin/voidbr-mango-tweaks:169
+#: usr/local/bin/voidbr-mango-tweaks:182
 msgid "ℹ️ Sobre / Créditos"
 msgstr "ℹ️ 關於 / 致謝"
 
-#: usr/local/bin/voidbr-mango-tweaks:195
+#: usr/local/bin/voidbr-mango-tweaks:208
 msgid "Idioma, teclado, fuso horário e tela de login"
 msgstr "語言、鍵盤、時區和登入畫面"
 
-#: usr/local/bin/voidbr-mango-tweaks:206
+#: usr/local/bin/voidbr-mango-tweaks:226
 msgid "🌐 Idioma e região"
 msgstr "🌐 語言和地區"
 
-#: usr/local/bin/voidbr-mango-tweaks:207
+#: usr/local/bin/voidbr-mango-tweaks:227
 msgid "🔐 Tela de login"
 msgstr "🔐 登入畫面"
 
-#: usr/local/bin/voidbr-mango-tweaks:212
+#: usr/local/bin/voidbr-mango-tweaks:232
 #, python-format
 msgid "aba %s desligada: falta o pacote %s"
 msgstr "分頁 %s 已關閉：缺少套件 %s"
 
-#: usr/local/bin/voidbr-mango-tweaks:215
+#: usr/local/bin/voidbr-mango-tweaks:235
 #, python-format
 msgid "aba %s desligada: %s"
 msgstr "分頁 %s 已關閉：%s"
 
-#: usr/local/bin/voidbr-mango-tweaks:223
+#: usr/local/bin/voidbr-mango-tweaks:243
 msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
 msgstr "沒有可用的分頁：請安裝 voidbr-utils 和 voidbr-sddm-themes。"
 
-#: usr/local/bin/voidbr-mango-tweaks:268
+#: usr/local/bin/voidbr-mango-tweaks:262
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 預設"
+
+#: usr/local/bin/voidbr-mango-tweaks:263
+msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
+msgstr "將 Mango、列和主題的設定還原為 VoidBR 預設（會備份）。"
+
+#: usr/local/bin/voidbr-mango-tweaks:279
+msgid "Restaurar o padrão VoidBR?"
+msgstr "還原 VoidBR 預設？"
+
+#: usr/local/bin/voidbr-mango-tweaks:280
+msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango、列、主題和快速鍵還原為 VoidBR 預設（/etc/skel 中的檔案），設定模式也還原為 VoidBR。目前的檔案保存在 ~/.voidbr-skel-backup-<日期>。"
+
+#: usr/local/bin/voidbr-mango-tweaks:283
+msgid "Cancelar"
+msgstr "取消"
+
+#: usr/local/bin/voidbr-mango-tweaks:283
+msgid "Restaurar"
+msgstr "還原"
+
+#: usr/local/bin/voidbr-mango-tweaks:302
+msgid "não foi possível restaurar o padrão VoidBR"
+msgstr "無法還原 VoidBR 預設"
+
+#: usr/local/bin/voidbr-mango-tweaks:304
+msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
+msgstr "✅ 已還原 VoidBR 預設。請登出並重新登入以查看全部效果。"
+
+#: usr/local/bin/voidbr-mango-tweaks:349
 msgid ""
 "Ajustes do VoidBR no Mango:\n"
 "idioma, teclado, fuso horário\n"
@@ -66,6 +98,6 @@ msgstr ""
 "語言、鍵盤、時區\n"
 "和登入畫面。"
 
-#: usr/local/bin/voidbr-mango-tweaks:297
+#: usr/local/bin/voidbr-mango-tweaks:378
 msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
 msgstr "用法：voidbr-mango-tweaks [--aba regiao|login]"

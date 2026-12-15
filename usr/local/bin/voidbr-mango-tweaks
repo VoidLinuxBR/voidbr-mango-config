@@ -3,7 +3,7 @@
 #
 #   voidbr-mango-tweaks
 #   Created: qui 10 dez 2026 23:55:00 -04
-#   Altered: ter 15 dez 2026 12:54:18 -04
+#   Altered: ter 15 dez 2026 12:58:39 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -22,6 +22,9 @@
 #     dos pacotes não mexem na pasta; pode restaurar a guardada), botão
 #     "🗂️ Perfis" (salvar/carregar perfis e restaurar backups) e o modo na
 #     barra de status.
+#   - v1.2 (2026-12-15): Botão "↩️ Padrão VoidBR" (voidbr-modo voidbr): volta a
+#     configuração do /etc/skel, com backup em ~/.voidbr-skel-backup-<data>, e o
+#     modo de configuração volta a ser VoidBR (saída do modo Usuário).
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -62,11 +65,12 @@ import json
 import os
 import re
 import sys
+import threading
 
 import gi
 
 gi.require_version("Gtk", "4.0")
-from gi.repository import Gtk, Gio  # noqa: E402
+from gi.repository import Gtk, Gio, GLib  # noqa: E402
 
 # Tradução (gettext): textos em pt_BR, traduzidos por
 # /usr/share/locale/<idioma>/LC_MESSAGES/voidbr-mango-tweaks.mo
@@ -74,7 +78,7 @@ gettext.bindtextdomain("voidbr-mango-tweaks", "/usr/share/locale")
 gettext.textdomain("voidbr-mango-tweaks")
 _ = gettext.gettext
 
-VERSAO = "1.1"
+VERSAO = "1.2"
 APP_ID = "org.voidbr.MangoTweaks"
 MODULOS = "/usr/lib/voidbr"
 
@@ -100,6 +104,10 @@ label { color: #f1f1f1; }
 .conteudo button.botao-azul, .botao-azul { background: linear-gradient(180deg, #60a5fa, #2563eb); color: white;
     font-weight: bold; border-radius: 10px; padding: 10px 14px; }
 .conteudo button.botao-azul:hover, .botao-azul:hover { background: #60a5fa; }
+.conteudo button.botao-laranja, .botao-laranja { background: linear-gradient(180deg, #fbbf24, #d97706); color: white;
+    font-weight: bold; border-radius: 10px; padding: 10px 14px; }
+.conteudo button.botao-laranja:hover, .botao-laranja:hover { background: #fbbf24; }
+.conteudo button.botao-laranja:disabled, .botao-laranja:disabled { background: #4a3f2a; color: #8a8fa8; }
 .caixa-status { background-color: #2a2b3a; border-radius: 10px; padding: 8px; }
 .cabecalho-app { background-color: #1a1b26; color: #f1f1f1; }
 .botao-fonte { font-weight: bold; padding: 2px 10px; min-height: 24px; background: #3b3d52;
@@ -250,6 +258,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             linha.append(self.modo_ui.criar_botao_usuario(self, "Mango", self.ao_mudar_modo))
             if hasattr(self.modo_ui, "criar_botao_perfis"):  # voidbr-utils antigo não tem
                 linha.append(self.modo_ui.criar_botao_perfis(self, self.ao_mudar_modo))
+            # o Mango não tem valores próprios aqui: o padrão VoidBR é a cópia do /etc/skel
+            self.b_voidbr = Gtk.Button(label=_("↩️ Padrão VoidBR"),
+                                       tooltip_text=_("Volta a configuração do Mango, da barra e do "
+                                                      "tema ao padrão do VoidBR (com backup)."))
+            self.b_voidbr.add_css_class("botao-laranja")
+            self.b_voidbr.connect("clicked", self.ao_clicar_voidbr)
+            linha.append(self.b_voidbr)
             caixa.append(linha)
             self.status("")
 
@@ -258,6 +273,39 @@ class JanelaTweaks(Gtk.ApplicationWindow):
 
     def ao_mudar_modo(self, texto):
         self.status(texto)
+
+    def ao_clicar_voidbr(self, *_args):
+        dlg = Gtk.AlertDialog(
+            message=_("Restaurar o padrão VoidBR?"),
+            detail=_("Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do "
+                     "/etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais "
+                     "ficam guardados em ~/.voidbr-skel-backup-<data>."),
+            buttons=[_("Cancelar"), _("Restaurar")], cancel_button=0, default_button=1)
+
+        def resposta(d, res):
+            try:
+                if d.choose_finish(res) != 1:
+                    return
+            except GLib.Error:
+                return
+            self.b_voidbr.set_sensitive(False)
+
+            def tarefa():
+                # sai do modo Usuário guardando a configuração dele; copia o skel com backup
+                res = self.modo_ui._rodar("--quiet", "voidbr")
+                GLib.idle_add(fim, res)
+
+            def fim(res):
+                self.b_voidbr.set_sensitive(True)
+                cod, _saida, erro = res
+                if cod != 0:
+                    self.status("⚠️ " + (erro or _("não foi possível restaurar o padrão VoidBR")))
+                else:
+                    self.status(_("✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo "
+                                  "para ver tudo."))
+                return False
+            threading.Thread(target=tarefa, daemon=True).start()
+        dlg.choose(self, None, resposta)
 
     # usado pelas abas para avisos na janela (a do SDDM chama janela.status)
     def status(self, texto):

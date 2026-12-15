@@ -3,7 +3,7 @@
 #
 #   voidbr-mango-tweaks
 #   Created: qui 10 dez 2026 23:55:00 -04
-#   Altered: qui 10 dez 2026 23:55:00 -04
+#   Altered: ter 15 dez 2026 12:54:18 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -17,6 +17,11 @@
 #     (voidbr-sddm-themes: /usr/lib/voidbr/voidbr_sddm_aba.py); cada aba
 #     só aparece se o pacote dela estiver instalado. Textos traduzidos
 #     (gettext, domínio voidbr-mango-tweaks).
+#   - v1.1 (2026-12-15): Modo de configuração e perfis (voidbr_modo_ui, do
+#     voidbr-utils): botão "👤 Usuário" (configuração própria: as atualizações
+#     dos pacotes não mexem na pasta; pode restaurar a guardada), botão
+#     "🗂️ Perfis" (salvar/carregar perfis e restaurar backups) e o modo na
+#     barra de status.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -69,7 +74,7 @@ gettext.bindtextdomain("voidbr-mango-tweaks", "/usr/share/locale")
 gettext.textdomain("voidbr-mango-tweaks")
 _ = gettext.gettext
 
-VERSAO = "1.0"
+VERSAO = "1.1"
 APP_ID = "org.voidbr.MangoTweaks"
 MODULOS = "/usr/lib/voidbr"
 
@@ -201,6 +206,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         self.abas.set_scrollable(True)
         self.indice_aba = {}
         sys.path.insert(0, MODULOS)
+        # modo de configuração (VoidBR / Padrão / Usuário) e perfis: vêm do voidbr-utils
+        try:
+            import voidbr_modo_ui
+            self.modo_ui = voidbr_modo_ui
+        except ImportError:
+            self.modo_ui = None  # voidbr-utils antigo: o app segue sem o modo
+        self.modo_pendente = None
         # cada aba vem de um pacote; sem ele, a aba não aparece
         for chave, modulo, rotulo, pacote in (
                 ("regiao", "voidbr_regiao_aba", _("🌐 Idioma e região"), "voidbr-utils"),
@@ -226,11 +238,32 @@ class JanelaTweaks(Gtk.ApplicationWindow):
             aviso.add_css_class("aviso")
             caixa.append(aviso)
 
+        # modo de configuração e perfis (voidbr-utils)
+        self.label_status = None
+        if self.modo_ui:
+            st = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
+            st.add_css_class("caixa-status")
+            self.label_status = Gtk.Label(label="", xalign=0, wrap=True)
+            st.append(self.label_status)
+            caixa.append(st)
+            linha = Gtk.Box(spacing=8, halign=Gtk.Align.END)
+            linha.append(self.modo_ui.criar_botao_usuario(self, "Mango", self.ao_mudar_modo))
+            if hasattr(self.modo_ui, "criar_botao_perfis"):  # voidbr-utils antigo não tem
+                linha.append(self.modo_ui.criar_botao_perfis(self, self.ao_mudar_modo))
+            caixa.append(linha)
+            self.status("")
+
         if aba_inicial in self.indice_aba:
             self.abas.set_current_page(self.indice_aba[aba_inicial])
 
+    def ao_mudar_modo(self, texto):
+        self.status(texto)
+
     # usado pelas abas para avisos na janela (a do SDDM chama janela.status)
     def status(self, texto):
+        if self.label_status is not None:
+            linhas = [t for t in (texto, self.modo_ui.texto_status("Mango")) if t]
+            self.label_status.set_text("\n".join(linhas))
         return False
 
     def aplicar_fonte(self):

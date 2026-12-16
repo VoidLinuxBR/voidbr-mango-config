@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-tweaks\n"
-"POT-Creation-Date: 2026-12-15 12:55-0400\n"
-"PO-Revision-Date: 2026-12-15 12:55-0400\n"
+"POT-Creation-Date: 2026-12-15 23:39-0400\n"
+"PO-Revision-Date: 2026-12-15 23:39-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: ko <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: ko\n"
@@ -14,90 +14,618 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=1; plural=0;\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:172
-msgid "Diminuir a fonte (Ctrl -)"
-msgstr "글꼴 작게 (Ctrl -)"
+#: usr/local/bin/voidbr-mango-tweaks:158
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR 아일랜드 (떠 있는 형태, 둥근 모서리)"
 
-#: usr/local/bin/voidbr-mango-tweaks:173
-msgid "Tamanho normal (Ctrl 0)"
-msgstr "기본 크기 (Ctrl 0)"
+#: usr/local/bin/voidbr-mango-tweaks:159
+msgid "Inteira (de ponta a ponta, colada na borda)"
+msgstr "전체 너비 (끝에서 끝까지, 가장자리에 붙음)"
 
-#: usr/local/bin/voidbr-mango-tweaks:174
-msgid "Aumentar a fonte (Ctrl +)"
-msgstr "글꼴 크게 (Ctrl +)"
+#: usr/local/bin/voidbr-mango-tweaks:160
+msgid "Em cima"
+msgstr "위"
 
-#: usr/local/bin/voidbr-mango-tweaks:182
-msgid "ℹ️ Sobre / Créditos"
-msgstr "ℹ️ 정보 / 만든 사람"
+#: usr/local/bin/voidbr-mango-tweaks:160
+msgid "Embaixo"
+msgstr "아래"
 
-#: usr/local/bin/voidbr-mango-tweaks:208
-msgid "Idioma, teclado, fuso horário e tela de login"
-msgstr "언어, 키보드, 시간대, 로그인 화면"
+#: usr/local/bin/voidbr-mango-tweaks:164
+msgid "Título da janela"
+msgstr "창 제목"
 
-#: usr/local/bin/voidbr-mango-tweaks:226
-msgid "🌐 Idioma e região"
-msgstr "🌐 언어 및 지역"
+#: usr/local/bin/voidbr-mango-tweaks:164
+msgid "nome da janela em foco"
+msgstr "포커스된 창의 이름"
 
-#: usr/local/bin/voidbr-mango-tweaks:227
-msgid "🔐 Tela de login"
-msgstr "🔐 로그인 화면"
+#: usr/local/bin/voidbr-mango-tweaks:165
+msgid "Relógio e calendário"
+msgstr "시계와 달력"
 
-#: usr/local/bin/voidbr-mango-tweaks:232
-#, python-format
-msgid "aba %s desligada: falta o pacote %s"
-msgstr "탭 %s 꺼짐: %s 패키지가 없습니다"
+#: usr/local/bin/voidbr-mango-tweaks:166
+msgid "Música tocando"
+msgstr "재생 중인 음악"
 
-#: usr/local/bin/voidbr-mango-tweaks:235
-#, python-format
-msgid "aba %s desligada: %s"
-msgstr "탭 %s 꺼짐: %s"
+#: usr/local/bin/voidbr-mango-tweaks:166
+msgid "controle do player (Spotify, navegador…)"
+msgstr "플레이어 제어(Spotify, 브라우저…)"
 
-#: usr/local/bin/voidbr-mango-tweaks:243
-msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
-msgstr "사용할 수 있는 탭이 없습니다: voidbr-utils와 voidbr-sddm-themes를 설치하세요."
+#: usr/local/bin/voidbr-mango-tweaks:167
+msgid "Volume e microfone"
+msgstr "볼륨과 마이크"
 
-#: usr/local/bin/voidbr-mango-tweaks:262
-msgid "↩️ Padrão VoidBR"
-msgstr "↩️ VoidBR 기본값"
+#: usr/local/bin/voidbr-mango-tweaks:168
+msgid "Bateria"
+msgstr "배터리"
 
-#: usr/local/bin/voidbr-mango-tweaks:263
-msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
-msgstr "Mango, 바, 테마 설정을 VoidBR 기본값으로 되돌립니다(백업 포함)."
+#: usr/local/bin/voidbr-mango-tweaks:168
+msgid "só aparece em notebook"
+msgstr "노트북에서만 보임"
 
-#: usr/local/bin/voidbr-mango-tweaks:279
-msgid "Restaurar o padrão VoidBR?"
-msgstr "VoidBR 기본값으로 되돌릴까요?"
+#: usr/local/bin/voidbr-mango-tweaks:169
+msgid "Notificações"
+msgstr "알림"
 
-#: usr/local/bin/voidbr-mango-tweaks:280
-msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
-msgstr "Mango, 바, 테마, 단축키가 VoidBR 기본값(/etc/skel의 파일)으로 돌아가고, 설정 모드도 VoidBR로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에 보관됩니다."
+#: usr/local/bin/voidbr-mango-tweaks:170
+msgid "Bandeja"
+msgstr "트레이"
 
-#: usr/local/bin/voidbr-mango-tweaks:283
-msgid "Cancelar"
-msgstr "취소"
+#: usr/local/bin/voidbr-mango-tweaks:170
+msgid "rede, Bluetooth, pendrives e apps em segundo plano"
+msgstr "네트워크, 블루투스, USB 드라이브, 백그라운드 앱"
 
-#: usr/local/bin/voidbr-mango-tweaks:283
-msgid "Restaurar"
-msgstr "되돌리기"
+#: usr/local/bin/voidbr-mango-tweaks:415
+msgid "O Mango recusou a configuração e nada foi mudado:\n"
+msgstr "Mango가 설정을 거부하여 아무것도 바꾸지 않았습니다:\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:302
+#: usr/local/bin/voidbr-mango-tweaks:880
+msgid "janelas"
+msgstr "창"
+
+#: usr/local/bin/voidbr-mango-tweaks:880
+msgid "barra"
+msgstr "바"
+
+#: usr/local/bin/voidbr-mango-tweaks:880
+msgid "aparência"
+msgstr "모양"
+
+#: usr/local/bin/voidbr-mango-tweaks:881
+msgid "papel de parede"
+msgstr "배경 화면"
+
+#: usr/local/bin/voidbr-mango-tweaks:881
+msgid "teclado"
+msgstr "키보드"
+
+#: usr/local/bin/voidbr-mango-tweaks:881
+msgid "touchpad"
+msgstr "터치패드"
+
+#: usr/local/bin/voidbr-mango-tweaks:882
+msgid "áreas de trabalho"
+msgstr "작업 공간"
+
+#: usr/local/bin/voidbr-mango-tweaks:893
+msgid "Conferindo e gravando a configuração do Mango…"
+msgstr "Mango 설정을 확인하고 저장하는 중…"
+
+#: usr/local/bin/voidbr-mango-tweaks:897
+msgid "Aparência…"
+msgstr "모양…"
+
+#: usr/local/bin/voidbr-mango-tweaks:908
+msgid "Barra…"
+msgstr "바…"
+
+#: usr/local/bin/voidbr-mango-tweaks:918
+msgid "Papel de parede…"
+msgstr "배경 화면…"
+
+#: usr/local/bin/voidbr-mango-tweaks:922
+msgid "Recarregando o Mango…"
+msgstr "Mango를 다시 불러오는 중…"
+
+#: usr/local/bin/voidbr-mango-tweaks:960
+msgid "Guardando a configuração atual…"
+msgstr "현재 설정을 보관하는 중…"
+
+#: usr/local/bin/voidbr-mango-tweaks:964
+msgid "Voltando ao padrão VoidBR…"
+msgstr "VoidBR 기본값으로 되돌리는 중…"
+
+#: usr/local/bin/voidbr-mango-tweaks:973
 msgid "não foi possível restaurar o padrão VoidBR"
 msgstr "VoidBR 기본값으로 되돌리지 못했습니다"
 
-#: usr/local/bin/voidbr-mango-tweaks:304
-msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
-msgstr "✅ VoidBR 기본값으로 되돌렸습니다. 모두 보려면 로그아웃한 다음 다시 로그인하세요."
+#: usr/local/bin/voidbr-mango-tweaks:996
+msgid "Voltando ao padrão do Mango…"
+msgstr "Mango 기본값으로 되돌리는 중…"
 
-#: usr/local/bin/voidbr-mango-tweaks:349
+#: usr/local/bin/voidbr-mango-tweaks:1018
+#, python-format
+msgid "%s (atual)"
+msgstr "%s (현재)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1060
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "글꼴 작게 (Ctrl -)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1061
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "기본 크기 (Ctrl 0)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1062
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "글꼴 크게 (Ctrl +)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1070
+msgid "📝 Editar o config do Mango"
+msgstr "📝 Mango config 편집"
+
+#: usr/local/bin/voidbr-mango-tweaks:1071
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ 정보 / 만든 사람"
+
+#: usr/local/bin/voidbr-mango-tweaks:1098
+msgid "Janelas, barra em ilha, aparência, papel de parede, teclado, áreas de trabalho, idioma e tela de login"
+msgstr "창, 섬 모양 바, 모양, 배경 화면, 키보드, 작업 공간, 언어 및 로그인 화면"
+
+#: usr/local/bin/voidbr-mango-tweaks:1106
+msgid "🪟 Janelas"
+msgstr "🪟 창"
+
+#: usr/local/bin/voidbr-mango-tweaks:1107
+msgid "🧱 Barra"
+msgstr "🧱 바"
+
+#: usr/local/bin/voidbr-mango-tweaks:1108
+msgid "🎨 Aparência"
+msgstr "🎨 모양"
+
+#: usr/local/bin/voidbr-mango-tweaks:1109
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ 배경 화면"
+
+#: usr/local/bin/voidbr-mango-tweaks:1110
+msgid "⌨️ Teclado e touchpad"
+msgstr "⌨️ 키보드와 터치패드"
+
+#: usr/local/bin/voidbr-mango-tweaks:1111
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ 작업 공간"
+
+#: usr/local/bin/voidbr-mango-tweaks:1132
+msgid "🌐 Idioma e região"
+msgstr "🌐 언어 및 지역"
+
+#: usr/local/bin/voidbr-mango-tweaks:1136
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "언어 및 지역 탭 꺼짐: %s"
+
+#: usr/local/bin/voidbr-mango-tweaks:1148
+msgid "🔐 Tela de login"
+msgstr "🔐 로그인 화면"
+
+#: usr/local/bin/voidbr-mango-tweaks:1153
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "로그인 화면 탭 비활성화: %s"
+
+#: usr/local/bin/voidbr-mango-tweaks:1163
+msgid "🔵 Padrão Mango"
+msgstr "🔵 Mango 기본값"
+
+#: usr/local/bin/voidbr-mango-tweaks:1164
+msgid "Volta o config ao original do Mango (atalhos e janelas do próprio Mango, sem a barra e o visual do VoidBR). Teclado, touchpad e cursor continuam."
+msgstr "config를 Mango 원래 상태로 되돌립니다(Mango 자체의 단축키와 창, VoidBR의 바와 모양 없음). 키보드, 터치패드, 커서는 그대로입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1169
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR 기본값"
+
+#: usr/local/bin/voidbr-mango-tweaks:1170
+msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores."
+msgstr "VoidBR 모양 전체로 돌아갑니다: 섬 모양 바, 단축키, 테마, 색상."
+
+#: usr/local/bin/voidbr-mango-tweaks:1175
+msgid "✅ Aplicar"
+msgstr "✅ 적용"
+
+#: usr/local/bin/voidbr-mango-tweaks:1276
+msgid "Bordas e cantos"
+msgstr "테두리와 모서리"
+
+#: usr/local/bin/voidbr-mango-tweaks:1277
+msgid "Espessura da borda"
+msgstr "테두리 두께"
+
+#: usr/local/bin/voidbr-mango-tweaks:1278
+msgid "Cantos arredondados"
+msgstr "둥근 모서리"
+
+#: usr/local/bin/voidbr-mango-tweaks:1279
+msgid "0 deixa os cantos retos."
+msgstr "0이면 모서리가 직각이 됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1280
+msgid "Esconder a borda com uma janela só"
+msgstr "창이 하나면 테두리 숨기기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1281
+msgid "Sem borda quando a janela ocupa a área sozinha."
+msgstr "창이 작업 공간에 혼자 있으면 테두리가 없습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1282
+msgid "🎨 Cores das bordas e do tema…"
+msgstr "🎨 테두리와 테마 색상…"
+
+#: usr/local/bin/voidbr-mango-tweaks:1286
+msgid "As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, do terminal e das notificações (Super+Shift+T)."
+msgstr "테두리 색상은 바, 터미널, 알림과 같은 VoidBR 색상 테마를 따릅니다(Super+Shift+T)."
+
+#: usr/local/bin/voidbr-mango-tweaks:1288
+msgid "Espaços entre as janelas"
+msgstr "창 사이 간격"
+
+#: usr/local/bin/voidbr-mango-tweaks:1289
+msgid "Entre as janelas"
+msgstr "창 사이"
+
+#: usr/local/bin/voidbr-mango-tweaks:1290
+msgid "Até a borda da tela"
+msgstr "화면 가장자리까지"
+
+#: usr/local/bin/voidbr-mango-tweaks:1291
+msgid "Sem espaço com uma janela só"
+msgstr "창이 하나면 간격 없음"
+
+#: usr/local/bin/voidbr-mango-tweaks:1292
+msgid "A janela sozinha ocupa a tela inteira."
+msgstr "창이 하나면 화면 전체를 씁니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1293
+msgid "Efeitos"
+msgstr "효과"
+
+#: usr/local/bin/voidbr-mango-tweaks:1294
+msgid "Opacidade das janelas sem foco"
+msgstr "포커스가 없는 창의 불투명도"
+
+#: usr/local/bin/voidbr-mango-tweaks:1295
+msgid "Com 100%, todas ficam sólidas."
+msgstr "100%면 모두 불투명합니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1296
+msgid "Sombras"
+msgstr "그림자"
+
+#: usr/local/bin/voidbr-mango-tweaks:1296
+msgid "Sombra nas janelas flutuantes e na barra."
+msgstr "떠 있는 창과 바에 그림자를 넣습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1297
+msgid "Desfoque atrás das janelas transparentes"
+msgstr "투명한 창 뒤 흐림"
+
+#: usr/local/bin/voidbr-mango-tweaks:1298
+msgid "Mais bonito, mas usa mais a placa de vídeo."
+msgstr "더 보기 좋지만 그래픽 카드를 더 많이 사용합니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1299
+msgid "Animações"
+msgstr "애니메이션"
+
+#: usr/local/bin/voidbr-mango-tweaks:1300
+msgid "Janelas e áreas de trabalho deslizam ao abrir e trocar."
+msgstr "창과 작업 공간이 열고 바꿀 때 미끄러지듯 움직입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1301
+msgid "Comportamento"
+msgstr "동작"
+
+#: usr/local/bin/voidbr-mango-tweaks:1302
+msgid "Foco segue o mouse"
+msgstr "포커스가 마우스를 따라감"
+
+#: usr/local/bin/voidbr-mango-tweaks:1303
+msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
+msgstr "클릭하지 않아도 마우스 아래 창이 키보드 입력을 받습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1304
+msgid "Arrumação das janelas (lado a lado, rolagem, grade…): Super+L ou clique no ícone de layout na barra."
+msgstr "창 배치(나란히, 스크롤, 격자…): Super+L 또는 바의 레이아웃 아이콘을 클릭하세요."
+
+#: usr/local/bin/voidbr-mango-tweaks:1309
+msgid "Estilo"
+msgstr "스타일"
+
+#: usr/local/bin/voidbr-mango-tweaks:1310
+msgid "Estilo da barra"
+msgstr "바 스타일"
+
+#: usr/local/bin/voidbr-mango-tweaks:1311
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
+msgstr "VoidBR 섬: 가장자리에서 떨어져 떠 있고 모서리가 둥급니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1313
+msgid "Opacidade do fundo"
+msgstr "배경 불투명도"
+
+#: usr/local/bin/voidbr-mango-tweaks:1314
+msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
+msgstr "100%는 불투명한 배경이고, 낮추면 배경 화면이 비칩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1316
+msgid "Posição e tamanho"
+msgstr "위치와 크기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1317
+msgid "Posição na tela"
+msgstr "화면 위치"
+
+#: usr/local/bin/voidbr-mango-tweaks:1318
+msgid "Altura"
+msgstr "높이"
+
+#: usr/local/bin/voidbr-mango-tweaks:1319
+msgid "Módulos"
+msgstr "모듈"
+
+#: usr/local/bin/voidbr-mango-tweaks:1323
+msgid "O menu, o botão VoidBR, as áreas de trabalho, as ferramentas e o botão de energia ficam sempre na barra."
+msgstr "메뉴, VoidBR 버튼, 작업 공간, 도구, 전원 버튼은 항상 바에 있습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1328
+msgid "Tema dos aplicativos"
+msgstr "앱 테마"
+
+#: usr/local/bin/voidbr-mango-tweaks:1330
+msgid "Tema GTK"
+msgstr "GTK 테마"
+
+#: usr/local/bin/voidbr-mango-tweaks:1331
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
+msgstr "GTK 앱(Thunar, Firefox, 이 앱…)의 모양입니다. xsettingsd를 통해 X11 앱에도 적용되고 nwg-look에도 보입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1333
+msgid "Preferir modo escuro"
+msgstr "어두운 모드 선호"
+
+#: usr/local/bin/voidbr-mango-tweaks:1334
+msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
+msgstr "시스템을 따르는 앱(Firefox…)이 어둡게 열립니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1336
+msgid "Ícones"
+msgstr "아이콘"
+
+#: usr/local/bin/voidbr-mango-tweaks:1337
+msgid "Cursor"
+msgstr "커서"
+
+#: usr/local/bin/voidbr-mango-tweaks:1339
+msgid "Tema do cursor"
+msgstr "커서 테마"
+
+#: usr/local/bin/voidbr-mango-tweaks:1340
+msgid "Tamanho do cursor"
+msgstr "커서 크기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1341
+msgid "Nos apps já abertos o cursor muda no próximo login."
+msgstr "이미 열린 앱에서는 다음 로그인 때 커서가 바뀝니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1342
+msgid "Fonte da interface"
+msgstr "인터페이스 글꼴"
+
+#: usr/local/bin/voidbr-mango-tweaks:1344
+msgid "Fonte"
+msgstr "글꼴"
+
+#: usr/local/bin/voidbr-mango-tweaks:1345
+msgid "Tamanho"
+msgstr "크기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1346
+msgid "Escala e posição dos monitores: botão de telas na barra (ferramentas)."
+msgstr "모니터 배율과 위치: 바의 화면 버튼(도구)."
+
+#: usr/local/bin/voidbr-mango-tweaks:1350
+msgid "Papel de parede"
+msgstr "배경 화면"
+
+#: usr/local/bin/voidbr-mango-tweaks:1352
+msgid "Imagem"
+msgstr "이미지"
+
+#: usr/local/bin/voidbr-mango-tweaks:1353
+msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
+msgstr "voidbr-wallpapers와 ~/.local/share/backgrounds의 이미지."
+
+#: usr/local/bin/voidbr-mango-tweaks:1355
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 다른 이미지 선택…"
+
+#: usr/local/bin/voidbr-mango-tweaks:1359
+msgid "🖼️ Abrir o seletor de papéis (com miniaturas)"
+msgstr "🖼️ 배경 화면 선택기 열기(미리 보기 포함)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1364
+msgid "Vale para todas as áreas de trabalho e todos os monitores. Com o tema de cores \"Wallpaper (automático)\", as cores acompanham a imagem."
+msgstr "모든 작업 공간과 모든 모니터에 적용됩니다. \"Wallpaper (automático)\" 색상 테마에서는 색상이 이미지를 따라갑니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1369
+msgid "Teclado"
+msgstr "키보드"
+
+#: usr/local/bin/voidbr-mango-tweaks:1370
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ 키보드 배열은 시스템 설정으로, 터미널과 로그인 화면과 같습니다. 🌐 언어 및 지역 탭에서 바꾸세요."
+
+#: usr/local/bin/voidbr-mango-tweaks:1372
+msgid "Num Lock ligado ao entrar"
+msgstr "로그인 시 Num Lock 켜기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1372
+msgid "Vale no próximo login."
+msgstr "다음 로그인부터 적용됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1373
+msgid "Velocidade de repetição"
+msgstr "반복 속도"
+
+#: usr/local/bin/voidbr-mango-tweaks:1374
+msgid "Quantas vezes por segundo a tecla segurada se repete."
+msgstr "누르고 있는 키가 1초에 반복되는 횟수입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1375
+msgid "Espera antes de repetir"
+msgstr "반복 전 대기 시간"
+
+#: usr/local/bin/voidbr-mango-tweaks:1376
+msgid "Touchpad"
+msgstr "터치패드"
+
+#: usr/local/bin/voidbr-mango-tweaks:1377
+msgid "Toque para clicar"
+msgstr "탭하여 클릭"
+
+#: usr/local/bin/voidbr-mango-tweaks:1378 usr/local/bin/voidbr-mango-tweaks:1385
+msgid "Rolagem natural"
+msgstr "자연스러운 스크롤"
+
+#: usr/local/bin/voidbr-mango-tweaks:1379
+msgid "O conteúdo acompanha os dedos, como no celular."
+msgstr "휴대폰처럼 내용이 손가락을 따라 움직입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1380
+msgid "Desligar enquanto digita"
+msgstr "입력 중에는 끄기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1381
+msgid "Evita clique sem querer com a palma da mão."
+msgstr "손바닥으로 잘못 클릭하는 것을 막습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1382 usr/local/bin/voidbr-mango-tweaks:1386
+msgid "Velocidade do ponteiro"
+msgstr "포인터 속도"
+
+#: usr/local/bin/voidbr-mango-tweaks:1383 usr/local/bin/voidbr-mango-tweaks:1387
+msgid "0 é o padrão."
+msgstr "0이 기본값입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1384
+msgid "Mouse"
+msgstr "마우스"
+
+#: usr/local/bin/voidbr-mango-tweaks:1388
+msgid "Touchpad e mouse: algumas opções só valem no próximo login."
+msgstr "터치패드와 마우스: 일부 옵션은 다음 로그인부터 적용됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1392
+msgid "Áreas de trabalho"
+msgstr "작업 공간"
+
+#: usr/local/bin/voidbr-mango-tweaks:1393
+msgid "Quantidade de áreas"
+msgstr "작업 공간 수"
+
+#: usr/local/bin/voidbr-mango-tweaks:1394
+msgid "A barra mostra as áreas em uso e a atual; o botão + abre a próxima livre."
+msgstr "바에는 사용 중인 작업 공간과 현재 작업 공간이 표시됩니다. + 버튼은 다음 빈 작업 공간을 엽니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1396
+msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "Super+1…9는 작업 공간으로 이동하고, Super+Shift+1…9는 창을 함께 옮깁니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1486
+msgid "✔ Configuração atual carregada."
+msgstr "✔ 현재 설정을 불러왔습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1487
+msgid " — o Mango não está rodando: as mudanças valem no próximo login."
+msgstr " — Mango가 실행 중이 아닙니다: 변경 사항은 다음 로그인부터 적용됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1529
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ 바뀐 것이 없습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1532
+#, python-format
+msgid "✅ Aplicado: %s. As janelas continuam abertas."
+msgstr "✅ 적용됨: %s. 창은 그대로 열려 있습니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1537
+msgid "Restaurar o padrão VoidBR?"
+msgstr "VoidBR 기본값으로 되돌릴까요?"
+
+#: usr/local/bin/voidbr-mango-tweaks:1538
+msgid "Mango, barra, tema, atalhos e cores voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais também ficam em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, 바, 테마, 단축키, 색상이 VoidBR 기본값(/etc/skel 파일)으로 돌아가고 설정 모드도 VoidBR로 돌아갑니다. 현재 파일은 ~/.voidbr-skel-backup-<날짜>에도 보관됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1542
+msgid "Restaurar o padrão do Mango?"
+msgstr "Mango 기본값으로 되돌릴까요?"
+
+#: usr/local/bin/voidbr-mango-tweaks:1543
+msgid "O config volta ao original do Mango: atalhos e janelas do próprio Mango, sem a barra e o visual do VoidBR. Teclado, touchpad e cursor continuam."
+msgstr "config가 Mango 원래 상태로 돌아갑니다: Mango 자체의 단축키와 창이며, VoidBR의 바와 모양은 없습니다. 키보드, 터치패드, 커서는 그대로입니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1545
+#, python-format
+msgid "A configuração atual fica guardada em %s."
+msgstr "현재 설정은 %s에 보관됩니다."
+
+#: usr/local/bin/voidbr-mango-tweaks:1546
+msgid "Cancelar"
+msgstr "취소"
+
+#: usr/local/bin/voidbr-mango-tweaks:1546
+msgid "Restaurar"
+msgstr "되돌리기"
+
+#: usr/local/bin/voidbr-mango-tweaks:1581
+#, python-format
+msgid "✅ Padrão %s restaurado. Backup em %s."
+msgstr "✅ %s 기본값으로 되돌렸습니다. 백업: %s."
+
+#: usr/local/bin/voidbr-mango-tweaks:1585
+msgid "Imagem do papel de parede"
+msgstr "배경 화면 이미지"
+
+#: usr/local/bin/voidbr-mango-tweaks:1587
+msgid "Imagens"
+msgstr "이미지"
+
+#: usr/local/bin/voidbr-mango-tweaks:1612
+#, python-format
+msgid "⚠️ Não foi possível abrir: %s"
+msgstr "⚠️ 열 수 없습니다: %s"
+
+#: usr/local/bin/voidbr-mango-tweaks:1655
 msgid ""
-"Ajustes do VoidBR no Mango:\n"
-"idioma, teclado, fuso horário\n"
-"e tela de login."
+"Ajustes do Mango do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
 msgstr ""
-"Mango용 VoidBR 설정:\n"
-"언어, 키보드, 시간대\n"
-"그리고 로그인 화면."
+"VoidBR의 Mango 설정:\n"
+"창, 섬 모양 바, 모양,\n"
+"배경 화면, 키보드, 작업 공간,\n"
+"언어 및 로그인 화면."
 
-#: usr/local/bin/voidbr-mango-tweaks:378
-msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
-msgstr "사용법: voidbr-mango-tweaks [--aba regiao|login]"
+#: usr/local/bin/voidbr-mango-tweaks:1684
+msgid ""
+"Uso: voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-mango]"
+msgstr ""
+"사용법: voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                             [--padrao-voidbr | --padrao-mango]"
+
+#: usr/local/bin/voidbr-mango-tweaks:1697
+#, python-format
+msgid "Padrão restaurado. Backup em %s"
+msgstr "기본값으로 되돌렸습니다. 백업: %s"

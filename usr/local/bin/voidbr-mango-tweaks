@@ -3,7 +3,7 @@
 #
 #   voidbr-mango-tweaks
 #   Created: qui 10 dez 2026 23:55:00 -04
-#   Altered: ter 15 dez 2026 12:58:39 -04
+#   Altered: ter 15 dez 2026 23:50:18 -04
 #
 #   Copyright (c) 2026, Vilmar Catafesta <vcatafesta@gmail.com>
 #   Copyright (c) 2026, VoidLinuxBR Team
@@ -25,6 +25,15 @@
 #   - v1.2 (2026-12-15): Botão "↩️ Padrão VoidBR" (voidbr-modo voidbr): volta a
 #     configuração do /etc/skel, com backup em ~/.voidbr-skel-backup-<data>, e o
 #     modo de configuração volta a ser VoidBR (saída do modo Usuário).
+#   - v2.0 (2026-12-16): As mesmas abas dos outros voidbr-*-tweaks: Janelas
+#     (bordas, cantos, espaços, foco, transparência, sombras, desfoque,
+#     animações e cores pelo voidbr-theme), Barra (Waybar em ilha ou inteira,
+#     posição, altura, transparência e módulos), Aparência (GTK, ícones,
+#     cursor, fonte), Papel de parede, Teclado e touchpad e Áreas de trabalho.
+#     Botões ✅ Aplicar e 🔵 Padrão Mango. Os ajustes vão num arquivo próprio,
+#     ~/.config/mango/voidbr-tweaks.conf, lido no fim do config.conf; antes de
+#     recarregar o Mango confere a configuração (mango -p) e desfaz se houver
+#     erro.
 #
 #   Redistribution and use in source and binary forms, with or without
 #   modification, are permitted provided that the following conditions
@@ -47,23 +56,44 @@
 #   THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 ##############################################################################
 """
-VoidBR Mango Tweaks - ajustes do VoidBR no Mango: idioma, teclado, fuso
-horário e tela de login, sem abrir arquivo de configuração.
+VoidBR Mango Tweaks - ajustes do Mango do VoidBR (janelas, barra em ilha,
+aparência, papel de parede, teclado/touchpad, áreas de trabalho, idioma e
+tela de login) sem abrir arquivo de configuração.
 
 Requer: PyGObject (GTK4).
     sudo xbps-install -S python3-gobject gtk4
 
-As abas vêm de módulos compartilhados com os outros voidbr-*-tweaks:
-    /usr/lib/voidbr/voidbr_regiao_aba.py   (voidbr-utils)
-    /usr/lib/voidbr/voidbr_sddm_aba.py     (voidbr-sddm-themes)
+Como aplica:
+    O app não reescreve o ~/.config/mango/config.conf: grava os ajustes num
+    arquivo próprio, ~/.config/mango/voidbr-tweaks.conf, lido no fim do
+    config.conf (source_optional) e que vale por cima dele. Antes de recarregar,
+    confere a configuração com "mango -p"; se houver erro, volta o arquivo
+    anterior. Depois "mmsg -d reload_config" relê tudo sem fechar as janelas. A
+    Waybar relê config e estilo com SIGUSR2. Tema GTK, ícones, cursor e fonte vão
+    para o gsettings (apps GTK em Wayland), para o nwg-look e para o xsettingsd
+    (apps X11). As cores das bordas vêm do tema de cores do VoidBR (voidbr-theme).
 
-O app só guarda a fonte dele mesmo em ~/.config/voidbr/mango-tweaks.json.
+O que o app altera (sempre no usuário atual):
+    ~/.config/mango/voidbr-tweaks.conf    janelas, teclado, touchpad, áreas, cursor
+    ~/.config/mango/config.conf           só garante a linha "source_optional" no fim
+    ~/.config/waybar/config               posição, altura, margem e módulos
+    ~/.config/waybar/style.css            bloco "voidbr-mango-tweaks" (ilha)
+    ~/.local/share/backgrounds/current.png   papel de parede (voidbr-wallpaper-picker)
+    ~/.config/xsettingsd/xsettingsd.conf  tema para apps X11
+    ~/.local/share/nwg-look/gsettings     tema que o nwg-look mostra
+    ~/.config/voidbr/mango-tweaks.json    fonte do app
 """
 
+import copy
+import datetime
 import gettext
+import glob
 import json
 import os
 import re
+import shutil
+import signal
+import subprocess
 import sys
 import threading
 
@@ -78,16 +108,79 @@ gettext.bindtextdomain("voidbr-mango-tweaks", "/usr/share/locale")
 gettext.textdomain("voidbr-mango-tweaks")
 _ = gettext.gettext
 
-VERSAO = "1.2"
+VERSAO = "2.0"
 APP_ID = "org.voidbr.MangoTweaks"
-MODULOS = "/usr/lib/voidbr"
+MODULOS_PY = "/usr/lib/voidbr"
 
 HOME = os.path.expanduser("~")
 CONFIG = os.environ.get("XDG_CONFIG_HOME") or os.path.join(HOME, ".config")
+DADOS = os.environ.get("XDG_DATA_HOME") or os.path.join(HOME, ".local", "share")
+SKEL = "/etc/skel/.config"
+SKEL_DADOS = "/etc/skel/.local/share"
+
+MANGO_DIR = os.path.join(CONFIG, "mango")
+MANGO_CONF = os.path.join(MANGO_DIR, "config.conf")
+TWEAKS_CONF = os.path.join(MANGO_DIR, "voidbr-tweaks.conf")
+SOURCE = "source_optional=~/.config/mango/voidbr-tweaks.conf"
+SOURCE_TECLADO = "source_optional=~/.config/mango/keyboard.conf"
+# pastas do usuário no idioma da sessão: primeiro as pastas, depois os favoritos do Thunar
+EXEC_PASTAS = "exec_once=sh -c 'xdg-user-dirs-update; xdg-user-dirs-gtk-update'"
+MANGO_ORIGINAL = "/etc/mango/config.conf"
+WAYBAR_DIR = os.path.join(CONFIG, "waybar")
+WAYBAR_CSS = os.path.join(WAYBAR_DIR, "style.css")
+XSETTINGSD = os.path.join(CONFIG, "xsettingsd", "xsettingsd.conf")
+NWG_LOOK = os.path.join(DADOS, "nwg-look", "gsettings")
 PREFS_APP = os.path.join(CONFIG, "voidbr", "mango-tweaks.json")
+BACKUP_DIR = os.path.join(CONFIG, "voidbr", "mango-tweaks-backup")
 ESCALA_MIN, ESCALA_MAX = 0.7, 2.0
 
-# o mesmo visual (Tokyo Night) dos outros voidbr-*-tweaks
+PAPEL_ATUAL = os.path.join(DADOS, "backgrounds", "current.png")
+PAPEL_PASTAS = ["/usr/share/backgrounds/mango", "/usr/share/backgrounds/voidbr",
+                os.path.join(DADOS, "backgrounds")]
+PAPEL_EXT = (".avif", ".jpg", ".jpeg", ".png", ".webp", ".jxl", ".svg")
+
+PASTAS_TEMAS = ["/usr/share/themes", os.path.join(HOME, ".themes"),
+                os.path.join(DADOS, "themes")]
+PASTAS_ICONES = ["/usr/share/icons", os.path.join(HOME, ".icons"),
+                 os.path.join(DADOS, "icons")]
+
+# padrão VoidBR (o mesmo do nwg-look/gsettings do skel)
+VOIDBR_APARENCIA = {
+    "gtk": "Tokyonight-Dark-Theme",
+    "icones": "Tokyonight-Dark-Icons",
+    "cursor": "Bibata-Modern-Ice",
+    "cursor_tam": 24,
+    "fonte_ui": "Sans",
+    "fonte_ui_tam": 10,
+    "escuro": True,
+}
+
+ESTILOS = [("ilha", _("Ilha VoidBR (flutuante, cantos arredondados)")),
+           ("inteira", _("Inteira (de ponta a ponta, colada na borda)"))]
+POSICOES = [("top", _("Em cima")), ("bottom", _("Embaixo"))]
+
+# módulos da Waybar: (nome, seção padrão, título, dica)
+MODULOS = [
+    ("custom/window", "modules-left", _("Título da janela"), _("nome da janela em foco")),
+    ("clock", "modules-center", _("Relógio e calendário"), None),
+    ("mpris", "modules-right", _("Música tocando"), _("controle do player (Spotify, navegador…)")),
+    ("wireplumber", "modules-right", _("Volume e microfone"), None),
+    ("upower", "modules-right", _("Bateria"), _("só aparece em notebook")),
+    ("custom/notification", "modules-right", _("Notificações"), None),
+    ("tray", "modules-right", _("Bandeja"), _("rede, Bluetooth, pendrives e apps em segundo plano")),
+]
+# ordem de cada seção no padrão VoidBR (para devolver um módulo ao lugar certo)
+ORDEM = {
+    "modules-left": ["custom/menu", "custom/about", "group/tags", "custom/layout", "custom/window"],
+    "modules-center": ["clock"],
+    "modules-right": ["custom/recording", "mpris", "privacy", "group/tools", "wireplumber",
+                      "group/system", "upower", "group/indicators", "custom/notification", "tray",
+                      "custom/power"],
+}
+
+CSS_INICIO = "/* voidbr-mango-tweaks: início (gerado pelo app; edite pelo VoidBR Mango Tweaks) */"
+CSS_FIM = "/* voidbr-mango-tweaks: fim */"
+
 CSS = """
 window { background-color: #1e1f29; }
 label { color: #f1f1f1; }
@@ -100,14 +193,12 @@ label { color: #f1f1f1; }
 .conteudo button.botao-verde, .botao-verde { background: linear-gradient(180deg, #34d399, #059669); color: white;
     font-weight: bold; border-radius: 10px; padding: 10px 14px; }
 .conteudo button.botao-verde:hover, .botao-verde:hover { background: #34d399; }
-.conteudo button.botao-verde:disabled, .botao-verde:disabled { background: #2a4a3f; color: #8a8fa8; }
-.conteudo button.botao-azul, .botao-azul { background: linear-gradient(180deg, #60a5fa, #2563eb); color: white;
-    font-weight: bold; border-radius: 10px; padding: 10px 14px; }
-.conteudo button.botao-azul:hover, .botao-azul:hover { background: #60a5fa; }
 .conteudo button.botao-laranja, .botao-laranja { background: linear-gradient(180deg, #fbbf24, #d97706); color: white;
     font-weight: bold; border-radius: 10px; padding: 10px 14px; }
 .conteudo button.botao-laranja:hover, .botao-laranja:hover { background: #fbbf24; }
-.conteudo button.botao-laranja:disabled, .botao-laranja:disabled { background: #4a3f2a; color: #8a8fa8; }
+.conteudo button.botao-azul, .botao-azul { background: linear-gradient(180deg, #60a5fa, #2563eb); color: white;
+    font-weight: bold; border-radius: 10px; padding: 10px 14px; }
+.conteudo button.botao-azul:hover, .botao-azul:hover { background: #60a5fa; }
 .caixa-status { background-color: #2a2b3a; border-radius: 10px; padding: 8px; }
 .cabecalho-app { background-color: #1a1b26; color: #f1f1f1; }
 .botao-fonte { font-weight: bold; padding: 2px 10px; min-height: 24px; background: #3b3d52;
@@ -120,12 +211,17 @@ notebook > header tab label { color: #a9b1d6; }
 notebook > header tab:checked label { color: #ffffff; }
 .conteudo button { background: #3b3d52; color: #f1f1f1; border: 1px solid #4b4e66; }
 .conteudo button label { color: #f1f1f1; }
+.conteudo entry { background: #1a1b26; color: #f1f1f1; }
 popover contents, popover arrow { background-color: #2a2b3a; }
 window.dialog button, window.messagedialog button { background: #3b3d52; border: 1px solid #4b4e66; }
 window.dialog button label, window.messagedialog button label { color: #f1f1f1; }
 window.dialog button:hover, window.messagedialog button:hover { background: #4b4e66; }
 """
 
+
+# ---------------------------------------------------------------------------
+#   preferências do próprio app e arquivos
+# ---------------------------------------------------------------------------
 
 def ler_prefs_app():
     try:
@@ -145,10 +241,802 @@ def gravar_prefs_app(**valores):
         f.write("\n")
 
 
+def ler_texto(caminho, padrao=""):
+    try:
+        with open(caminho, encoding="utf-8") as f:
+            return f.read()
+    except OSError:
+        return padrao
+
+
+def gravar_texto(caminho, texto):
+    """Grava num .tmp e renomeia: quem estiver lendo nunca vê o arquivo pela metade."""
+    os.makedirs(os.path.dirname(caminho), exist_ok=True)
+    tmp = caminho + ".tmp"
+    with open(tmp, "w", encoding="utf-8") as f:
+        f.write(texto)
+    os.replace(tmp, caminho)
+
+
+def garantir_do_skel(caminho, relativo, base=SKEL):
+    """Usuário sem o arquivo (skel não copiado): parte do padrão VoidBR."""
+    if not os.path.exists(caminho):
+        origem = os.path.join(base, relativo)
+        if os.path.exists(origem):
+            os.makedirs(os.path.dirname(caminho), exist_ok=True)
+            shutil.copy2(origem, caminho)
+
+
+def sim(v):
+    return str(v).strip().lower() in ("yes", "true", "on", "1", "enabled")
+
+
+def num(texto, padrao):
+    try:
+        return int(float(texto))
+    except (TypeError, ValueError):
+        return padrao
+
+
+# ---------------------------------------------------------------------------
+#   config do Mango: leitura (o valor que vale é o último lido, como no Mango)
+# ---------------------------------------------------------------------------
+
+def _expandir(caminho):
+    return os.path.expanduser(os.path.expandvars(caminho))
+
+
+def mango_ler(caminho=None, estado=None, profundidade=0):
+    """Lê o config.conf (e os source) e devolve {chave: valor}; o último vale."""
+    if estado is None:
+        estado = {}
+        caminho = caminho or MANGO_CONF
+    if profundidade > 6:
+        return estado
+    for bruta in ler_texto(caminho).splitlines():
+        linha = bruta.strip()
+        if not linha or linha.startswith("#") or "=" not in linha:
+            continue
+        chave, valor = [p.strip() for p in linha.split("=", 1)]
+        if chave in ("source", "source_optional"):
+            alvo = _expandir(valor)
+            if not os.path.isabs(alvo):
+                alvo = os.path.join(os.path.dirname(caminho), alvo)
+            for arq in sorted(glob.glob(alvo)):
+                mango_ler(arq, estado, profundidade + 1)
+        elif chave not in ("bind", "mousebind", "axisbind", "gesturebind", "exec", "exec_once",
+                           "window_rule", "layer_rule", "tag_rule", "monitor_rule", "env"):
+            estado[chave] = valor
+    return estado
+
+
+# ---------------------------------------------------------------------------
+#   config do Mango: escrita (arquivo próprio + source no fim do config)
+# ---------------------------------------------------------------------------
+
+def mango_garantir_source(conf=None):
+    """O config.conf precisa ler o voidbr-tweaks.conf no fim (é o que deixa os
+    ajustes valerem por cima)."""
+    garantir_do_skel(MANGO_CONF, "mango/config.conf")
+    texto = ler_texto(MANGO_CONF)
+    tem = any(re.match(r"^\s*source(_optional)?\s*=\s*(~|\$HOME|" + re.escape(HOME) +
+                       r")/\.config/mango/voidbr-tweaks\.conf\s*$", linha)
+              for linha in texto.splitlines())
+    if not tem:
+        texto = (texto.rstrip("\n") + "\n\n# Ajustes do VoidBR Mango Tweaks (por último, valem "
+                 "por cima do resto)\n" + SOURCE + "\n")
+        gravar_texto(MANGO_CONF, texto)
+
+
+def _sn(v):
+    return "1" if v else "0"
+
+
+def tweaks_texto(v, secoes):
+    """Monta o voidbr-tweaks.conf só com as seções pedidas."""
+    l = ["# voidbr-mango-tweaks: gerado pelo VoidBR Mango Tweaks — edite pelo app.",
+         "# Lido no fim do ~/.config/mango/config.conf (source_optional) e vale por cima dele.",
+         ""]
+    if "janelas" in secoes:
+        l += ["## Janelas",
+              f"border_px={v['borda_px']}",
+              f"border_radius={v['cantos']}",
+              f"gap_inner_horizontal={v['gaps_inner']}",
+              f"gap_inner_vertical={v['gaps_inner']}",
+              f"gap_outer_horizontal={v['gaps_outer']}",
+              f"gap_outer_vertical={v['gaps_outer']}",
+              f"smart_gaps={_sn(v['smart_gaps'])}",
+              f"no_border_when_single={_sn(v['smart_borders'])}",
+              f"sloppy_focus={_sn(v['foco_mouse'])}",
+              f"unfocused_opacity={v['opacidade_jan'] / 100:.2f}",
+              f"shadows={_sn(v['sombras'])}",
+              f"blur={_sn(v['desfoque'])}",
+              f"animations={_sn(v['animacoes'])}", ""]
+    if "areas" in secoes:
+        l += ["## Áreas de trabalho", f"tag_num={v['areas_num']}", ""]
+    if "aparencia" in secoes:
+        l += ["## Cursor", f"cursor_theme={v['cursor']}", f"cursor_size={v['cursor_tam']}", ""]
+    if "teclado" in secoes:
+        # o layout é do sistema (/etc/rc.conf): vem do keyboard.conf, gerado pelo
+        # voidbr-session-start; aqui só o resto do teclado
+        l += ["## Teclado (layout: aba Idioma e região)",
+              f"numlock_on={_sn(v['numlock'])}",
+              f"repeat_rate={v['repeticao']}",
+              f"repeat_delay={v['atraso']}", ""]
+    if "touchpad" in secoes:
+        l += ["## Touchpad e mouse",
+              f"tap_to_click={_sn(v['toque'])}",
+              f"trackpad_natural_scrolling={_sn(v['natural'])}",
+              f"trackpad_disable_while_typing={_sn(v['digitando'])}",
+              f"trackpad_accel_speed={v['velocidade']:.1f}",
+              f"mouse_natural_scrolling={_sn(v['natural_mouse'])}",
+              f"mouse_accel_speed={v['velocidade_mouse']:.1f}", ""]
+    return "\n".join(l).rstrip("\n") + "\n"
+
+
+TODAS = ("janelas", "areas", "aparencia", "teclado", "touchpad")
+
+
+def mango_validar():
+    """None se o arquivo do app está certo; senão, o erro que o Mango apontou nele.
+    "mango -p" confere o config inteiro sem abrir a tela; só os erros do
+    voidbr-tweaks.conf contam (um erro antigo no config do usuário não trava o app).
+    O mango -p sai com sucesso mesmo com erro num arquivo lido por source: o que
+    vale são as linhas [ERROR] seguidas do arquivo. Se o mango -p nem rodar, não
+    bloqueia."""
+    if not shutil.which("mango"):
+        return None
+    try:
+        r = subprocess.run(["mango", "-p", "-c", MANGO_CONF], capture_output=True, text=True,
+                           timeout=30)
+    except (OSError, subprocess.TimeoutExpired):
+        return None
+    saida = re.sub(r"\x1b\[[0-9;]*m", "", r.stdout + r.stderr)
+    erros, ultimo = [], ""
+    for linha in saida.splitlines():
+        if "[ERROR]" in linha:
+            ultimo = linha.split("[ERROR]:", 1)[-1].strip()
+        elif TWEAKS_CONF in linha or "voidbr-tweaks.conf" in linha:
+            erros.append(ultimo or linha.strip())
+    return "\n".join(erros[-4:]) or None
+
+
+def tweaks_gravar(v, secoes=TODAS):
+    """Grava o arquivo, confere com mango -p e desfaz se o Mango reclamar."""
+    mango_garantir_source()
+    antigo = ler_texto(TWEAKS_CONF, None)
+    gravar_texto(TWEAKS_CONF, tweaks_texto(v, secoes))
+    erro = mango_validar()
+    if erro:
+        if antigo is None:
+            os.remove(TWEAKS_CONF)
+        else:
+            gravar_texto(TWEAKS_CONF, antigo)
+        raise RuntimeError(_("O Mango recusou a configuração e nada foi mudado:\n") + erro)
+
+
+# ---------------------------------------------------------------------------
+#   Waybar
+# ---------------------------------------------------------------------------
+
+def waybar_config():
+    for nome in ("config", "config.jsonc"):
+        c = os.path.join(WAYBAR_DIR, nome)
+        if os.path.exists(c):
+            return c
+    c = os.path.join(WAYBAR_DIR, "config")
+    garantir_do_skel(c, "waybar/config")
+    return c
+
+
+def sem_comentarios(texto):
+    """Tira // e /* */ do JSONC sem mexer no que está dentro de aspas."""
+    saida, i, n = [], 0, len(texto)
+    while i < n:
+        c = texto[i]
+        if c == '"':
+            j = i + 1
+            while j < n and texto[j] != '"':
+                j += 2 if texto[j] == "\\" else 1
+            saida.append(texto[i:j + 1])
+            i = j + 1
+        elif texto.startswith("//", i):
+            while i < n and texto[i] != "\n":
+                i += 1
+        elif texto.startswith("/*", i):
+            fim = texto.find("*/", i + 2)
+            i = n if fim < 0 else fim + 2
+        else:
+            saida.append(c)
+            i += 1
+    # vírgula sobrando antes de } ou ] (aceita pela Waybar, não pelo json)
+    return re.sub(r",(\s*[}\]])", r"\1", "".join(saida))
+
+
+def waybar_ler():
+    caminho = waybar_config()
+    try:
+        dados = json.loads(sem_comentarios(ler_texto(caminho, "{}")))
+    except ValueError:
+        dados = {}
+    if isinstance(dados, list):  # várias barras: o app ajusta a primeira
+        dados = dados[0] if dados else {}
+    return dados
+
+
+def _pular(texto, i):
+    """Índice depois de uma string, comentário ou caractere comum em i."""
+    if texto[i] == '"':
+        j = i + 1
+        while j < len(texto) and texto[j] != '"':
+            j += 2 if texto[j] == "\\" else 1
+        return j + 1
+    if texto.startswith("//", i):
+        fim = texto.find("\n", i)
+        return len(texto) if fim < 0 else fim
+    if texto.startswith("/*", i):
+        fim = texto.find("*/", i + 2)
+        return len(texto) if fim < 0 else fim + 2
+    return i + 1
+
+
+def _fim_valor(texto, i):
+    """Fim do valor JSON que começa em i (string, número, lista ou objeto)."""
+    if texto[i] == '"':
+        return _pular(texto, i)
+    if texto[i] in "[{":
+        nivel = 0
+        while i < len(texto):
+            c = texto[i]
+            if c in "[{":
+                nivel += 1
+            elif c in "]}":
+                nivel -= 1
+                if nivel == 0:
+                    return i + 1
+            i = _pular(texto, i)
+        return i
+    m = re.compile(r"[^,\s}\]/]+").match(texto, i)
+    return m.end() if m else i
+
+
+def _chaves_topo(texto):
+    """{chave: (início, fim) do valor} no primeiro objeto da config, e onde ele abre."""
+    achadas, nivel, abre, i = {}, 0, None, 0
+    alvo = None
+    while i < len(texto):
+        c = texto[i]
+        if c in "[{":
+            nivel += 1
+            if alvo is None and c == "{":
+                alvo, abre = nivel, i  # {…} solto ou o primeiro de [{…}, …]
+            i += 1
+        elif c in "]}":
+            if nivel == alvo:
+                break
+            nivel -= 1
+            i += 1
+        elif c == '"' and nivel == alvo:
+            fim = _pular(texto, i)
+            m = re.compile(r"\s*:\s*").match(texto, fim)
+            if m:
+                chave = json.loads(texto[i:fim])
+                ini = m.end()
+                achadas.setdefault(chave, (ini, _fim_valor(texto, ini)))
+                i = achadas[chave][1]
+            else:
+                i = fim
+        else:
+            i = _pular(texto, i)
+    return achadas, abre
+
+
+def _formatar(valor, antigo, recuo):
+    """Lista/objeto em várias linhas se já estava assim; o resto numa linha só."""
+    if isinstance(valor, (list, dict)) and valor and "\n" in antigo:
+        return json.dumps(valor, indent=2, ensure_ascii=False).replace("\n", "\n" + recuo)
+    return json.dumps(valor, ensure_ascii=False)
+
+
+def waybar_gravar(mudancas):
+    """Troca só os valores pedidos no texto do arquivo: comentários, ordem e o
+    resto da config do usuário ficam como estão."""
+    caminho = waybar_config()
+    texto = ler_texto(caminho, "{}\n")
+    for chave, valor in mudancas.items():
+        achadas, abre = _chaves_topo(texto)
+        if chave in achadas:
+            ini, fim = achadas[chave]
+            inicio_linha = texto.rfind("\n", 0, ini) + 1
+            recuo = re.match(r"\s*", texto[inicio_linha:]).group(0)
+            texto = texto[:ini] + _formatar(valor, texto[ini:fim], recuo) + texto[fim:]
+        elif abre is not None:  # chave nova: entra logo depois do "{", no recuo das outras
+            m = re.compile(r"[ \t]*\n([ \t]+)").match(texto, abre + 1)
+            recuo = m.group(1) if m else "  "
+            novo = f'\n{recuo}"{chave}": {json.dumps(valor, ensure_ascii=False)},'
+            texto = texto[:abre + 1] + novo + texto[abre + 1:]
+    gravar_texto(caminho, texto)
+
+
+def modulos_ativos(dados):
+    ativos = set()
+    for secao in ORDEM:
+        ativos.update(dados.get(secao, []))
+    return {m: (m in ativos) for m, *_r in MODULOS}
+
+
+def modulos_aplicar(dados, escolha):
+    for nome, secao, *_r in MODULOS:
+        ligado = escolha.get(nome)
+        presente = [s for s in ORDEM if nome in dados.get(s, [])]
+        if not ligado:
+            for s in presente:
+                dados[s] = [m for m in dados[s] if m != nome]
+        elif not presente:
+            lista = list(dados.get(secao, []))
+            ordem = ORDEM[secao]
+            # entra logo depois do último vizinho que vem antes dele no padrão VoidBR
+            pos = 0
+            for i, m in enumerate(lista):
+                if m in ordem and ordem.index(m) < ordem.index(nome):
+                    pos = i + 1
+            lista.insert(pos, nome)
+            dados[secao] = lista
+
+
+def css_bloco(estilo, posicao, opacidade):
+    """Estilo da barra por cima do style.css; as cores continuam as do tema (@bg2…)."""
+    a = max(0.3, min(1.0, opacidade / 100))
+    fundo = f"linear-gradient(to top, alpha(@bg2, {a:.2f}), alpha(@bg3, {a:.2f}))"
+    if estilo == "ilha":
+        corpo = (f"window#waybar {{\n  background: {fundo};\n  border-radius: 14px;\n"
+                 f"  border: 1px solid alpha(@fg, 0.08);\n}}\n")
+    else:
+        lado = "bottom" if posicao == "top" else "top"
+        corpo = (f"window#waybar {{\n  background: {fundo};\n  border-radius: 0;\n"
+                 f"  border: none;\n  border-{lado}: 1px solid alpha(@fg, 0.08);\n}}\n")
+    return (f"{CSS_INICIO}\n/* estilo: {estilo} | opacidade: {int(opacidade)} */\n"
+            f"{corpo}{CSS_FIM}\n")
+
+
+def css_ler():
+    garantir_do_skel(WAYBAR_CSS, "waybar/style.css")
+    texto = ler_texto(WAYBAR_CSS)
+    m = re.search(r"/\* estilo: (\w+) \| opacidade: (\d+) \*/", texto)
+    if m:
+        return m.group(1), int(m.group(2))
+    return "ilha", 72  # o style.css do VoidBR usa alpha(@bg2, 0.72)
+
+
+def css_gravar(estilo, posicao, opacidade):
+    texto = ler_texto(WAYBAR_CSS)
+    bloco = css_bloco(estilo, posicao, opacidade)
+    padrao = re.compile(re.escape(CSS_INICIO) + r".*?" + re.escape(CSS_FIM) + r"\n?", re.S)
+    if padrao.search(texto):
+        texto = padrao.sub(lambda _m: bloco, texto)
+    else:  # no fim do arquivo: vale por cima das regras de antes
+        texto = texto.rstrip("\n") + "\n\n" + bloco
+    gravar_texto(WAYBAR_CSS, texto)
+
+
+def margem(estilo, posicao):
+    if estilo != "ilha":
+        return 0
+    return "4 8 0 8" if posicao == "top" else "0 8 4 8"
+
+
+# ---------------------------------------------------------------------------
+#   gsettings, nwg-look, xsettingsd e listas de temas
+# ---------------------------------------------------------------------------
+
+def gs_ler(chave, padrao=None):
+    try:
+        r = subprocess.run(["gsettings", "get", "org.gnome.desktop.interface", chave],
+                           capture_output=True, text=True, timeout=5)
+    except (OSError, subprocess.TimeoutExpired):
+        return padrao
+    v = r.stdout.strip()
+    if r.returncode != 0 or not v:
+        return padrao
+    if v.startswith("uint32 "):
+        v = v[7:]
+    return v.strip("'")
+
+
+def gs_gravar(chave, valor):
+    try:
+        subprocess.run(["gsettings", "set", "org.gnome.desktop.interface", chave, str(valor)],
+                       capture_output=True, timeout=5)
+    except (OSError, subprocess.TimeoutExpired):
+        pass
+
+
+def _trocar_chaves(caminho, novos, separador):
+    """Troca "chave<sep>valor" nas linhas do arquivo; o que faltar vai no fim."""
+    saida, feitos = [], set()
+    for linha in ler_texto(caminho).splitlines():
+        s = linha.strip()
+        k = None
+        if s and not s.startswith("#"):
+            k = s.split("=", 1)[0].strip() if separador == "=" else s.split(None, 1)[0]
+        if k in novos:
+            saida.append(f"{k}{separador}{novos[k]}")
+            feitos.add(k)
+        else:
+            saida.append(linha)
+    saida += [f"{k}{separador}{val}" for k, val in novos.items() if k not in feitos]
+    gravar_texto(caminho, "\n".join(saida) + "\n")
+
+
+def xsettingsd_gravar(v):
+    garantir_do_skel(XSETTINGSD, "xsettingsd/xsettingsd.conf")
+    _trocar_chaves(XSETTINGSD, {
+        "Net/ThemeName": f'"{v["gtk"]}"',
+        "Net/IconThemeName": f'"{v["icones"]}"',
+        "Gtk/CursorThemeName": f'"{v["cursor"]}"',
+        "Gtk/CursorThemeSize": str(v["cursor_tam"]),
+        "Gtk/FontName": f'"{v["fonte_ui"]} {v["fonte_ui_tam"]}"',
+    }, " ")
+    sinal("xsettingsd", signal.SIGHUP)
+
+
+def nwg_look_gravar(v):
+    """O nwg-look mostra (e reaplica com nwg-look -a) o que está neste arquivo."""
+    garantir_do_skel(NWG_LOOK, "nwg-look/gsettings", SKEL_DADOS)
+    if not os.path.exists(NWG_LOOK):
+        return
+    _trocar_chaves(NWG_LOOK, {
+        "gtk-theme": v["gtk"], "icon-theme": v["icones"],
+        "font-name": f"{v['fonte_ui']} {v['fonte_ui_tam']}",
+        "cursor-theme": v["cursor"], "cursor-size": v["cursor_tam"],
+        "color-scheme": "prefer-dark" if v["escuro"] else "default",
+    }, "=")
+
+
+def _pastas(raizes, exige):
+    nomes = set()
+    for raiz in raizes:
+        for d in glob.glob(os.path.join(raiz, "*")):
+            if any(os.path.exists(os.path.join(d, e)) for e in exige):
+                nomes.add(os.path.basename(d))
+    return [(n, n) for n in sorted(nomes, key=str.lower)]
+
+
+def temas_gtk():
+    return _pastas(PASTAS_TEMAS, ("gtk-3.0", "gtk-4.0"))
+
+
+def temas_cursor():
+    return _pastas(PASTAS_ICONES, ("cursors",))
+
+
+def temas_icones():
+    nomes = set()
+    for raiz in PASTAS_ICONES:
+        for idx in glob.glob(os.path.join(raiz, "*", "index.theme")):
+            if "Directories=" in ler_texto(idx):  # tema só de cursor não tem
+                nomes.add(os.path.basename(os.path.dirname(idx)))
+    return [(n, n) for n in sorted(nomes, key=str.lower)]
+
+
+def papeis():
+    lista, vistos = [], set()
+    for pasta in PAPEL_PASTAS:
+        for arq in sorted(glob.glob(os.path.join(pasta, "*")), key=str.lower):
+            if not arq.lower().endswith(PAPEL_EXT) or os.path.islink(arq):
+                continue
+            real = os.path.realpath(arq)
+            if real in vistos:
+                continue
+            vistos.add(real)
+            nome = os.path.splitext(os.path.basename(arq))[0].replace("_", " ").replace("-", " ")
+            lista.append((real, nome))
+    return lista
+
+
+# o mesmo padrão do voidbr-session-start (usuário que ainda não escolheu um papel)
+PAPEL_PADRAO = ["/usr/share/backgrounds/mango/voidbr_mango.webp",
+                "/usr/share/backgrounds/voidbr/mango.png"]
+
+
+def papel_atual():
+    if os.path.exists(PAPEL_ATUAL):
+        return os.path.realpath(PAPEL_ATUAL)
+    return next((p for p in PAPEL_PADRAO if os.path.exists(p)), "")
+
+
+def papel_aplicar(caminho):
+    """O mesmo do seletor de papéis do VoidBR (voidbr-wallpaper-picker <arquivo>):
+    troca o ~/.local/share/backgrounds/current.png e redesenha (awww ou swaybg)."""
+    seletor = shutil.which("voidbr-wallpaper-picker") or "/usr/local/bin/voidbr-wallpaper-picker"
+    if mango_rodando() and os.path.exists(seletor):
+        subprocess.run([seletor, caminho], capture_output=True, timeout=30)
+        return
+    # fora da sessão: só troca o link (vale no próximo login)
+    os.makedirs(os.path.dirname(PAPEL_ATUAL), exist_ok=True)
+    if os.path.islink(PAPEL_ATUAL) or os.path.exists(PAPEL_ATUAL):
+        os.remove(PAPEL_ATUAL)
+    os.symlink(os.path.realpath(caminho), PAPEL_ATUAL)
+
+
+# ---------------------------------------------------------------------------
+#   processos da sessão
+# ---------------------------------------------------------------------------
+
+def rodando(nome):
+    return subprocess.run(["pgrep", "-u", str(os.getuid()), "-x", nome],
+                          capture_output=True).returncode == 0
+
+
+def sinal(nome, sig):
+    subprocess.run(["pkill", f"-{int(sig)}", "-u", str(os.getuid()), "-x", nome],
+                   capture_output=True)
+
+
+def em_segundo_plano(cmd):
+    """Sobe um programa que continua depois que o app fecha."""
+    subprocess.Popen(cmd, stdin=subprocess.DEVNULL, stdout=subprocess.DEVNULL,
+                     stderr=subprocess.DEVNULL, start_new_session=True)
+
+
+def mango_rodando():
+    return bool(os.environ.get("WAYLAND_DISPLAY")) and rodando("mango") and \
+        shutil.which("mmsg") is not None
+
+
+def mango_recarregar():
+    """mmsg -d reload_config: relê o config.conf sem fechar as janelas."""
+    if mango_rodando():
+        subprocess.run(["mmsg", "-d", "reload_config"], capture_output=True, timeout=10)
+
+
+def waybar_recarregar():
+    if rodando("waybar"):
+        sinal("waybar", signal.SIGUSR2)  # relê config e style.css
+    elif mango_rodando() and shutil.which("waybar"):
+        em_segundo_plano(["waybar"])
+
+
+# ---------------------------------------------------------------------------
+#   valores atuais e aplicação
+# ---------------------------------------------------------------------------
+
+def _int(d, chave, padrao):
+    return num(d.get(chave), padrao)
+
+
+def _float(d, chave, padrao):
+    try:
+        return float(d.get(chave, padrao))
+    except (TypeError, ValueError):
+        return padrao
+
+
+def valores_atuais():
+    m = mango_ler()
+    wb = waybar_ler()
+    estilo, opacidade = css_ler()
+    fonte_ui = gs_ler("font-name", "Sans 10") or "Sans 10"
+    mf = re.match(r"^(.*?)\s+(\d+(?:\.\d+)?)$", fonte_ui)
+    try:
+        cursor_tam = int(m.get("cursor_size") or gs_ler("cursor-size", "24") or 24)
+    except ValueError:
+        cursor_tam = 24
+    return {
+        # janelas
+        "borda_px": _int(m, "border_px", 1),
+        "cantos": _int(m, "border_radius", 10),
+        "gaps_inner": _int(m, "gap_inner_horizontal", 5),
+        "gaps_outer": _int(m, "gap_outer_horizontal", 10),
+        "smart_gaps": sim(m.get("smart_gaps", "0")),
+        "smart_borders": sim(m.get("no_border_when_single", "0")),
+        "foco_mouse": sim(m.get("sloppy_focus", "1")),
+        "opacidade_jan": max(50, min(100, round(_float(m, "unfocused_opacity", 1.0) * 100))),
+        "sombras": sim(m.get("shadows", "0")),
+        "desfoque": sim(m.get("blur", "0")),
+        "animacoes": sim(m.get("animations", "1")),
+        # barra
+        "estilo": estilo if estilo in dict(ESTILOS) else "ilha",
+        "posicao": wb.get("position", "top") if wb.get("position") in dict(POSICOES) else "top",
+        "altura": int(wb.get("height", 38) or 38),
+        "opacidade": opacidade,
+        "modulos": modulos_ativos(wb),
+        # aparência
+        "gtk": gs_ler("gtk-theme", VOIDBR_APARENCIA["gtk"]),
+        "icones": gs_ler("icon-theme", VOIDBR_APARENCIA["icones"]),
+        "cursor": m.get("cursor_theme") or gs_ler("cursor-theme", VOIDBR_APARENCIA["cursor"]),
+        "cursor_tam": cursor_tam,
+        "fonte_ui": mf.group(1) if mf else fonte_ui,
+        "fonte_ui_tam": int(float(mf.group(2))) if mf else 10,
+        "escuro": gs_ler("color-scheme", "prefer-dark") == "prefer-dark",
+        # papel de parede
+        "papel": papel_atual(),
+        # teclado e touchpad
+        "numlock": sim(m.get("numlock_on", "0")),
+        "repeticao": _int(m, "repeat_rate", 25),
+        "atraso": _int(m, "repeat_delay", 600),
+        "toque": sim(m.get("tap_to_click", "1")),
+        "natural": sim(m.get("trackpad_natural_scrolling", "0")),
+        "digitando": sim(m.get("trackpad_disable_while_typing", "1")),
+        "velocidade": max(-1.0, min(1.0, _float(m, "trackpad_accel_speed", 0.0))),
+        "natural_mouse": sim(m.get("mouse_natural_scrolling", "0")),
+        "velocidade_mouse": max(-1.0, min(1.0, _float(m, "mouse_accel_speed", 0.0))),
+        # áreas de trabalho
+        "areas_num": max(1, min(9, _int(m, "tag_num", 9))),
+    }
+
+
+GRUPOS = {
+    "janelas": ("borda_px", "cantos", "gaps_inner", "gaps_outer", "smart_gaps", "smart_borders",
+                "foco_mouse", "opacidade_jan", "sombras", "desfoque", "animacoes"),
+    "barra": ("estilo", "posicao", "altura", "opacidade", "modulos"),
+    "aparencia": ("gtk", "icones", "cursor", "cursor_tam", "fonte_ui", "fonte_ui_tam", "escuro"),
+    "papel": ("papel",),
+    "teclado": ("numlock", "repeticao", "atraso"),
+    "touchpad": ("toque", "natural", "digitando", "velocidade", "natural_mouse",
+                 "velocidade_mouse"),
+    "areas": ("areas_num",),
+}
+NOMES_GRUPOS = {"janelas": _("janelas"), "barra": _("barra"), "aparencia": _("aparência"),
+                "papel": _("papel de parede"), "teclado": _("teclado"), "touchpad": _("touchpad"),
+                "areas": _("áreas de trabalho")}
+
+
+def aplicar(v, antes, progresso=lambda _t: None):
+    mudou = [g for g, chaves in GRUPOS.items() if any(v[k] != antes.get(k) for k in chaves)]
+    if not mudou:
+        return []
+    mango_muda = set(TODAS) & set(mudou)
+
+    if mango_muda:
+        # o arquivo inteiro sai dos valores da tela: nada fica velho nele
+        progresso(_("Conferindo e gravando a configuração do Mango…"))
+        tweaks_gravar(v)
+
+    if "aparencia" in mudou:
+        progresso(_("Aparência…"))
+        gs_gravar("gtk-theme", v["gtk"])
+        gs_gravar("icon-theme", v["icones"])
+        gs_gravar("cursor-theme", v["cursor"])
+        gs_gravar("cursor-size", v["cursor_tam"])
+        gs_gravar("font-name", f"{v['fonte_ui']} {v['fonte_ui_tam']}")
+        gs_gravar("color-scheme", "prefer-dark" if v["escuro"] else "default")
+        xsettingsd_gravar(v)
+        nwg_look_gravar(v)
+
+    if "barra" in mudou:
+        progresso(_("Barra…"))
+        wb = waybar_ler()
+        modulos_aplicar(wb, v["modulos"])
+        mudancas = {"position": v["posicao"], "height": v["altura"],
+                    "margin": margem(v["estilo"], v["posicao"])}
+        mudancas.update({s: wb.get(s, []) for s in ORDEM})
+        css_gravar(v["estilo"], v["posicao"], v["opacidade"])
+        waybar_gravar(mudancas)
+
+    if "papel" in mudou and v["papel"]:
+        progresso(_("Papel de parede…"))
+        papel_aplicar(v["papel"])
+
+    if mango_muda:
+        progresso(_("Recarregando o Mango…"))
+        mango_recarregar()
+    if "barra" in mudou:
+        waybar_recarregar()
+
+    return [NOMES_GRUPOS[g] for g in mudou]
+
+
+def fazer_backup():
+    destino = os.path.join(BACKUP_DIR, datetime.datetime.now().strftime("%Y%m%d-%H%M%S"))
+    for arq in (MANGO_CONF, TWEAKS_CONF, waybar_config(), WAYBAR_CSS, XSETTINGSD, NWG_LOOK):
+        if os.path.exists(arq):
+            base = DADOS if arq.startswith(DADOS + os.sep) else CONFIG
+            rel = os.path.relpath(arq, base)
+            if base == DADOS:
+                rel = os.path.join("local-share", rel)
+            os.makedirs(os.path.dirname(os.path.join(destino, rel)), exist_ok=True)
+            shutil.copy2(arq, os.path.join(destino, rel))
+    return destino
+
+
+def mango_garantir_padrao():
+    """Depois de copiar o config original do Mango: teclado do sistema, pastas do
+    usuário (xdg-user-dirs) e o arquivo do app, que o original não tem."""
+    texto = ler_texto(MANGO_CONF).rstrip("\n")
+    extra = []
+    if SOURCE_TECLADO not in texto:
+        extra += ["", "# Teclado do sistema (/etc/rc.conf), igual ao do terminal e da tela de login",
+                  SOURCE_TECLADO]
+    if shutil.which("xdg-user-dirs-update") and "xdg-user-dirs-update;" not in texto:
+        extra += ["", "# Pastas do usuário no idioma da sessão (xdg-user-dirs)", EXEC_PASTAS]
+    if extra:
+        gravar_texto(MANGO_CONF, texto + "\n" + "\n".join(extra) + "\n")
+    mango_garantir_source()
+
+
+def restaurar(base, progresso=lambda _t: None):
+    """base: "voidbr" (arquivos do skel) ou "mango" (config original do Mango)."""
+    progresso(_("Guardando a configuração atual…"))
+    atual = valores_atuais()
+    destino = fazer_backup()
+    if base == "voidbr":
+        progresso(_("Voltando ao padrão VoidBR…"))
+        # voidbr-modo voidbr: copia o /etc/skel inteiro (o que for diferente vai para
+        # ~/.voidbr-skel-backup-<data>) e marca o modo VoidBR, guardando a configuração
+        # do modo Usuário se for o caso
+        modo = shutil.which("voidbr-modo") or "/usr/local/bin/voidbr-modo"
+        if os.path.exists(modo):
+            r = subprocess.run([modo, "--quiet", "voidbr"], capture_output=True, text=True)
+            if r.returncode != 0:
+                raise RuntimeError((r.stderr or r.stdout).strip() or
+                                   _("não foi possível restaurar o padrão VoidBR"))
+        else:  # voidbr-utils ausente: só os arquivos do Mango, da barra e do tema
+            for rel in ("mango/config.conf", "mango/base.conf", "waybar/config",
+                        "waybar/style.css", "xsettingsd/xsettingsd.conf"):
+                origem = os.path.join(SKEL, rel)
+                if os.path.exists(origem):
+                    alvo = os.path.join(CONFIG, rel)
+                    os.makedirs(os.path.dirname(alvo), exist_ok=True)
+                    shutil.copy2(origem, alvo)
+            origem = os.path.join(SKEL_DADOS, "nwg-look/gsettings")
+            if os.path.exists(origem):
+                os.makedirs(os.path.dirname(NWG_LOOK), exist_ok=True)
+                shutil.copy2(origem, NWG_LOOK)
+        if os.path.exists(TWEAKS_CONF):
+            os.remove(TWEAKS_CONF)  # sem o arquivo do app: vale o config do skel
+        a = VOIDBR_APARENCIA
+        for chave, val in (("gtk-theme", a["gtk"]), ("icon-theme", a["icones"]),
+                           ("cursor-theme", a["cursor"]), ("cursor-size", a["cursor_tam"]),
+                           ("font-name", f"{a['fonte_ui']} {a['fonte_ui_tam']}"),
+                           ("color-scheme", "prefer-dark")):
+            gs_gravar(chave, val)
+        sinal("xsettingsd", signal.SIGHUP)
+    else:
+        progresso(_("Voltando ao padrão do Mango…"))
+        if os.path.exists(MANGO_ORIGINAL):
+            shutil.copy2(MANGO_ORIGINAL, MANGO_CONF)
+        mango_garantir_padrao()
+        # teclado, touchpad e cursor continuam como estavam
+        gravar_texto(TWEAKS_CONF, tweaks_texto(atual, ("teclado", "touchpad", "aparencia")))
+    mango_recarregar()
+    waybar_recarregar()
+    return destino
+
+
+# ---------------------------------------------------------------------------
+#   interface
+# ---------------------------------------------------------------------------
+
+def _escolha(dd, opcoes, valor):
+    for i, (v, _r) in enumerate(opcoes):
+        if v == valor:
+            dd.set_selected(i)
+            return
+    if valor not in (None, ""):
+        # valor que não está na lista (ex.: tema removido): mostra mesmo assim
+        rotulo = _("%s (atual)") % os.path.basename(str(valor))
+        opcoes.append((valor, rotulo))
+        dd.get_model().append(rotulo)
+        dd.set_selected(len(opcoes) - 1)
+
+
+def familias_fonte(widget):
+    try:
+        nomes = sorted({f.get_name() for f in widget.get_pango_context().list_families()},
+                       key=str.lower)
+    except Exception:  # noqa: BLE001 - sem Pango: só as fontes do VoidBR
+        nomes = []
+    for n in ("Noto Sans", "Sans", "monospace", "DejaVu Sans", "Cantarell"):
+        if n not in nomes:
+            nomes.append(n)
+    return [(n, n) for n in nomes]
+
+
 class JanelaTweaks(Gtk.ApplicationWindow):
     def __init__(self, app, aba_inicial=None):
         super().__init__(application=app, title="VoidBR Mango Tweaks")
-        self.set_default_size(720, 660)
+        self.set_default_size(740, 680)
 
         prov = Gtk.CssProvider()
         prov.load_from_data(CSS.encode("utf-8"))
@@ -179,11 +1067,13 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         cab.pack_start(fonte)
 
         menu = Gio.Menu()
+        menu.append(_("📝 Editar o config do Mango"), "win.editar")
         menu.append(_("ℹ️ Sobre / Créditos"), "win.sobre")
         bmenu = Gtk.MenuButton(icon_name="open-menu-symbolic")
         bmenu.set_menu_model(menu)
         cab.pack_end(bmenu)
         for nome, cb in (("sobre", self.ao_clicar_sobre),
+                         ("editar", lambda *_a: self.editar(MANGO_CONF)),
                          ("fonte_mais", lambda *_a: self.mudar_fonte(1)),
                          ("fonte_menos", lambda *_a: self.mudar_fonte(-1)),
                          ("fonte_normal", lambda *_a: self.mudar_fonte(0))):
@@ -205,15 +1095,24 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         titulo = Gtk.Label(label="🛠️ VoidBR Mango Tweaks", xalign=0)
         titulo.add_css_class("titulo-app")
         caixa.append(titulo)
-        sub = Gtk.Label(label=_("Idioma, teclado, fuso horário e tela de login"), xalign=0)
+        sub = Gtk.Label(label=_("Janelas, barra em ilha, aparência, papel de parede, teclado, "
+                                "áreas de trabalho, idioma e tela de login"), xalign=0, wrap=True)
         sub.add_css_class("subtitulo")
         caixa.append(sub)
 
-        self.abas = Gtk.Notebook()
+        self.abas = Gtk.Notebook(scrollable=True)
         self.abas.set_vexpand(True)
-        self.abas.set_scrollable(True)
         self.indice_aba = {}
-        sys.path.insert(0, MODULOS)
+        for chave, rotulo, fabrica in (("janelas", _("🪟 Janelas"), self._aba_janelas),
+                                       ("barra", _("🧱 Barra"), self._aba_barra),
+                                       ("aparencia", _("🎨 Aparência"), self._aba_aparencia),
+                                       ("papel", _("🖼️ Papel de parede"), self._aba_papel),
+                                       ("teclado", _("⌨️ Teclado e touchpad"), self._aba_teclado),
+                                       ("areas", _("🗂️ Áreas de trabalho"), self._aba_areas)):
+            rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
+            rolagem.set_child(fabrica())
+            self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
+        sys.path.insert(0, MODULOS_PY)
         # modo de configuração (VoidBR / Padrão / Usuário) e perfis: vêm do voidbr-utils
         try:
             import voidbr_modo_ui
@@ -221,98 +1120,505 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         except ImportError:
             self.modo_ui = None  # voidbr-utils antigo: o app segue sem o modo
         self.modo_pendente = None
-        # cada aba vem de um pacote; sem ele, a aba não aparece
-        for chave, modulo, rotulo, pacote in (
-                ("regiao", "voidbr_regiao_aba", _("🌐 Idioma e região"), "voidbr-utils"),
-                ("login", "voidbr_sddm_aba", _("🔐 Tela de login"), "voidbr-sddm-themes")):
-            try:
-                mod = __import__(modulo)
-                pagina = mod.criar_aba(self)
-            except ImportError:
-                print(_("aba %s desligada: falta o pacote %s") % (rotulo, pacote), file=sys.stderr)
-                continue
-            except Exception as erro:  # noqa: BLE001 - erro numa aba não derruba o app
-                print(_("aba %s desligada: %s") % (rotulo, erro), file=sys.stderr)
-                continue
+        # aba "Idioma e região": vem do voidbr-utils (só aparece se ele estiver instalado);
+        # cada parte tem o próprio botão, o ✅ Aplicar daqui não mexe nela
+        self.regiao = None
+        try:
+            import voidbr_regiao_aba
+            self.regiao = voidbr_regiao_aba
             rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
-            rolagem.set_child(pagina)
-            self.indice_aba[chave] = self.abas.append_page(rolagem, Gtk.Label(label=rotulo))
-        if self.indice_aba:
-            caixa.append(self.abas)
-        else:
-            aviso = Gtk.Label(label=_("Nenhuma aba disponível: instale o voidbr-utils e o "
-                                      "voidbr-sddm-themes."), xalign=0, wrap=True, vexpand=True,
-                              valign=Gtk.Align.START)
-            aviso.add_css_class("aviso")
-            caixa.append(aviso)
+            rolagem.set_child(voidbr_regiao_aba.criar_aba(self))
+            self.indice_aba["regiao"] = self.abas.append_page(
+                rolagem, Gtk.Label(label=_("🌐 Idioma e região")))
+        except ImportError:
+            pass  # sem o voidbr-utils novo: o app segue sem a aba
+        except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
+            print(_("aba Idioma e região desligada: %s") % erro, file=sys.stderr)
+        # aba "Tela de login": vem do voidbr-sddm-themes (só aparece se ele estiver instalado)
+        self.aba_login = None
+        try:
+            import voidbr_sddm_aba
+            rolagem = Gtk.ScrolledWindow(hscrollbar_policy=Gtk.PolicyType.NEVER)
+            try:
+                self.aba_login = voidbr_sddm_aba.criar_aba(self, com_botao=False)
+            except TypeError:  # voidbr-sddm-themes antigo: a aba vem com o botão próprio
+                self.aba_login = voidbr_sddm_aba.criar_aba(self)
+            rolagem.set_child(self.aba_login)
+            self.indice_aba["login"] = self.abas.append_page(
+                rolagem, Gtk.Label(label=_("🔐 Tela de login")))
+        except ImportError:
+            pass  # sem o voidbr-sddm-themes: o app segue sem a aba
+        except Exception as erro:  # noqa: BLE001 - erro na aba não derruba o app
+            self.aba_login = None
+            print(_("aba Tela de login desligada: %s") % erro, file=sys.stderr)
+        caixa.append(self.abas)
 
-        # modo de configuração e perfis (voidbr-utils)
-        self.label_status = None
+        st = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
+        st.add_css_class("caixa-status")
+        self.label_status = Gtk.Label(label="", xalign=0, wrap=True)
+        st.append(self.label_status)
+        caixa.append(st)
+
+        linha = Gtk.Box(spacing=8, halign=Gtk.Align.END)
+        b_mango = Gtk.Button(label=_("🔵 Padrão Mango"),
+                             tooltip_text=_("Volta o config ao original do Mango (atalhos e janelas "
+                                            "do próprio Mango, sem a barra e o visual do VoidBR). "
+                                            "Teclado, touchpad e cursor continuam."))
+        b_mango.add_css_class("botao-azul")
+        b_mango.connect("clicked", lambda *_a: self.confirmar_restaurar("mango"))
+        b_voidbr = Gtk.Button(label=_("↩️ Padrão VoidBR"),
+                              tooltip_text=_("Volta ao visual VoidBR completo: barra em ilha, "
+                                             "atalhos, tema e cores."))
+        b_voidbr.add_css_class("botao-laranja")
+        b_voidbr.connect("clicked", lambda *_a: self.confirmar_restaurar("voidbr"))
+        self.b_restaurar = (b_mango, b_voidbr)
+        self.b_aplicar = Gtk.Button(label=_("✅ Aplicar"))
+        self.b_aplicar.add_css_class("botao-verde")
+        self.b_aplicar.connect("clicked", self.ao_clicar_aplicar)
         if self.modo_ui:
-            st = Gtk.Box(orientation=Gtk.Orientation.VERTICAL)
-            st.add_css_class("caixa-status")
-            self.label_status = Gtk.Label(label="", xalign=0, wrap=True)
-            st.append(self.label_status)
-            caixa.append(st)
-            linha = Gtk.Box(spacing=8, halign=Gtk.Align.END)
             linha.append(self.modo_ui.criar_botao_usuario(self, "Mango", self.ao_mudar_modo))
             if hasattr(self.modo_ui, "criar_botao_perfis"):  # voidbr-utils antigo não tem
                 linha.append(self.modo_ui.criar_botao_perfis(self, self.ao_mudar_modo))
-            # o Mango não tem valores próprios aqui: o padrão VoidBR é a cópia do /etc/skel
-            self.b_voidbr = Gtk.Button(label=_("↩️ Padrão VoidBR"),
-                                       tooltip_text=_("Volta a configuração do Mango, da barra e do "
-                                                      "tema ao padrão do VoidBR (com backup)."))
-            self.b_voidbr.add_css_class("botao-laranja")
-            self.b_voidbr.connect("clicked", self.ao_clicar_voidbr)
-            linha.append(self.b_voidbr)
-            caixa.append(linha)
-            self.status("")
+        for b in (b_mango, b_voidbr, self.b_aplicar):
+            linha.append(b)
+        caixa.append(linha)
+        # na aba "Idioma e região" cada parte tem o próprio botão: a barra daqui some lá
+        try:
+            self.regiao.esconder_na_aba(self.abas, self.indice_aba.get("regiao"), linha)
+        except AttributeError:
+            pass  # sem a aba, ou voidbr-utils antigo
 
+        self.recarregar()
         if aba_inicial in self.indice_aba:
             self.abas.set_current_page(self.indice_aba[aba_inicial])
 
+    # ----- blocos de interface -----
+
+    def _grade(self, titulo=None):
+        g = Gtk.Grid(column_spacing=14, row_spacing=10)
+        for lado in ("top", "bottom", "start", "end"):
+            getattr(g, f"set_margin_{lado}")(14)
+        g._linha = 0
+        if titulo:
+            self._secao(g, titulo)
+        return g
+
+    def _secao(self, g, texto):
+        s = Gtk.Label(label=texto, xalign=0)
+        s.add_css_class("secao")
+        g.attach(s, 0, g._linha, 3, 1)
+        g._linha += 1
+
+    def _rotulo(self, g, texto, dica=None):
+        r = Gtk.Label(label=texto, xalign=0, hexpand=True)
+        r.add_css_class("rotulo-campo")
+        g.attach(r, 0, g._linha, 1, 1)
+        if dica:
+            d = Gtk.Label(label=dica, xalign=0, wrap=True)
+            d.add_css_class("dica")
+            g.attach(d, 0, g._linha + 1, 3, 1)
+
+    def _avanca(self, g, dica):
+        g._linha += 2 if dica else 1
+
+    def _chave(self, g, texto, dica=None):
+        self._rotulo(g, texto, dica)
+        sw = Gtk.Switch(halign=Gtk.Align.END, valign=Gtk.Align.CENTER)
+        g.attach(sw, 1, g._linha, 2, 1)
+        self._avanca(g, dica)
+        return sw
+
+    def _lista(self, g, texto, opcoes, dica=None, busca=False):
+        self._rotulo(g, texto, dica)
+        dd = Gtk.DropDown.new_from_strings([r for _v, r in opcoes])
+        dd._opcoes = opcoes
+        if busca:
+            dd.set_expression(Gtk.PropertyExpression.new(Gtk.StringObject, None, "string"))
+            dd.set_enable_search(True)
+        g.attach(dd, 1, g._linha, 2, 1)
+        self._avanca(g, dica)
+        return dd
+
+    def _texto(self, g, texto, dica=None, exemplo=""):
+        self._rotulo(g, texto, dica)
+        e = Gtk.Entry(placeholder_text=exemplo, width_chars=18)
+        g.attach(e, 1, g._linha, 2, 1)
+        self._avanca(g, dica)
+        return e
+
+    def _escala(self, g, texto, minimo, maximo, passo=1, sufixo="", dica=None, casas=0):
+        self._rotulo(g, texto, dica)
+        esc = Gtk.Scale.new_with_range(Gtk.Orientation.HORIZONTAL, minimo, maximo, passo)
+        esc.set_size_request(220, -1)
+        esc.set_draw_value(False)
+        val = Gtk.Label(xalign=1, width_chars=7)
+        esc.connect("value-changed",
+                    lambda e: val.set_text(f"{e.get_value():.{casas}f}{sufixo}"))
+        g.attach(esc, 1, g._linha, 1, 1)
+        g.attach(val, 2, g._linha, 1, 1)
+        self._avanca(g, dica)
+        return esc
+
+    def _aviso(self, g, texto):
+        a = Gtk.Label(label=texto, xalign=0, wrap=True)
+        a.add_css_class("aviso")
+        g.attach(a, 0, g._linha, 3, 1)
+        g._linha += 1
+
+    @staticmethod
+    def _valor_dd(dd):
+        i = dd.get_selected()
+        return dd._opcoes[i][0] if 0 <= i < len(dd._opcoes) else None
+
+    # ----- abas -----
+
+    def _aba_janelas(self):
+        g = self._grade(_("Bordas e cantos"))
+        self.w_borda_px = self._escala(g, _("Espessura da borda"), 0, 10, 1, " px")
+        self.w_cantos = self._escala(g, _("Cantos arredondados"), 0, 20, 1, " px",
+                                     _("0 deixa os cantos retos."))
+        self.w_smart_borders = self._chave(g, _("Esconder a borda com uma janela só"),
+                                           _("Sem borda quando a janela ocupa a área sozinha."))
+        cores = Gtk.Button(label=_("🎨 Cores das bordas e do tema…"), halign=Gtk.Align.START)
+        cores.connect("clicked", lambda *_a: self.rodar(["voidbr-theme", "--menu"]))
+        g.attach(cores, 0, g._linha, 3, 1)
+        g._linha += 1
+        self._aviso(g, _("As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, "
+                         "do terminal e das notificações (Super+Shift+T)."))
+        self._secao(g, _("Espaços entre as janelas"))
+        self.w_gaps_inner = self._escala(g, _("Entre as janelas"), 0, 40, 1, " px")
+        self.w_gaps_outer = self._escala(g, _("Até a borda da tela"), 0, 40, 1, " px")
+        self.w_smart_gaps = self._chave(g, _("Sem espaço com uma janela só"),
+                                        _("A janela sozinha ocupa a tela inteira."))
+        self._secao(g, _("Efeitos"))
+        self.w_opacidade_jan = self._escala(g, _("Opacidade das janelas sem foco"), 50, 100, 1, "%",
+                                            _("Com 100%, todas ficam sólidas."))
+        self.w_sombras = self._chave(g, _("Sombras"), _("Sombra nas janelas flutuantes e na barra."))
+        self.w_desfoque = self._chave(g, _("Desfoque atrás das janelas transparentes"),
+                                      _("Mais bonito, mas usa mais a placa de vídeo."))
+        self.w_animacoes = self._chave(g, _("Animações"),
+                                       _("Janelas e áreas de trabalho deslizam ao abrir e trocar."))
+        self._secao(g, _("Comportamento"))
+        self.w_foco = self._chave(g, _("Foco segue o mouse"),
+                                  _("A janela sob o mouse recebe o teclado, sem precisar clicar."))
+        self._aviso(g, _("Arrumação das janelas (lado a lado, rolagem, grade…): Super+L ou clique "
+                         "no ícone de layout na barra."))
+        return g
+
+    def _aba_barra(self):
+        g = self._grade(_("Estilo"))
+        self.w_estilo = self._lista(g, _("Estilo da barra"), ESTILOS,
+                                    _("Ilha VoidBR: flutua afastada da borda, com cantos "
+                                      "arredondados."))
+        self.w_opacidade = self._escala(g, _("Opacidade do fundo"), 30, 100, 1, "%",
+                                        _("100% é o fundo sólido; menos deixa o papel de parede "
+                                          "aparecer."))
+        self._secao(g, _("Posição e tamanho"))
+        self.w_posicao = self._lista(g, _("Posição na tela"), POSICOES)
+        self.w_altura = self._escala(g, _("Altura"), 24, 56, 1, " px")
+        self._secao(g, _("Módulos"))
+        self.w_mod = {}
+        for nome, _secao, titulo, dica in MODULOS:
+            self.w_mod[nome] = self._chave(g, titulo, dica)
+        self._aviso(g, _("O menu, o botão VoidBR, as áreas de trabalho, as ferramentas e o botão "
+                         "de energia ficam sempre na barra."))
+        return g
+
+    def _aba_aparencia(self):
+        g = self._grade(_("Tema dos aplicativos"))
+        self.op_gtk = temas_gtk()
+        self.w_gtk = self._lista(g, _("Tema GTK"), self.op_gtk,
+                                 _("Visual dos apps GTK (Thunar, Firefox, este app…). Vale também "
+                                   "para os apps X11 pelo xsettingsd e aparece no nwg-look."))
+        self.w_escuro = self._chave(g, _("Preferir modo escuro"),
+                                    _("Apps que seguem o sistema (Firefox…) abrem no escuro."))
+        self.op_icones = temas_icones()
+        self.w_icones = self._lista(g, _("Ícones"), self.op_icones)
+        self._secao(g, _("Cursor"))
+        self.op_cursor = temas_cursor()
+        self.w_cursor = self._lista(g, _("Tema do cursor"), self.op_cursor)
+        self.w_cursor_tam = self._escala(g, _("Tamanho do cursor"), 16, 64, 8, " px",
+                                         _("Nos apps já abertos o cursor muda no próximo login."))
+        self._secao(g, _("Fonte da interface"))
+        self.op_fonte_ui = familias_fonte(g)
+        self.w_fonte_ui = self._lista(g, _("Fonte"), self.op_fonte_ui, busca=True)
+        self.w_fonte_ui_tam = self._escala(g, _("Tamanho"), 8, 16, 1, " pt")
+        self._aviso(g, _("Escala e posição dos monitores: botão de telas na barra (ferramentas)."))
+        return g
+
+    def _aba_papel(self):
+        g = self._grade(_("Papel de parede"))
+        self.op_papel = papeis()
+        self.w_papel = self._lista(g, _("Imagem"), self.op_papel,
+                                   _("Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."),
+                                   busca=True)
+        botao = Gtk.Button(label=_("📂 Escolher outra imagem…"), halign=Gtk.Align.START)
+        botao.connect("clicked", self.ao_escolher_imagem)
+        g.attach(botao, 0, g._linha, 3, 1)
+        g._linha += 1
+        seletor = Gtk.Button(label=_("🖼️ Abrir o seletor de papéis (com miniaturas)"),
+                             halign=Gtk.Align.START)
+        seletor.connect("clicked", lambda *_a: self.rodar(["voidbr-wallpaper-picker"]))
+        g.attach(seletor, 0, g._linha, 3, 1)
+        g._linha += 1
+        self._aviso(g, _("Vale para todas as áreas de trabalho e todos os monitores. Com o tema "
+                         "de cores \"Wallpaper (automático)\", as cores acompanham a imagem."))
+        return g
+
+    def _aba_teclado(self):
+        g = self._grade(_("Teclado"))
+        self._aviso(g, _("ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela "
+                         "de login: troque na aba 🌐 Idioma e região."))
+        self.w_numlock = self._chave(g, _("Num Lock ligado ao entrar"), _("Vale no próximo login."))
+        self.w_repeticao = self._escala(g, _("Velocidade de repetição"), 10, 60, 1, "/s",
+                                        _("Quantas vezes por segundo a tecla segurada se repete."))
+        self.w_atraso = self._escala(g, _("Espera antes de repetir"), 150, 1000, 50, " ms")
+        self._secao(g, _("Touchpad"))
+        self.w_toque = self._chave(g, _("Toque para clicar"))
+        self.w_natural = self._chave(g, _("Rolagem natural"),
+                                     _("O conteúdo acompanha os dedos, como no celular."))
+        self.w_digitando = self._chave(g, _("Desligar enquanto digita"),
+                                       _("Evita clique sem querer com a palma da mão."))
+        self.w_velocidade = self._escala(g, _("Velocidade do ponteiro"), -1.0, 1.0, 0.1, "",
+                                         _("0 é o padrão."), casas=1)
+        self._secao(g, _("Mouse"))
+        self.w_natural_mouse = self._chave(g, _("Rolagem natural"))
+        self.w_velocidade_mouse = self._escala(g, _("Velocidade do ponteiro"), -1.0, 1.0, 0.1, "",
+                                               _("0 é o padrão."), casas=1)
+        self._aviso(g, _("Touchpad e mouse: algumas opções só valem no próximo login."))
+        return g
+
+    def _aba_areas(self):
+        g = self._grade(_("Áreas de trabalho"))
+        self.w_areas_num = self._escala(g, _("Quantidade de áreas"), 1, 9, 1, "",
+                                        _("A barra mostra as áreas em uso e a atual; o botão + "
+                                          "abre a próxima livre."))
+        self._aviso(g, _("Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."))
+        return g
+
+    # ----- valores <-> interface -----
+
+    def mostrar(self, v):
+        self.w_borda_px.set_value(v["borda_px"])
+        self.w_cantos.set_value(v["cantos"])
+        self.w_smart_borders.set_active(v["smart_borders"])
+        self.w_gaps_inner.set_value(v["gaps_inner"])
+        self.w_gaps_outer.set_value(v["gaps_outer"])
+        self.w_smart_gaps.set_active(v["smart_gaps"])
+        self.w_opacidade_jan.set_value(v["opacidade_jan"])
+        self.w_sombras.set_active(v["sombras"])
+        self.w_desfoque.set_active(v["desfoque"])
+        self.w_animacoes.set_active(v["animacoes"])
+        self.w_foco.set_active(v["foco_mouse"])
+
+        _escolha(self.w_estilo, ESTILOS, v["estilo"])
+        self.w_opacidade.set_value(v["opacidade"])
+        _escolha(self.w_posicao, POSICOES, v["posicao"])
+        self.w_altura.set_value(v["altura"])
+        for m, sw in self.w_mod.items():
+            sw.set_active(v["modulos"].get(m, False))
+
+        _escolha(self.w_gtk, self.op_gtk, v["gtk"])
+        self.w_escuro.set_active(v["escuro"])
+        _escolha(self.w_icones, self.op_icones, v["icones"])
+        _escolha(self.w_cursor, self.op_cursor, v["cursor"])
+        self.w_cursor_tam.set_value(v["cursor_tam"])
+        _escolha(self.w_fonte_ui, self.op_fonte_ui, v["fonte_ui"])
+        self.w_fonte_ui_tam.set_value(v["fonte_ui_tam"])
+
+        _escolha(self.w_papel, self.op_papel, v["papel"])
+
+        self.w_numlock.set_active(v["numlock"])
+        self.w_repeticao.set_value(v["repeticao"])
+        self.w_atraso.set_value(v["atraso"])
+        self.w_toque.set_active(v["toque"])
+        self.w_natural.set_active(v["natural"])
+        self.w_digitando.set_active(v["digitando"])
+        self.w_velocidade.set_value(v["velocidade"])
+        self.w_natural_mouse.set_active(v["natural_mouse"])
+        self.w_velocidade_mouse.set_value(v["velocidade_mouse"])
+
+        self.w_areas_num.set_value(v["areas_num"])
+
+    def coletar(self):
+        a = self.antes
+        return {
+            "borda_px": int(self.w_borda_px.get_value()),
+            "cantos": int(self.w_cantos.get_value()),
+            "smart_borders": self.w_smart_borders.get_active(),
+            "gaps_inner": int(self.w_gaps_inner.get_value()),
+            "gaps_outer": int(self.w_gaps_outer.get_value()),
+            "smart_gaps": self.w_smart_gaps.get_active(),
+            "opacidade_jan": int(self.w_opacidade_jan.get_value()),
+            "sombras": self.w_sombras.get_active(),
+            "desfoque": self.w_desfoque.get_active(),
+            "animacoes": self.w_animacoes.get_active(),
+            "foco_mouse": self.w_foco.get_active(),
+            "estilo": self._valor_dd(self.w_estilo),
+            "opacidade": int(self.w_opacidade.get_value()),
+            "posicao": self._valor_dd(self.w_posicao),
+            "altura": int(self.w_altura.get_value()),
+            "modulos": {m: sw.get_active() for m, sw in self.w_mod.items()},
+            "gtk": self._valor_dd(self.w_gtk) or a["gtk"],
+            "escuro": self.w_escuro.get_active(),
+            "icones": self._valor_dd(self.w_icones) or a["icones"],
+            "cursor": self._valor_dd(self.w_cursor) or a["cursor"],
+            "cursor_tam": int(self.w_cursor_tam.get_value()),
+            "fonte_ui": self._valor_dd(self.w_fonte_ui) or a["fonte_ui"],
+            "fonte_ui_tam": int(self.w_fonte_ui_tam.get_value()),
+            "papel": self._valor_dd(self.w_papel) or a["papel"],
+            "numlock": self.w_numlock.get_active(),
+            "repeticao": int(self.w_repeticao.get_value()),
+            "atraso": int(self.w_atraso.get_value()),
+            "toque": self.w_toque.get_active(),
+            "natural": self.w_natural.get_active(),
+            "digitando": self.w_digitando.get_active(),
+            "velocidade": round(self.w_velocidade.get_value(), 1),
+            "natural_mouse": self.w_natural_mouse.get_active(),
+            "velocidade_mouse": round(self.w_velocidade_mouse.get_value(), 1),
+            "areas_num": int(self.w_areas_num.get_value()),
+        }
+
+    def recarregar(self):
+        self.antes = valores_atuais()
+        self.mostrar(self.antes)
+        self.antes = self.coletar()  # o que a tela mostra é a referência do "mudou"
+        self.status(_("✔ Configuração atual carregada.") +
+                    ("" if mango_rodando() else _(" — o Mango não está rodando: as mudanças "
+                                                  "valem no próximo login.")))
+
     def ao_mudar_modo(self, texto):
+        # botões "👤 Usuário" e "🗂️ Perfis": a configuração pode ter mudado
+        self.recarregar()
         self.status(texto)
 
-    def ao_clicar_voidbr(self, *_args):
-        dlg = Gtk.AlertDialog(
-            message=_("Restaurar o padrão VoidBR?"),
-            detail=_("Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do "
-                     "/etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais "
-                     "ficam guardados em ~/.voidbr-skel-backup-<data>."),
-            buttons=[_("Cancelar"), _("Restaurar")], cancel_button=0, default_button=1)
+    def status(self, texto):
+        if self.modo_ui:
+            texto = "%s\n%s" % (texto, self.modo_ui.texto_status("Mango"))
+        self.label_status.set_text(texto)
+        return False
 
-        def resposta(d, res):
+    # ----- botões -----
+
+    def _botoes(self, ligados):
+        for b in (self.b_aplicar, *self.b_restaurar):
+            b.set_sensitive(ligados)
+
+    def ao_clicar_aplicar(self, *_args):
+        # a tela de login (aba do voidbr-sddm-themes) vai junto no mesmo Aplicar
+        pendente = getattr(self.aba_login, "pendente", None)  # aba antiga não tem
+        if pendente is not None and pendente():
+            self.aba_login.aplicar()
+        v = self.coletar()
+        self._botoes(False)
+
+        def tarefa():
             try:
-                if d.choose_finish(res) != 1:
-                    return
+                feito = aplicar(v, self.antes, lambda t: GLib.idle_add(self.status, t))
+                GLib.idle_add(self._fim, feito, v, None)
+            except Exception as erro:  # noqa: BLE001 - mostra qualquer falha ao usuário
+                GLib.idle_add(self._fim, [], v, str(erro))
+        threading.Thread(target=tarefa, daemon=True).start()
+
+    def _fim(self, feito, v, erro):
+        self._botoes(True)
+        if erro:
+            self.status(f"⚠️ {erro}")
+        elif not feito:
+            if not getattr(self.aba_login, "ocupado", False):
+                self.status(_("ℹ️ Nada mudou."))
+        else:
+            self.antes = copy.deepcopy(v)
+            self.status(_("✅ Aplicado: %s. As janelas continuam abertas.") % ", ".join(feito))
+        return False
+
+    def confirmar_restaurar(self, base):
+        if base == "voidbr":
+            msg = _("Restaurar o padrão VoidBR?")
+            det = _("Mango, barra, tema, atalhos e cores voltam ao padrão do VoidBR (os arquivos "
+                    "do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos "
+                    "atuais também ficam em ~/.voidbr-skel-backup-<data>.")
+        else:
+            msg = _("Restaurar o padrão do Mango?")
+            det = _("O config volta ao original do Mango: atalhos e janelas do próprio Mango, sem "
+                    "a barra e o visual do VoidBR. Teclado, touchpad e cursor continuam.")
+        det += "\n\n" + _("A configuração atual fica guardada em %s.") % BACKUP_DIR
+        dlg = Gtk.AlertDialog(message=msg, detail=det, buttons=[_("Cancelar"), _("Restaurar")],
+                              cancel_button=0, default_button=1)
+        dlg.choose(self, None, self._resposta_restaurar, base)
+
+    def _resposta_restaurar(self, dlg, res, base):
+        try:
+            if dlg.choose_finish(res) != 1:
+                return
+        except GLib.Error:
+            return
+        # marca o modo ANTES de restaurar (ao sair do modo Usuário, o voidbr-modo
+        # guarda a configuração dele, que ainda está intacta). No padrão VoidBR quem
+        # marca é o próprio "voidbr-modo voidbr", que também copia o /etc/skel.
+        if self.modo_ui and base != "voidbr":
+            ok, msg = self.modo_ui.marcar("voidbr" if base == "voidbr" else "padrao")
+            if not ok:
+                self.status("⚠️ " + msg)
+                return
+        self._botoes(False)
+
+        def tarefa():
+            try:
+                destino = restaurar(base, lambda t: GLib.idle_add(self.status, t))
+                GLib.idle_add(self._fim_restaurar, base, destino, None)
+            except Exception as erro:  # noqa: BLE001 - mostra qualquer falha ao usuário
+                GLib.idle_add(self._fim_restaurar, base, None, str(erro))
+        threading.Thread(target=tarefa, daemon=True).start()
+
+    def _fim_restaurar(self, base, destino, erro):
+        self._botoes(True)
+        if erro:
+            self.status(f"⚠️ {erro}")
+            return False
+        self.recarregar()
+        nome = "VoidBR" if base == "voidbr" else "Mango"
+        self.status(_("✅ Padrão %s restaurado. Backup em %s.") % (nome, destino))
+        return False
+
+    def ao_escolher_imagem(self, *_args):
+        dlg = Gtk.FileDialog(title=_("Imagem do papel de parede"), modal=True)
+        filtro = Gtk.FileFilter()
+        filtro.set_name(_("Imagens"))
+        for ext in PAPEL_EXT:
+            filtro.add_pattern("*" + ext)
+            filtro.add_pattern("*" + ext.upper())
+        filtros = Gio.ListStore.new(Gtk.FileFilter)
+        filtros.append(filtro)
+        dlg.set_filters(filtros)
+        pasta = GLib.get_user_special_dir(GLib.UserDirectory.DIRECTORY_PICTURES) or PAPEL_PASTAS[0]
+        if os.path.isdir(pasta):
+            dlg.set_initial_folder(Gio.File.new_for_path(pasta))
+
+        def fim(d, res):
+            try:
+                arq = d.open_finish(res)
             except GLib.Error:
                 return
-            self.b_voidbr.set_sensitive(False)
+            caminho = arq.get_path()
+            if caminho:
+                _escolha(self.w_papel, self.op_papel, os.path.realpath(caminho))
+        dlg.open(self, None, fim)
 
-            def tarefa():
-                # sai do modo Usuário guardando a configuração dele; copia o skel com backup
-                res = self.modo_ui._rodar("--quiet", "voidbr")
-                GLib.idle_add(fim, res)
+    def rodar(self, cmd):
+        try:
+            em_segundo_plano(cmd)
+        except OSError:
+            self.status(_("⚠️ Não foi possível abrir: %s") % cmd[0])
 
-            def fim(res):
-                self.b_voidbr.set_sensitive(True)
-                cod, _saida, erro = res
-                if cod != 0:
-                    self.status("⚠️ " + (erro or _("não foi possível restaurar o padrão VoidBR")))
-                else:
-                    self.status(_("✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo "
-                                  "para ver tudo."))
-                return False
-            threading.Thread(target=tarefa, daemon=True).start()
-        dlg.choose(self, None, resposta)
+    def editar(self, arquivo):
+        garantir_do_skel(arquivo, os.path.relpath(arquivo, CONFIG))
+        try:
+            em_segundo_plano(["xdg-open", arquivo])
+        except OSError:
+            self.status(f"ℹ️ {arquivo}")
 
-    # usado pelas abas para avisos na janela (a do SDDM chama janela.status)
-    def status(self, texto):
-        if self.label_status is not None:
-            linhas = [t for t in (texto, self.modo_ui.texto_status("Mango")) if t]
-            self.label_status.set_text("\n".join(linhas))
-        return False
+    # ----- fonte do app -----
 
     def aplicar_fonte(self):
         nome = Gtk.Settings.get_default().props.gtk_font_name or ""
@@ -346,8 +1652,8 @@ class JanelaTweaks(Gtk.ApplicationWindow):
         sobre = Gtk.AboutDialog(transient_for=self, modal=True)
         sobre.set_program_name("VoidBR Mango Tweaks")
         sobre.set_version(VERSAO)
-        sobre.set_comments(_("Ajustes do VoidBR no Mango:\nidioma, teclado, fuso horário\n"
-                             "e tela de login."))
+        sobre.set_comments(_("Ajustes do Mango do VoidBR:\njanelas, barra em ilha, aparência,\n"
+                             "papel de parede, teclado, áreas de trabalho,\nidioma e tela de login."))
         sobre.set_authors(["Vilmar Catafesta <vcatafesta@gmail.com>"])
         sobre.set_copyright("© 2026 Vilmar Catafesta")
         sobre.set_website("https://voidbr.org")
@@ -375,7 +1681,20 @@ def main():
         print(f"voidbr-mango-tweaks {VERSAO}")
         return 0
     if "--help" in args or "-h" in args:
-        print(_("Uso: voidbr-mango-tweaks [--aba regiao|login]"))
+        print(_("Uso: voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+                "                          [--padrao-voidbr | --padrao-mango]"))
+        return 0
+    if "--padrao-voidbr" in args or "--padrao-mango" in args:
+        base = "voidbr" if "--padrao-voidbr" in args else "mango"
+        sys.path.insert(0, MODULOS_PY)
+        if base != "voidbr":  # no padrão VoidBR o voidbr-modo já marca
+            try:
+                import voidbr_modo_ui
+                voidbr_modo_ui.marcar("padrao")
+            except (ImportError, AttributeError):
+                pass
+        destino = restaurar(base, print)
+        print(_("Padrão restaurado. Backup em %s") % destino)
         return 0
     aba = None
     if "--aba" in args:

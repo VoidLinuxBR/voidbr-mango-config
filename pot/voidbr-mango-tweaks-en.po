@@ -4,8 +4,8 @@
 msgid ""
 msgstr ""
 "Project-Id-Version: voidbr-mango-tweaks\n"
-"POT-Creation-Date: 2026-12-15 12:55-0400\n"
-"PO-Revision-Date: 2026-12-15 12:55-0400\n"
+"POT-Creation-Date: 2026-12-15 23:39-0400\n"
+"PO-Revision-Date: 2026-12-15 23:39-0400\n"
 "Last-Translator: Vilmar Catafesta <vcatafesta@gmail.com>\n"
 "Language-Team: en <https://github.com/chililinux/chili-tradutor-go>\n"
 "Language: en\n"
@@ -14,90 +14,618 @@ msgstr ""
 "Content-Transfer-Encoding: 8bit\n"
 "Plural-Forms: nplurals=2; plural=(n != 1);\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:172
-msgid "Diminuir a fonte (Ctrl -)"
-msgstr "Smaller font (Ctrl -)"
+#: usr/local/bin/voidbr-mango-tweaks:158
+msgid "Ilha VoidBR (flutuante, cantos arredondados)"
+msgstr "VoidBR island (floating, rounded corners)"
 
-#: usr/local/bin/voidbr-mango-tweaks:173
-msgid "Tamanho normal (Ctrl 0)"
-msgstr "Normal size (Ctrl 0)"
+#: usr/local/bin/voidbr-mango-tweaks:159
+msgid "Inteira (de ponta a ponta, colada na borda)"
+msgstr "Full width (edge to edge, attached to the border)"
 
-#: usr/local/bin/voidbr-mango-tweaks:174
-msgid "Aumentar a fonte (Ctrl +)"
-msgstr "Larger font (Ctrl +)"
+#: usr/local/bin/voidbr-mango-tweaks:160
+msgid "Em cima"
+msgstr "Top"
 
-#: usr/local/bin/voidbr-mango-tweaks:182
-msgid "ℹ️ Sobre / Créditos"
-msgstr "ℹ️ About / Credits"
+#: usr/local/bin/voidbr-mango-tweaks:160
+msgid "Embaixo"
+msgstr "Bottom"
 
-#: usr/local/bin/voidbr-mango-tweaks:208
-msgid "Idioma, teclado, fuso horário e tela de login"
-msgstr "Language, keyboard, time zone and login screen"
+#: usr/local/bin/voidbr-mango-tweaks:164
+msgid "Título da janela"
+msgstr "Window title"
 
-#: usr/local/bin/voidbr-mango-tweaks:226
-msgid "🌐 Idioma e região"
-msgstr "🌐 Language and region"
+#: usr/local/bin/voidbr-mango-tweaks:164
+msgid "nome da janela em foco"
+msgstr "name of the focused window"
 
-#: usr/local/bin/voidbr-mango-tweaks:227
-msgid "🔐 Tela de login"
-msgstr "🔐 Login screen"
+#: usr/local/bin/voidbr-mango-tweaks:165
+msgid "Relógio e calendário"
+msgstr "Clock and calendar"
 
-#: usr/local/bin/voidbr-mango-tweaks:232
-#, python-format
-msgid "aba %s desligada: falta o pacote %s"
-msgstr "tab %s turned off: package %s is missing"
+#: usr/local/bin/voidbr-mango-tweaks:166
+msgid "Música tocando"
+msgstr "Now playing"
 
-#: usr/local/bin/voidbr-mango-tweaks:235
-#, python-format
-msgid "aba %s desligada: %s"
-msgstr "tab %s turned off: %s"
+#: usr/local/bin/voidbr-mango-tweaks:166
+msgid "controle do player (Spotify, navegador…)"
+msgstr "player controls (Spotify, browser…)"
 
-#: usr/local/bin/voidbr-mango-tweaks:243
-msgid "Nenhuma aba disponível: instale o voidbr-utils e o voidbr-sddm-themes."
-msgstr "No tabs available: install voidbr-utils and voidbr-sddm-themes."
+#: usr/local/bin/voidbr-mango-tweaks:167
+msgid "Volume e microfone"
+msgstr "Volume and microphone"
 
-#: usr/local/bin/voidbr-mango-tweaks:262
-msgid "↩️ Padrão VoidBR"
-msgstr "↩️ VoidBR default"
+#: usr/local/bin/voidbr-mango-tweaks:168
+msgid "Bateria"
+msgstr "Battery"
 
-#: usr/local/bin/voidbr-mango-tweaks:263
-msgid "Volta a configuração do Mango, da barra e do tema ao padrão do VoidBR (com backup)."
-msgstr "Brings the Mango, bar and theme configuration back to the VoidBR default (with a backup)."
+#: usr/local/bin/voidbr-mango-tweaks:168
+msgid "só aparece em notebook"
+msgstr "only shows on laptops"
 
-#: usr/local/bin/voidbr-mango-tweaks:279
-msgid "Restaurar o padrão VoidBR?"
-msgstr "Restore the VoidBR default?"
+#: usr/local/bin/voidbr-mango-tweaks:169
+msgid "Notificações"
+msgstr "Notifications"
 
-#: usr/local/bin/voidbr-mango-tweaks:280
-msgid "Mango, barra, tema e atalhos voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais ficam guardados em ~/.voidbr-skel-backup-<data>."
-msgstr "Mango, bar, theme and shortcuts go back to the VoidBR default (the files from /etc/skel), and the configuration mode goes back to VoidBR. The current files are kept in ~/.voidbr-skel-backup-<date>."
+#: usr/local/bin/voidbr-mango-tweaks:170
+msgid "Bandeja"
+msgstr "Tray"
 
-#: usr/local/bin/voidbr-mango-tweaks:283
-msgid "Cancelar"
-msgstr "Cancel"
+#: usr/local/bin/voidbr-mango-tweaks:170
+msgid "rede, Bluetooth, pendrives e apps em segundo plano"
+msgstr "network, Bluetooth, USB drives and background apps"
 
-#: usr/local/bin/voidbr-mango-tweaks:283
-msgid "Restaurar"
-msgstr "Restore"
+#: usr/local/bin/voidbr-mango-tweaks:415
+msgid "O Mango recusou a configuração e nada foi mudado:\n"
+msgstr "Mango rejected the configuration and nothing was changed:\n"
 
-#: usr/local/bin/voidbr-mango-tweaks:302
+#: usr/local/bin/voidbr-mango-tweaks:880
+msgid "janelas"
+msgstr "windows"
+
+#: usr/local/bin/voidbr-mango-tweaks:880
+msgid "barra"
+msgstr "bar"
+
+#: usr/local/bin/voidbr-mango-tweaks:880
+msgid "aparência"
+msgstr "appearance"
+
+#: usr/local/bin/voidbr-mango-tweaks:881
+msgid "papel de parede"
+msgstr "wallpaper"
+
+#: usr/local/bin/voidbr-mango-tweaks:881
+msgid "teclado"
+msgstr "keyboard"
+
+#: usr/local/bin/voidbr-mango-tweaks:881
+msgid "touchpad"
+msgstr "touchpad"
+
+#: usr/local/bin/voidbr-mango-tweaks:882
+msgid "áreas de trabalho"
+msgstr "workspaces"
+
+#: usr/local/bin/voidbr-mango-tweaks:893
+msgid "Conferindo e gravando a configuração do Mango…"
+msgstr "Checking and saving the Mango configuration…"
+
+#: usr/local/bin/voidbr-mango-tweaks:897
+msgid "Aparência…"
+msgstr "Appearance…"
+
+#: usr/local/bin/voidbr-mango-tweaks:908
+msgid "Barra…"
+msgstr "Bar…"
+
+#: usr/local/bin/voidbr-mango-tweaks:918
+msgid "Papel de parede…"
+msgstr "Wallpaper…"
+
+#: usr/local/bin/voidbr-mango-tweaks:922
+msgid "Recarregando o Mango…"
+msgstr "Reloading Mango…"
+
+#: usr/local/bin/voidbr-mango-tweaks:960
+msgid "Guardando a configuração atual…"
+msgstr "Saving the current configuration…"
+
+#: usr/local/bin/voidbr-mango-tweaks:964
+msgid "Voltando ao padrão VoidBR…"
+msgstr "Restoring the VoidBR default…"
+
+#: usr/local/bin/voidbr-mango-tweaks:973
 msgid "não foi possível restaurar o padrão VoidBR"
 msgstr "could not restore the VoidBR default"
 
-#: usr/local/bin/voidbr-mango-tweaks:304
-msgid "✅ Padrão VoidBR restaurado. Saia da sessão e entre de novo para ver tudo."
-msgstr "✅ VoidBR default restored. Log out and log in again to see everything."
+#: usr/local/bin/voidbr-mango-tweaks:996
+msgid "Voltando ao padrão do Mango…"
+msgstr "Restoring the Mango default…"
 
-#: usr/local/bin/voidbr-mango-tweaks:349
+#: usr/local/bin/voidbr-mango-tweaks:1018
+#, python-format
+msgid "%s (atual)"
+msgstr "%s (current)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1060
+msgid "Diminuir a fonte (Ctrl -)"
+msgstr "Smaller font (Ctrl -)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1061
+msgid "Tamanho normal (Ctrl 0)"
+msgstr "Normal size (Ctrl 0)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1062
+msgid "Aumentar a fonte (Ctrl +)"
+msgstr "Larger font (Ctrl +)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1070
+msgid "📝 Editar o config do Mango"
+msgstr "📝 Edit the Mango config"
+
+#: usr/local/bin/voidbr-mango-tweaks:1071
+msgid "ℹ️ Sobre / Créditos"
+msgstr "ℹ️ About / Credits"
+
+#: usr/local/bin/voidbr-mango-tweaks:1098
+msgid "Janelas, barra em ilha, aparência, papel de parede, teclado, áreas de trabalho, idioma e tela de login"
+msgstr "Windows, island bar, appearance, wallpaper, keyboard, workspaces, language and login screen"
+
+#: usr/local/bin/voidbr-mango-tweaks:1106
+msgid "🪟 Janelas"
+msgstr "🪟 Windows"
+
+#: usr/local/bin/voidbr-mango-tweaks:1107
+msgid "🧱 Barra"
+msgstr "🧱 Bar"
+
+#: usr/local/bin/voidbr-mango-tweaks:1108
+msgid "🎨 Aparência"
+msgstr "🎨 Appearance"
+
+#: usr/local/bin/voidbr-mango-tweaks:1109
+msgid "🖼️ Papel de parede"
+msgstr "🖼️ Wallpaper"
+
+#: usr/local/bin/voidbr-mango-tweaks:1110
+msgid "⌨️ Teclado e touchpad"
+msgstr "⌨️ Keyboard and touchpad"
+
+#: usr/local/bin/voidbr-mango-tweaks:1111
+msgid "🗂️ Áreas de trabalho"
+msgstr "🗂️ Workspaces"
+
+#: usr/local/bin/voidbr-mango-tweaks:1132
+msgid "🌐 Idioma e região"
+msgstr "🌐 Language and region"
+
+#: usr/local/bin/voidbr-mango-tweaks:1136
+#, python-format
+msgid "aba Idioma e região desligada: %s"
+msgstr "Language and region tab turned off: %s"
+
+#: usr/local/bin/voidbr-mango-tweaks:1148
+msgid "🔐 Tela de login"
+msgstr "🔐 Login screen"
+
+#: usr/local/bin/voidbr-mango-tweaks:1153
+#, python-format
+msgid "aba Tela de login desligada: %s"
+msgstr "Login screen tab disabled: %s"
+
+#: usr/local/bin/voidbr-mango-tweaks:1163
+msgid "🔵 Padrão Mango"
+msgstr "🔵 Mango default"
+
+#: usr/local/bin/voidbr-mango-tweaks:1164
+msgid "Volta o config ao original do Mango (atalhos e janelas do próprio Mango, sem a barra e o visual do VoidBR). Teclado, touchpad e cursor continuam."
+msgstr "Returns the config to the original Mango one (Mango's own shortcuts and windows, without the VoidBR bar and look). Keyboard, touchpad and cursor stay."
+
+#: usr/local/bin/voidbr-mango-tweaks:1169
+msgid "↩️ Padrão VoidBR"
+msgstr "↩️ VoidBR default"
+
+#: usr/local/bin/voidbr-mango-tweaks:1170
+msgid "Volta ao visual VoidBR completo: barra em ilha, atalhos, tema e cores."
+msgstr "Returns to the full VoidBR look: island bar, shortcuts, theme and colors."
+
+#: usr/local/bin/voidbr-mango-tweaks:1175
+msgid "✅ Aplicar"
+msgstr "✅ Apply"
+
+#: usr/local/bin/voidbr-mango-tweaks:1276
+msgid "Bordas e cantos"
+msgstr "Borders and corners"
+
+#: usr/local/bin/voidbr-mango-tweaks:1277
+msgid "Espessura da borda"
+msgstr "Border width"
+
+#: usr/local/bin/voidbr-mango-tweaks:1278
+msgid "Cantos arredondados"
+msgstr "Rounded corners"
+
+#: usr/local/bin/voidbr-mango-tweaks:1279
+msgid "0 deixa os cantos retos."
+msgstr "0 makes the corners square."
+
+#: usr/local/bin/voidbr-mango-tweaks:1280
+msgid "Esconder a borda com uma janela só"
+msgstr "Hide the border with a single window"
+
+#: usr/local/bin/voidbr-mango-tweaks:1281
+msgid "Sem borda quando a janela ocupa a área sozinha."
+msgstr "No border when the window is alone in the workspace."
+
+#: usr/local/bin/voidbr-mango-tweaks:1282
+msgid "🎨 Cores das bordas e do tema…"
+msgstr "🎨 Border and theme colors…"
+
+#: usr/local/bin/voidbr-mango-tweaks:1286
+msgid "As cores das bordas seguem o tema de cores do VoidBR, o mesmo da barra, do terminal e das notificações (Super+Shift+T)."
+msgstr "Border colors follow the VoidBR color theme, the same as the bar, the terminal and the notifications (Super+Shift+T)."
+
+#: usr/local/bin/voidbr-mango-tweaks:1288
+msgid "Espaços entre as janelas"
+msgstr "Gaps between windows"
+
+#: usr/local/bin/voidbr-mango-tweaks:1289
+msgid "Entre as janelas"
+msgstr "Between windows"
+
+#: usr/local/bin/voidbr-mango-tweaks:1290
+msgid "Até a borda da tela"
+msgstr "To the screen edge"
+
+#: usr/local/bin/voidbr-mango-tweaks:1291
+msgid "Sem espaço com uma janela só"
+msgstr "No gaps with a single window"
+
+#: usr/local/bin/voidbr-mango-tweaks:1292
+msgid "A janela sozinha ocupa a tela inteira."
+msgstr "A single window fills the whole screen."
+
+#: usr/local/bin/voidbr-mango-tweaks:1293
+msgid "Efeitos"
+msgstr "Effects"
+
+#: usr/local/bin/voidbr-mango-tweaks:1294
+msgid "Opacidade das janelas sem foco"
+msgstr "Opacity of unfocused windows"
+
+#: usr/local/bin/voidbr-mango-tweaks:1295
+msgid "Com 100%, todas ficam sólidas."
+msgstr "At 100%, all of them stay solid."
+
+#: usr/local/bin/voidbr-mango-tweaks:1296
+msgid "Sombras"
+msgstr "Shadows"
+
+#: usr/local/bin/voidbr-mango-tweaks:1296
+msgid "Sombra nas janelas flutuantes e na barra."
+msgstr "Shadow on floating windows and on the bar."
+
+#: usr/local/bin/voidbr-mango-tweaks:1297
+msgid "Desfoque atrás das janelas transparentes"
+msgstr "Blur behind transparent windows"
+
+#: usr/local/bin/voidbr-mango-tweaks:1298
+msgid "Mais bonito, mas usa mais a placa de vídeo."
+msgstr "Nicer, but uses the graphics card more."
+
+#: usr/local/bin/voidbr-mango-tweaks:1299
+msgid "Animações"
+msgstr "Animations"
+
+#: usr/local/bin/voidbr-mango-tweaks:1300
+msgid "Janelas e áreas de trabalho deslizam ao abrir e trocar."
+msgstr "Windows and workspaces slide when opening and switching."
+
+#: usr/local/bin/voidbr-mango-tweaks:1301
+msgid "Comportamento"
+msgstr "Behavior"
+
+#: usr/local/bin/voidbr-mango-tweaks:1302
+msgid "Foco segue o mouse"
+msgstr "Focus follows the mouse"
+
+#: usr/local/bin/voidbr-mango-tweaks:1303
+msgid "A janela sob o mouse recebe o teclado, sem precisar clicar."
+msgstr "The window under the mouse gets the keyboard, without clicking."
+
+#: usr/local/bin/voidbr-mango-tweaks:1304
+msgid "Arrumação das janelas (lado a lado, rolagem, grade…): Super+L ou clique no ícone de layout na barra."
+msgstr "Window arrangement (side by side, scrolling, grid…): Super+L or click the layout icon on the bar."
+
+#: usr/local/bin/voidbr-mango-tweaks:1309
+msgid "Estilo"
+msgstr "Style"
+
+#: usr/local/bin/voidbr-mango-tweaks:1310
+msgid "Estilo da barra"
+msgstr "Bar style"
+
+#: usr/local/bin/voidbr-mango-tweaks:1311
+msgid "Ilha VoidBR: flutua afastada da borda, com cantos arredondados."
+msgstr "VoidBR island: floats away from the edge, with rounded corners."
+
+#: usr/local/bin/voidbr-mango-tweaks:1313
+msgid "Opacidade do fundo"
+msgstr "Background opacity"
+
+#: usr/local/bin/voidbr-mango-tweaks:1314
+msgid "100% é o fundo sólido; menos deixa o papel de parede aparecer."
+msgstr "100% is a solid background; less lets the wallpaper show through."
+
+#: usr/local/bin/voidbr-mango-tweaks:1316
+msgid "Posição e tamanho"
+msgstr "Position and size"
+
+#: usr/local/bin/voidbr-mango-tweaks:1317
+msgid "Posição na tela"
+msgstr "Position on screen"
+
+#: usr/local/bin/voidbr-mango-tweaks:1318
+msgid "Altura"
+msgstr "Height"
+
+#: usr/local/bin/voidbr-mango-tweaks:1319
+msgid "Módulos"
+msgstr "Modules"
+
+#: usr/local/bin/voidbr-mango-tweaks:1323
+msgid "O menu, o botão VoidBR, as áreas de trabalho, as ferramentas e o botão de energia ficam sempre na barra."
+msgstr "The menu, the VoidBR button, the workspaces, the tools and the power button always stay on the bar."
+
+#: usr/local/bin/voidbr-mango-tweaks:1328
+msgid "Tema dos aplicativos"
+msgstr "Application theme"
+
+#: usr/local/bin/voidbr-mango-tweaks:1330
+msgid "Tema GTK"
+msgstr "GTK theme"
+
+#: usr/local/bin/voidbr-mango-tweaks:1331
+msgid "Visual dos apps GTK (Thunar, Firefox, este app…). Vale também para os apps X11 pelo xsettingsd e aparece no nwg-look."
+msgstr "Look of GTK apps (Thunar, Firefox, this app…). Also applies to X11 apps through xsettingsd and shows in nwg-look."
+
+#: usr/local/bin/voidbr-mango-tweaks:1333
+msgid "Preferir modo escuro"
+msgstr "Prefer dark mode"
+
+#: usr/local/bin/voidbr-mango-tweaks:1334
+msgid "Apps que seguem o sistema (Firefox…) abrem no escuro."
+msgstr "Apps that follow the system (Firefox…) open in dark mode."
+
+#: usr/local/bin/voidbr-mango-tweaks:1336
+msgid "Ícones"
+msgstr "Icons"
+
+#: usr/local/bin/voidbr-mango-tweaks:1337
+msgid "Cursor"
+msgstr "Cursor"
+
+#: usr/local/bin/voidbr-mango-tweaks:1339
+msgid "Tema do cursor"
+msgstr "Cursor theme"
+
+#: usr/local/bin/voidbr-mango-tweaks:1340
+msgid "Tamanho do cursor"
+msgstr "Cursor size"
+
+#: usr/local/bin/voidbr-mango-tweaks:1341
+msgid "Nos apps já abertos o cursor muda no próximo login."
+msgstr "In apps already open, the cursor changes at the next login."
+
+#: usr/local/bin/voidbr-mango-tweaks:1342
+msgid "Fonte da interface"
+msgstr "Interface font"
+
+#: usr/local/bin/voidbr-mango-tweaks:1344
+msgid "Fonte"
+msgstr "Font"
+
+#: usr/local/bin/voidbr-mango-tweaks:1345
+msgid "Tamanho"
+msgstr "Size"
+
+#: usr/local/bin/voidbr-mango-tweaks:1346
+msgid "Escala e posição dos monitores: botão de telas na barra (ferramentas)."
+msgstr "Monitor scale and position: the displays button on the bar (tools)."
+
+#: usr/local/bin/voidbr-mango-tweaks:1350
+msgid "Papel de parede"
+msgstr "Wallpaper"
+
+#: usr/local/bin/voidbr-mango-tweaks:1352
+msgid "Imagem"
+msgstr "Image"
+
+#: usr/local/bin/voidbr-mango-tweaks:1353
+msgid "Imagens do voidbr-wallpapers e de ~/.local/share/backgrounds."
+msgstr "Images from voidbr-wallpapers and ~/.local/share/backgrounds."
+
+#: usr/local/bin/voidbr-mango-tweaks:1355
+msgid "📂 Escolher outra imagem…"
+msgstr "📂 Choose another image…"
+
+#: usr/local/bin/voidbr-mango-tweaks:1359
+msgid "🖼️ Abrir o seletor de papéis (com miniaturas)"
+msgstr "🖼️ Open the wallpaper picker (with thumbnails)"
+
+#: usr/local/bin/voidbr-mango-tweaks:1364
+msgid "Vale para todas as áreas de trabalho e todos os monitores. Com o tema de cores \"Wallpaper (automático)\", as cores acompanham a imagem."
+msgstr "Applies to all workspaces and all monitors. With the \"Wallpaper (automático)\" color theme, the colors follow the image."
+
+#: usr/local/bin/voidbr-mango-tweaks:1369
+msgid "Teclado"
+msgstr "Keyboard"
+
+#: usr/local/bin/voidbr-mango-tweaks:1370
+msgid "ℹ️ O layout do teclado é o do sistema, o mesmo do terminal e da tela de login: troque na aba 🌐 Idioma e região."
+msgstr "ℹ️ The keyboard layout is the system one, the same as the terminal and the login screen: change it in the 🌐 Language and region tab."
+
+#: usr/local/bin/voidbr-mango-tweaks:1372
+msgid "Num Lock ligado ao entrar"
+msgstr "Num Lock on at login"
+
+#: usr/local/bin/voidbr-mango-tweaks:1372
+msgid "Vale no próximo login."
+msgstr "Takes effect at the next login."
+
+#: usr/local/bin/voidbr-mango-tweaks:1373
+msgid "Velocidade de repetição"
+msgstr "Repeat rate"
+
+#: usr/local/bin/voidbr-mango-tweaks:1374
+msgid "Quantas vezes por segundo a tecla segurada se repete."
+msgstr "How many times per second a held key repeats."
+
+#: usr/local/bin/voidbr-mango-tweaks:1375
+msgid "Espera antes de repetir"
+msgstr "Delay before repeating"
+
+#: usr/local/bin/voidbr-mango-tweaks:1376
+msgid "Touchpad"
+msgstr "Touchpad"
+
+#: usr/local/bin/voidbr-mango-tweaks:1377
+msgid "Toque para clicar"
+msgstr "Tap to click"
+
+#: usr/local/bin/voidbr-mango-tweaks:1378 usr/local/bin/voidbr-mango-tweaks:1385
+msgid "Rolagem natural"
+msgstr "Natural scrolling"
+
+#: usr/local/bin/voidbr-mango-tweaks:1379
+msgid "O conteúdo acompanha os dedos, como no celular."
+msgstr "The content follows your fingers, like on a phone."
+
+#: usr/local/bin/voidbr-mango-tweaks:1380
+msgid "Desligar enquanto digita"
+msgstr "Disable while typing"
+
+#: usr/local/bin/voidbr-mango-tweaks:1381
+msgid "Evita clique sem querer com a palma da mão."
+msgstr "Avoids accidental clicks with the palm of your hand."
+
+#: usr/local/bin/voidbr-mango-tweaks:1382 usr/local/bin/voidbr-mango-tweaks:1386
+msgid "Velocidade do ponteiro"
+msgstr "Pointer speed"
+
+#: usr/local/bin/voidbr-mango-tweaks:1383 usr/local/bin/voidbr-mango-tweaks:1387
+msgid "0 é o padrão."
+msgstr "0 is the default."
+
+#: usr/local/bin/voidbr-mango-tweaks:1384
+msgid "Mouse"
+msgstr "Mouse"
+
+#: usr/local/bin/voidbr-mango-tweaks:1388
+msgid "Touchpad e mouse: algumas opções só valem no próximo login."
+msgstr "Touchpad and mouse: some options only take effect at the next login."
+
+#: usr/local/bin/voidbr-mango-tweaks:1392
+msgid "Áreas de trabalho"
+msgstr "Workspaces"
+
+#: usr/local/bin/voidbr-mango-tweaks:1393
+msgid "Quantidade de áreas"
+msgstr "Number of workspaces"
+
+#: usr/local/bin/voidbr-mango-tweaks:1394
+msgid "A barra mostra as áreas em uso e a atual; o botão + abre a próxima livre."
+msgstr "The bar shows the workspaces in use and the current one; the + button opens the next free one."
+
+#: usr/local/bin/voidbr-mango-tweaks:1396
+msgid "Super+1…9 vai para a área; Super+Shift+1…9 leva a janela junto."
+msgstr "Super+1…9 goes to the workspace; Super+Shift+1…9 takes the window along."
+
+#: usr/local/bin/voidbr-mango-tweaks:1486
+msgid "✔ Configuração atual carregada."
+msgstr "✔ Current configuration loaded."
+
+#: usr/local/bin/voidbr-mango-tweaks:1487
+msgid " — o Mango não está rodando: as mudanças valem no próximo login."
+msgstr " — Mango is not running: changes take effect at the next login."
+
+#: usr/local/bin/voidbr-mango-tweaks:1529
+msgid "ℹ️ Nada mudou."
+msgstr "ℹ️ Nothing changed."
+
+#: usr/local/bin/voidbr-mango-tweaks:1532
+#, python-format
+msgid "✅ Aplicado: %s. As janelas continuam abertas."
+msgstr "✅ Applied: %s. Your windows stay open."
+
+#: usr/local/bin/voidbr-mango-tweaks:1537
+msgid "Restaurar o padrão VoidBR?"
+msgstr "Restore the VoidBR default?"
+
+#: usr/local/bin/voidbr-mango-tweaks:1538
+msgid "Mango, barra, tema, atalhos e cores voltam ao padrão do VoidBR (os arquivos do /etc/skel), e o modo de configuração volta a ser VoidBR. Os arquivos atuais também ficam em ~/.voidbr-skel-backup-<data>."
+msgstr "Mango, bar, theme, shortcuts and colors go back to the VoidBR default (the /etc/skel files), and the configuration mode goes back to VoidBR. The current files are also kept in ~/.voidbr-skel-backup-<date>."
+
+#: usr/local/bin/voidbr-mango-tweaks:1542
+msgid "Restaurar o padrão do Mango?"
+msgstr "Restore the Mango default?"
+
+#: usr/local/bin/voidbr-mango-tweaks:1543
+msgid "O config volta ao original do Mango: atalhos e janelas do próprio Mango, sem a barra e o visual do VoidBR. Teclado, touchpad e cursor continuam."
+msgstr "The config goes back to the original Mango one: Mango's own shortcuts and windows, without the VoidBR bar and look. Keyboard, touchpad and cursor stay."
+
+#: usr/local/bin/voidbr-mango-tweaks:1545
+#, python-format
+msgid "A configuração atual fica guardada em %s."
+msgstr "The current configuration is saved in %s."
+
+#: usr/local/bin/voidbr-mango-tweaks:1546
+msgid "Cancelar"
+msgstr "Cancel"
+
+#: usr/local/bin/voidbr-mango-tweaks:1546
+msgid "Restaurar"
+msgstr "Restore"
+
+#: usr/local/bin/voidbr-mango-tweaks:1581
+#, python-format
+msgid "✅ Padrão %s restaurado. Backup em %s."
+msgstr "✅ %s default restored. Backup in %s."
+
+#: usr/local/bin/voidbr-mango-tweaks:1585
+msgid "Imagem do papel de parede"
+msgstr "Wallpaper image"
+
+#: usr/local/bin/voidbr-mango-tweaks:1587
+msgid "Imagens"
+msgstr "Images"
+
+#: usr/local/bin/voidbr-mango-tweaks:1612
+#, python-format
+msgid "⚠️ Não foi possível abrir: %s"
+msgstr "⚠️ Could not open: %s"
+
+#: usr/local/bin/voidbr-mango-tweaks:1655
 msgid ""
-"Ajustes do VoidBR no Mango:\n"
-"idioma, teclado, fuso horário\n"
-"e tela de login."
+"Ajustes do Mango do VoidBR:\n"
+"janelas, barra em ilha, aparência,\n"
+"papel de parede, teclado, áreas de trabalho,\n"
+"idioma e tela de login."
 msgstr ""
-"VoidBR settings for Mango:\n"
-"language, keyboard, time zone\n"
-"and login screen."
+"VoidBR Mango settings:\n"
+"windows, island bar, appearance,\n"
+"wallpaper, keyboard, workspaces,\n"
+"language and login screen."
 
-#: usr/local/bin/voidbr-mango-tweaks:378
-msgid "Uso: voidbr-mango-tweaks [--aba regiao|login]"
-msgstr "Usage: voidbr-mango-tweaks [--aba regiao|login]"
+#: usr/local/bin/voidbr-mango-tweaks:1684
+msgid ""
+"Uso: voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                          [--padrao-voidbr | --padrao-mango]"
+msgstr ""
+"Usage: voidbr-mango-tweaks [--aba janelas|barra|aparencia|papel|teclado|areas|regiao|login]\n"
+"                            [--padrao-voidbr | --padrao-mango]"
+
+#: usr/local/bin/voidbr-mango-tweaks:1697
+#, python-format
+msgid "Padrão restaurado. Backup em %s"
+msgstr "Default restored. Backup in %s"

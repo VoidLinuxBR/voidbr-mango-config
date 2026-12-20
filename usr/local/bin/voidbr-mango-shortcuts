@@ -215,6 +215,7 @@ class Win(Gtk.ApplicationWindow):
                 self.rows.append((r, f"{key} {desc}".lower()))
 
         key_ctrl = Gtk.EventControllerKey()
+        key_ctrl.set_propagation_phase(Gtk.PropagationPhase.CAPTURE)
         key_ctrl.connect("key-pressed", self.on_key)
         self.add_controller(key_ctrl)
 
